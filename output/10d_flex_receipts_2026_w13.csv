@@ -1,0 +1,9 @@
+position,player_id,player_name,posteam,defteam,model_rank,ecr_rank,rank_gap,view,start_pct,boom_pct,fp_actual,thresh_start,hit_start,hit_boom
+QB,00-0026498,Matthew Stafford,LA,KC,14,17,3,model_higher,25,13,10.239999999999998,20,FALSE,FALSE
+QB,00-0033873,Patrick Mahomes,KC,LA,15,10,-5,model_lower,25,10,13.2,20,FALSE,FALSE
+RB,00-0041013,Emmett Johnson,KC,LA,22,30,8,model_higher,29,6,6,15,FALSE,FALSE
+TE,00-0033110,Tyler Higbee,LA,KC,18,21,3,model_higher,19,7,5.300000000000001,12,FALSE,FALSE
+TE,00-0036244,Colby Parkinson,LA,KC,23,17,-6,model_lower,14,4,6.9,12,FALSE,FALSE
+WR,00-0039067,Rashee Rice,KC,LA,22,24,2,agree,29,11,9.2,15,FALSE,FALSE
+WR,00-0038997,Josh Downs,KC,LA,73,33,-40,model_lower,12,4,16.6,15,TRUE,FALSE
+WR,00-0040590,Konata Mumpfield,LA,KC,179,38,-141,model_lower,5,2,6.300000000000001,15,FALSE,FALSE
