@@ -1,4 +1,5 @@
 position,player_id,player_name,posteam,defteam,model_rank,ecr_rank,rank_gap,view,start_pct,boom_pct,fp_actual,thresh_start,hit_start,hit_boom
+QB,00-0034869,Sam Darnold,SEA,DAL,4,10,6,model_higher,45,15,6.28,20,FALSE,FALSE
 QB,00-0039732,Bo Nix,DEN,MIA,6,16,10,model_higher,35,16,22.42,20,TRUE,FALSE
 QB,00-0036355,Justin Herbert,LAC,TB,11,23,12,model_higher,31,18,4.960000000000001,20,FALSE,FALSE
 QB,00-0029604,Kirk Cousins,MIN,CAR,13,15,2,agree,29,10,21.68,20,TRUE,FALSE
@@ -18,10 +19,12 @@ RB,00-0036973,Travis Etienne,NO,GB,24,25,1,agree,28,10,13.4,15,FALSE,FALSE
 RB,00-0040198,Ollie Gordon II,MIA,DEN,27,21,-6,model_lower,25,11,5.6,15,FALSE,FALSE
 RB,00-0040583,Woody Marks,HOU,PIT,28,37,9,model_higher,25,11,7.9,15,FALSE,FALSE
 RB,00-0033526,Samaje Perine,CIN,CLE,29,32,3,agree,24,15,5.7,15,FALSE,FALSE
+RB,00-0038488,Brady Russell,SEA,DAL,30,NA,NA,no_ecr,24,9,0,15,FALSE,FALSE
 RB,00-0038611,Chris Rodriguez Jr.,JAX,CHI,31,24,-7,model_lower,24,14,3.2,15,FALSE,FALSE
 RB,00-0033293,Aaron Jones,MIN,CAR,32,23,-9,model_lower,23,10,16.8,15,TRUE,FALSE
 RB,00-0040242,Jacory Croskey-Merritt,WAS,TEN,36,20,-16,model_lower,22,9,11.9,15,FALSE,FALSE
 RB,00-0037263,Tyler Allgeier,ARI,PHI,37,22,-15,model_lower,22,10,21.8,15,TRUE,TRUE
+RB,00-0037745,Velus Jones Jr.,SEA,DAL,38,NA,NA,no_ecr,21,7,1.8,15,FALSE,FALSE
 RB,00-0034844,Saquon Barkley,PHI,ARI,39,27,-12,model_lower,20,8,23.8,15,TRUE,TRUE
 RB,00-0035685,David Montgomery,HOU,PIT,40,29,-11,model_lower,20,8,7.9,15,FALSE,FALSE
 RB,00-0040236,Kyle Monangai,CHI,JAX,42,35,-7,model_lower,18,5,7.800000000000001,15,FALSE,FALSE
@@ -30,6 +33,7 @@ RB,00-0033699,Austin Ekeler,WAS,TEN,55,39,-16,model_lower,13,5,5.2,15,FALSE,FALS
 RB,00-0040162,Dylan Sampson,CLE,CIN,61,30,-31,model_lower,10,4,10.1,15,FALSE,FALSE
 RB,00-0039746,Will Shipley,PHI,ARI,64,34,-30,model_lower,10,3,3.1,15,FALSE,FALSE
 TE,00-0038996,Tucker Kraft,GB,NO,5,10,5,model_higher,35,19,3.7,12,FALSE,FALSE
+TE,00-0039793,AJ Barner,SEA,DAL,8,13,5,model_higher,30,11,16.6,12,TRUE,FALSE
 TE,00-0038129,Cade Otton,TB,LAC,10,20,10,model_higher,29,10,9.8,12,FALSE,FALSE
 TE,00-0038933,Dalton Kincaid,BUF,NE,12,11,-1,agree,24,9,14.100000000000001,12,TRUE,FALSE
 TE,00-0037252,Greg Dulcich,MIA,DEN,14,15,1,agree,23,8,4,12,FALSE,FALSE

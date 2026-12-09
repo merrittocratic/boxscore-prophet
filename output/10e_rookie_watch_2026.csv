@@ -1,10 +1,7 @@
 rank,nfl_name,pos,draft_round,draft_pick,draft_team,tracker_status,games,last_week_active,latest_opportunities,latest_snap_share,model_verdict
 1,Ty Simpson,QB,1,13,LA,no_nfl_data_yet,0,NA,NA,NA,Baseline
 2,De'Zhaun Stribling,WR,2,33,SF,no_nfl_data_yet,0,NA,NA,NA,Baseline
-3,Eli Stowers,TE,2,54,PHI,limited_role,3,9,1,0.1,Baseline
-4,Marlin Klein,TE,2,59,HOU,limited_role,3,12,1,0.17,Baseline
-5,Max Klare,TE,2,61,LA,no_nfl_data_yet,0,NA,NA,NA,Baseline
-6,Drew Allar,QB,3,76,PIT,no_nfl_data_yet,0,NA,NA,NA,Baseline
-7,Zachariah Branch,WR,3,79,ATL,limited_role,8,8,0,0.09,Baseline
-8,Chris Brazzell II,WR,3,83,CAR,no_nfl_data_yet,0,NA,NA,NA,Baseline
-9,Zavion Thomas,WR,3,89,CHI,limited_role,10,12,0,0.08,Baseline
+3,Eli Stowers,TE,2,54,PHI,limited_role,4,13,4,0.23,Baseline
+4,Drew Allar,QB,3,76,PIT,no_nfl_data_yet,0,NA,NA,NA,Baseline
+5,Chris Brazzell II,WR,3,83,CAR,no_nfl_data_yet,0,NA,NA,NA,Baseline
+6,Zavion Thomas,WR,3,89,CHI,limited_role,11,13,3,0.47,Baseline
