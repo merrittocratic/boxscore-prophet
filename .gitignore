@@ -39,3 +39,9 @@ pff_experimentation/
 # output, so the raw candidate file adds nothing kept and never needs to
 # sync between machines.
 data/news_overrides_*.csv
+
+# Public /nfl page: the template is tracked (exception to *.html above), the
+# built page and the arming flag for the cron hook are not.
+!site/*.template.html
+site_build/
+.site_publish_armed

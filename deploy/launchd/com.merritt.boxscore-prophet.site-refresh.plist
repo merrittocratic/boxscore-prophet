@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Game-day refresh of the public /nfl page (scripts/site_refresh.sh): rebuild
+  the page with a fresh read of who is out and publish it. No model run.
+
+  Times are the Mini's local time (Eastern), a few minutes after each
+  inactives deadline (90 minutes before kickoff), with a second pass for late
+  updates:
+    Sunday    11:37, 11:50, 12:20   1:00 pm games (inactives 11:30)
+              14:42, 15:02, 15:20   4:05 and 4:25 pm games (2:35, 2:55)
+              18:57, 19:15          Sunday night (6:50)
+    Monday    18:52, 19:10          Monday night (6:45)
+    Thursday  18:52, 19:10          Thursday night (6:45)
+    Saturday  11:37, 15:02, 18:57   late-season Saturday games; a no-op
+                                    otherwise (unchanged page = no commit)
+  Not covered: morning games abroad (9:30 am kickoff, inactives 8:00).
+
+  Install on the Mini, from the repo root:
+    sed -e "s|__REPO__|$PWD|g" -e "s|__HOME__|$HOME|g" \
+      deploy/launchd/com.merritt.boxscore-prophet.site-refresh.plist \
+      > ~/Library/LaunchAgents/com.merritt.boxscore-prophet.site-refresh.plist
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.merritt.boxscore-prophet.site-refresh.plist
+  Verify:    launchctl print gui/$(id -u)/com.merritt.boxscore-prophet.site-refresh
+  Test-fire: launchctl kickstart gui/$(id -u)/com.merritt.boxscore-prophet.site-refresh
+  Unload:    launchctl bootout gui/$(id -u)/com.merritt.boxscore-prophet.site-refresh
+  The job does nothing until .site_publish_armed exists in the repo root.
+  It needs no secret: the push uses the site clone's own git access.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.merritt.boxscore-prophet.site-refresh</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>__REPO__/scripts/site_refresh.sh</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>__REPO__</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:__HOME__/.local/bin:/usr/local/bin:/usr/bin:/bin</string>
+    <key>HOME</key>
+    <string>__HOME__</string>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>__REPO__/logs/site_refresh.log</string>
+  <key>StandardErrorPath</key>
+  <string>__REPO__/logs/site_refresh.log</string>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict>
+      <key>Weekday</key><integer>0</integer>
+      <key>Hour</key><integer>11</integer>
+      <key>Minute</key><integer>37</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>0</integer>
+      <key>Hour</key><integer>11</integer>
+      <key>Minute</key><integer>50</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>0</integer>
+      <key>Hour</key><integer>12</integer>
+      <key>Minute</key><integer>20</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>0</integer>
+      <key>Hour</key><integer>14</integer>
+      <key>Minute</key><integer>42</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>0</integer>
+      <key>Hour</key><integer>15</integer>
+      <key>Minute</key><integer>2</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>0</integer>
+      <key>Hour</key><integer>15</integer>
+      <key>Minute</key><integer>20</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>0</integer>
+      <key>Hour</key><integer>18</integer>
+      <key>Minute</key><integer>57</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>0</integer>
+      <key>Hour</key><integer>19</integer>
+      <key>Minute</key><integer>15</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>1</integer>
+      <key>Hour</key><integer>18</integer>
+      <key>Minute</key><integer>52</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>1</integer>
+      <key>Hour</key><integer>19</integer>
+      <key>Minute</key><integer>10</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>4</integer>
+      <key>Hour</key><integer>18</integer>
+      <key>Minute</key><integer>52</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>4</integer>
+      <key>Hour</key><integer>19</integer>
+      <key>Minute</key><integer>10</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>6</integer>
+      <key>Hour</key><integer>11</integer>
+      <key>Minute</key><integer>37</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>6</integer>
+      <key>Hour</key><integer>15</integer>
+      <key>Minute</key><integer>2</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>6</integer>
+      <key>Hour</key><integer>18</integer>
+      <key>Minute</key><integer>57</integer>
+    </dict>
+  </array>
+</dict>
+</plist>

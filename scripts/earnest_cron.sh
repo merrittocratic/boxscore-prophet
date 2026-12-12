@@ -23,6 +23,15 @@ LOG_PATH=""
 fail() { echo "[earnest_cron] ABORT: $1" >&2; exit 1; }
 warn() { echo "[earnest_cron] WARN: $1" >&2; }
 
+# Public /nfl page (merrittocracy.org). Runs only on a machine armed with a
+# .site_publish_armed file in the repo root (gitignored; Steve's call), and
+# only after the production commit and push. It can warn, never fail a run.
+site_page() {
+  [ -f .site_publish_armed ] || return 0
+  Rscript R/10j_site_page.R "$SEASON" "$WEEK" || { warn "site page build failed"; return 0; }
+  scripts/site_publish.sh || warn "site publish failed"
+}
+
 # 1. Clean-tree guard + pull
 [ -z "$(git status --porcelain)" ] || fail "working tree not clean -- refusing to run production (git status: $(git status --porcelain | head -3 | tr '\n' ' '))"
 git pull --ff-only || fail "ff-only pull failed (concurrent laptop push?) -- will retry next slot"
@@ -53,6 +62,7 @@ if git diff --cached --quiet; then
   echo "[earnest_cron] nothing to commit (no-op refresh)"
   scripts/refresh_latest.sh "$SEASON" "$WEEK" "$MODE" "$LOG_PATH" || warn "latest handoff refresh failed after no-op run"
   scripts/earnest_notify.sh || warn "delivery failed after no-op run"
+  site_page
   exit 0
 fi
 git commit -m "earnest ${MODE} run ${STAMP} (auto: weekly cadence)"
@@ -60,5 +70,6 @@ git push origin main || fail "push failed -- commit is local; investigate before
 
 scripts/refresh_latest.sh "$SEASON" "$WEEK" "$MODE" "$LOG_PATH" || warn "latest handoff refresh failed"
 scripts/earnest_notify.sh || warn "delivery failed"
+site_page
 
 echo "[earnest_cron] done: ${MODE} ${STAMP}"

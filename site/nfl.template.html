@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFL chances | The Merrittocracy</title>
+<meta name="description" content="A toy NFL fantasy model's chance of a startable week and a boom week for every player on this week's slate, with the game's spread and implied team totals beside them. Not betting advice, no picks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+/* Same look as the NBA page (nba-props site/nba.template.html): a scoreboard column.
+   One position or one game at a time, one bar per player on a shared 0 to 100 scale. */
+:root {
+  --paper: #f3f5f7;
+  --card: #ffffff;
+  --ink: #15233b;
+  --muted: #5b6779;
+  --rule: #d9dee6;
+  --range: #1f7a8c;
+  --range-soft: #b9dbe2;
+  --flag: #a45a00;
+  --flag-soft: #fbefdc;
+  --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0f1622; --card: #18212f; --ink: #e8edf4; --muted: #9aa7b8; --rule: #2b3748;
+    --range: #5cc0d3; --range-soft: #24505b; --flag: #f0b45c; --flag-soft: #3a2c14;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0f1622; --card: #18212f; --ink: #e8edf4; --muted: #9aa7b8; --rule: #2b3748;
+  --range: #5cc0d3; --range-soft: #24505b; --flag: #f0b45c; --flag-soft: #3a2c14;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 400 15px/1.45 var(--body); }
+.wrap { max-width: 980px; margin: 0 auto; padding: 20px 16px 48px; display: flex; flex-direction: column; gap: 18px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; letter-spacing: .01em; }
+h1 { font-size: 34px; font-weight: 700; line-height: 1.05; }
+h2 { font-size: 24px; font-weight: 600; }
+h3 { font-size: 18px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+p { margin: 0; }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+.num { font-variant-numeric: tabular-nums; }
+header.top { display: flex; flex-direction: column; gap: 8px; }
+.brand { text-decoration: none; font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--range); font-size: 15px; }
+.toy { max-width: 66ch; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 2px solid var(--range); outline-offset: 2px; }
+.chip { background: var(--card); border: 1px solid var(--rule); border-radius: 999px; padding: 5px 12px; font-size: 14px; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.chip.played { color: var(--muted); }
+.chip.played[aria-pressed="true"] { color: var(--paper); }
+.controls { display: flex; flex-direction: column; gap: 10px; }
+.controls .label { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.key { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; font-size: 13px; color: var(--muted); }
+.key .demo { position: relative; width: 120px; height: 14px; }
+.game { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: 14px 14px 10px; display: flex; flex-direction: column; gap: 10px; }
+.game-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; align-items: baseline; }
+.teams { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.team, .list { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.team-note { font-size: 12.5px; color: var(--flag); background: var(--flag-soft); border-radius: 4px; padding: 3px 8px; margin: 2px 0 4px; }
+.axis, .row { display: grid; grid-template-columns: 2.2em minmax(0, 1fr) minmax(80px, 1.1fr) 5.6em; gap: 8px; align-items: center; }
+.axis { font-size: 11px; color: var(--muted); height: 16px; }
+.axis .ticks { position: relative; height: 100%; }
+.axis .ticks span { position: absolute; transform: translateX(-50%); }
+.row { border-top: 1px solid var(--rule); padding: 6px 0; }
+.rank { color: var(--muted); font-size: 13px; }
+.name { overflow-wrap: anywhere; font-weight: 500; }
+.name .meta { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
+.name .tag { display: block; font-size: 12px; font-weight: 500; color: var(--flag); }
+.track { position: relative; height: 14px; }
+.track .grid { position: absolute; inset: 0; border-left: 1px solid var(--rule); border-right: 1px solid var(--rule); }
+.track .grid i { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--rule); }
+.track .start { position: absolute; left: 0; top: 1px; height: 12px; background: var(--range-soft); border-radius: 2px; }
+.track .boom { position: absolute; left: 0; top: 1px; height: 12px; background: var(--range); border-radius: 2px; }
+.vals { text-align: right; font-size: 13.5px; white-space: nowrap; }
+.vals small { display: block; font-size: 12px; color: var(--muted); }
+.row.played .track, .row.played .vals, .row.played .rank { opacity: .5; }
+.row.played .name { color: var(--muted); }
+.lines-note { font-size: 12.5px; color: var(--muted); }
+.more { align-self: flex-start; background: none; border: 0; padding: 4px 0; color: var(--range); font-size: 13.5px; text-decoration: underline; }
+.scroll { overflow-x: auto; }
+table.cal { border-collapse: collapse; width: 100%; max-width: 560px; }
+table.cal caption { text-align: left; font-weight: 600; color: var(--ink); padding-bottom: 2px; }
+table.cal th, table.cal td { text-align: right; padding: 2px 6px; border-bottom: 1px solid var(--rule); }
+table.cal th:first-child, table.cal td:first-child { text-align: left; padding-left: 0; }
+table.cal th { font-weight: 500; font-size: 12px; }
+footer { border-top: 1px solid var(--rule); padding-top: 14px; display: flex; flex-direction: column; gap: 10px; }
+footer p { max-width: 70ch; }
+[hidden] { display: none !important; }
+@media (max-width: 640px) {
+  .teams { grid-template-columns: minmax(0, 1fr); }
+  h1 { font-size: 28px; }
+  .axis, .row { grid-template-columns: 1.8em minmax(0, 1fr) minmax(64px, .8fr) 5.2em; gap: 6px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/">The Merrittocracy</a>
+    <h1>What our NFL fantasy model expects this week, in chances</h1>
+    <p class="toy">This is a toy model, built for writing, for fun and for learning. For each player it gives the chance of a startable fantasy week and the chance of a boom week. It is the model's own read and nothing more: it is not betting advice and it makes no picks.</p>
+    <p class="small muted" id="status"></p>
+  </header>
+
+  <section style="display:flex;flex-direction:column;gap:16px">
+    <div class="controls">
+      <div><div class="label">View</div><div class="chips" id="views"></div></div>
+      <div id="pos-wrap"><div class="label">Position</div><div class="chips" id="poss"></div></div>
+      <div id="game-wrap"><div class="label">Game (one at a time, kickoff times Eastern)</div><div class="chips" id="gamesel"></div></div>
+      <div class="key" aria-hidden="true">
+        <span class="demo track"><span class="start" style="width:68%"></span><span class="boom" style="width:41%"></span></span>
+        <span>Whole bar: the chance of a startable week. Bold part on the left: the chance of a boom week. The scale runs from 0 to 100%.</span>
+      </div>
+      <p class="small muted" id="defs"></p>
+      <p class="small muted">The chances are made before the game and assume the player plays. A player listed as out, doubtful or on injured reserve is not ranked; he is named under his team in the game view. Taking a player off the list does not change his teammates' numbers until the next model run. "Questionable" and practice notes come from the team's own report. Once a game kicks off, its numbers stop changing and the game is shown as played.</p>
+    </div>
+    <div id="main" style="display:flex;flex-direction:column;gap:14px"></div>
+  </section>
+
+  <footer class="small muted">
+    <p><strong>How these chances have held up this season.</strong> <span id="calnote"></span></p>
+    <div class="scroll" id="cal" style="display:flex;flex-wrap:wrap;gap:14px 28px"></div>
+    <p><strong>What this is.</strong> A toy model from The Merrittocracy, trained on past seasons of NFL play-by-play. The spread and implied team totals beside each game are the sportsbooks' numbers, shown as context for the game. Other rankings exist and this page does not claim to be better than them. Nothing here is advice to bet on anything.</p>
+  </footer>
+</div>
+
+<script>
+var DATA = /*DATA*/null;
+var POS = [["QB", "Quarterbacks", "quarterback"], ["RB", "Running backs", "running back"],
+  ["WR", "Wide receivers", "wide receiver"], ["TE", "Tight ends", "tight end"]];
+var VOL = {QB: "dropbacks", RB: "touches", WR: "targets", TE: "targets"};
+var PRACTICE = {dnp: "did not practice", lim: "limited in practice", full: "full practice"};
+var TEAMS = {ARI: "Arizona Cardinals", ATL: "Atlanta Falcons", BAL: "Baltimore Ravens", BUF: "Buffalo Bills",
+  CAR: "Carolina Panthers", CHI: "Chicago Bears", CIN: "Cincinnati Bengals", CLE: "Cleveland Browns",
+  DAL: "Dallas Cowboys", DEN: "Denver Broncos", DET: "Detroit Lions", GB: "Green Bay Packers",
+  HOU: "Houston Texans", IND: "Indianapolis Colts", JAX: "Jacksonville Jaguars", KC: "Kansas City Chiefs",
+  LA: "Los Angeles Rams", LAC: "Los Angeles Chargers", LV: "Las Vegas Raiders", MIA: "Miami Dolphins",
+  MIN: "Minnesota Vikings", NE: "New England Patriots", NO: "New Orleans Saints", NYG: "New York Giants",
+  NYJ: "New York Jets", PHI: "Philadelphia Eagles", PIT: "Pittsburgh Steelers", SEA: "Seattle Seahawks",
+  SF: "San Francisco 49ers", TB: "Tampa Bay Buccaneers", TEN: "Tennessee Titans", WAS: "Washington Commanders"};
+var state = {view: "pos", pos: "QB", game: null, all: {}};
+var NOW = Date.now();
+var ET = {timeZone: "America/New_York", weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit"};
+var ET_SHORT = {timeZone: "America/New_York", weekday: "short", hour: "numeric", minute: "2-digit"};
+var GAMES = {};
+var DOT = " " + String.fromCharCode(183) + " ";
+
+function el(tag, cls, text) {
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function etText(ts) { return new Date(ts).toLocaleString("en-US", ET) + " ET"; }
+function full(t) { return TEAMS[t] || t; }
+function nick(t) { var w = full(t).split(" "); return w[w.length - 1]; }
+function played(g) { return g.lk || NOW >= Date.parse(g.k); }
+function pct(v) {
+  if (v <= DATA.floor) return "<" + (DATA.floor + 1) + "%";
+  if (v >= DATA.ceil) return DATA.ceil + "%+";
+  return v + "%";
+}
+function trim(v) { return String(Math.round(v * 100) / 100); }
+function posDef(k) { return POS.filter(function (p) { return p[0] === k; })[0]; }
+function track(p) {
+  var t = el("span", "track"), g = el("span", "grid");
+  [25, 50, 75].forEach(function (v) { var i = el("i"); i.style.left = v + "%"; g.appendChild(i); });
+  t.appendChild(g);
+  var s = el("span", "start"); s.style.width = p.s + "%"; s.title = "Startable week: " + pct(p.s);
+  var b = el("span", "boom"); b.style.width = p.b + "%"; b.title = "Boom week: " + pct(p.b);
+  t.appendChild(s); t.appendChild(b);
+  return t;
+}
+function axis(first) {
+  var a = el("div", "axis"), ticks = el("span", "ticks num");
+  a.appendChild(el("span", null, first)); a.appendChild(el("span")); a.appendChild(ticks); a.appendChild(el("span"));
+  [0, 25, 50, 75, 100].forEach(function (v) { var s = el("span", null, String(v)); s.style.left = v + "%"; ticks.appendChild(s); });
+  return a;
+}
+function row(p, lead, withGame) {
+  var g = GAMES[p.g], done = played(g);
+  var r = el("div", done ? "row played" : "row");
+  r.appendChild(el("span", "rank num", lead));
+  var name = el("span", "name", p.n), bits = [];
+  if (withGame) bits.push(p.t + (g.home === p.t ? " vs " : " at ") + p.o);
+  if (p.v != null) bits.push(p.v + " " + VOL[p.p] + " projected");
+  if (bits.length) name.appendChild(el("span", "meta", bits.join(DOT)));
+  var tags = [];
+  if (p.q) tags.push("Questionable");
+  if (p.pr && (p.q || p.pr !== "full")) tags.push(PRACTICE[p.pr]);
+  if (tags.length && !done) name.appendChild(el("span", "tag", tags.join(", ")));
+  r.appendChild(name);
+  r.appendChild(track(p));
+  var vals = el("span", "vals num", pct(p.s) + " start");
+  vals.appendChild(el("small", null, pct(p.b) + " boom"));
+  if (p.dnp) vals.appendChild(el("small", null, "did not play"));
+  else if (p.fp != null) vals.appendChild(el("small", null, "scored " + p.fp.toFixed(1)));
+  r.appendChild(vals);
+  return r;
+}
+function moreButton(key, hidden, total) {
+  if (!hidden && !state.all[key]) return null;
+  var b = el("button", "more", state.all[key] ? "Show only players at " + DATA.cut + "% or better to start" : "Show all " + total + " players (" + hidden + " are under " + DATA.cut + "%)");
+  b.type = "button";
+  b.addEventListener("click", function () { state.all[key] = !state.all[key]; render(); });
+  return b;
+}
+function listRows(box, rows, key, leadOf, withGame) {
+  var shown = state.all[key] ? rows : rows.filter(function (p) { return p.s >= DATA.cut; });
+  shown.forEach(function (p) { box.appendChild(row(p, leadOf(p), withGame)); });
+  if (!shown.length && rows.length) box.appendChild(el("p", "muted small", "No one here is at " + DATA.cut + "% or better to start."));
+  var more = moreButton(key, rows.length - shown.length, rows.length);
+  if (more) box.appendChild(more);
+}
+function renderPos(host) {
+  var def = posDef(state.pos), thr = DATA.thr[state.pos];
+  var rows = DATA.players.filter(function (p) { return p.p === state.pos; });
+  var open = rows.filter(function (p) { return !played(GAMES[p.g]); });
+  var done = rows.filter(function (p) { return played(GAMES[p.g]); });
+  var rank = {};
+  open.forEach(function (p, i) { rank[p.id] = String(i + 1); });
+  var card = el("article", "game"), head = el("div", "game-head");
+  head.appendChild(el("h2", null, def[1] + ", ranked by chance of a startable week"));
+  head.appendChild(el("span", "muted num", "start: " + thr[0] + " points or more" + DOT + "boom: " + thr[1] + " or more"));
+  card.appendChild(head);
+  var list = el("div", "list");
+  if (open.length) {
+    list.appendChild(axis("#"));
+    listRows(list, open, "pos|" + state.pos, function (p) { return rank[p.id]; }, true);
+  } else list.appendChild(el("p", "muted", "Every game this week has kicked off. Next week's numbers arrive late on Tuesday night."));
+  card.appendChild(list);
+  host.appendChild(card);
+  if (done.length) {
+    var c2 = el("article", "game"), h2 = el("div", "game-head");
+    h2.appendChild(el("h2", null, def[1] + " in games that have kicked off"));
+    h2.appendChild(el("span", "muted", "numbers as they stood before kickoff, not ranked"));
+    c2.appendChild(h2);
+    var l2 = el("div", "list");
+    l2.appendChild(axis(""));
+    listRows(l2, done, "done|" + state.pos, function () { return ""; }, true);
+    c2.appendChild(l2);
+    host.appendChild(c2);
+  }
+}
+function teamBlock(g, team) {
+  var box = el("div", "team");
+  box.appendChild(el("h3", null, nick(team) + (team === g.home ? " (home)" : " (away)")));
+  var out = DATA.out.filter(function (o) { return o.g === g.id && o.t === team; });
+  if (out.length) box.appendChild(el("div", "team-note", "Not playing or not expected to, so not ranked: " + out.map(function (o) { return o.n + " (" + o.p + ", " + o.st.replace(/^[A-Z]/, function (c) { return c.toLowerCase(); }) + ")"; }).join("; ") + "."));
+  var rows = DATA.players.filter(function (p) { return p.g === g.id && p.t === team; }).sort(function (a, b) { return b.s - a.s || b.b - a.b; });
+  box.appendChild(axis(""));
+  listRows(box, rows, g.id + "|" + team, function (p) { return p.p; }, false);
+  return box;
+}
+function lineText(g) {
+  if (!g.sp) return null;
+  var a = g.sp[g.away], h = g.sp[g.home], txt;
+  if (a == null || h == null) return null;
+  if (h > 0) txt = nick(g.home) + " favored by " + trim(h);
+  else if (a > 0) txt = nick(g.away) + " favored by " + trim(a);
+  else txt = "no favorite";
+  return "Sportsbooks' numbers: " + txt + ". Implied team totals: " + nick(g.away) + " " + trim(g.it[g.away]) + ", " + nick(g.home) + " " + trim(g.it[g.home]) + ".";
+}
+function weatherText(g) {
+  if (g.indoor) return "Played indoors.";
+  if (g.tf == null) return null;
+  var t = "Forecast for the game: " + g.tf + " F, wind " + g.wm + " mph";
+  if (g.fw && g.fc) t += " (windy and cold)"; else if (g.fw) t += " (windy)"; else if (g.fc) t += " (cold)";
+  return t + ".";
+}
+function renderGame(host) {
+  var g = GAMES[state.game];
+  if (!g) return;
+  var done = played(g), card = el("article", "game"), head = el("div", "game-head");
+  head.appendChild(el("h2", null, full(g.away) + " at " + full(g.home)));
+  head.appendChild(el("span", "muted num", etText(g.k) + (done ? DOT + "kicked off" : "")));
+  card.appendChild(head);
+  var notes = [];
+  if (done) notes.push("This game has kicked off. The numbers are the last ones made before kickoff.");
+  var lt = lineText(g); if (lt) notes.push(lt);
+  var wt = done ? null : weatherText(g); if (wt) notes.push(wt);
+  if (notes.length) card.appendChild(el("p", "lines-note", notes.join(" ")));
+  var teams = el("div", "teams");
+  teams.appendChild(teamBlock(g, g.away)); teams.appendChild(teamBlock(g, g.home));
+  card.appendChild(teams);
+  host.appendChild(card);
+}
+function chips(hostId, items, current, onPick) {
+  var host = document.getElementById(hostId); host.textContent = "";
+  items.forEach(function (it) {
+    var b = el("button", "chip" + (it[2] ? " played" : ""), it[1]); b.type = "button";
+    b.setAttribute("aria-pressed", it[0] === current ? "true" : "false");
+    b.addEventListener("click", function () { onPick(it[0]); render(); });
+    host.appendChild(b);
+  });
+}
+function render() {
+  chips("views", [["pos", "By position"], ["game", "By game"]], state.view, function (v) { state.view = v; });
+  chips("poss", POS.map(function (p) { return [p[0], p[1]]; }), state.pos, function (v) { state.pos = v; });
+  chips("gamesel", DATA.games.map(function (g) {
+    var when = new Date(g.k).toLocaleString("en-US", ET_SHORT);
+    return [g.id, g.away + " at " + g.home + DOT + (played(g) ? "played" : when), played(g)];
+  }), state.game, function (v) { state.game = v; });
+  document.getElementById("pos-wrap").hidden = state.view !== "pos";
+  document.getElementById("game-wrap").hidden = state.view !== "game";
+  var host = document.getElementById("main"); host.textContent = "";
+  if (state.view === "pos") renderPos(host); else renderGame(host);
+}
+function calTable(title, rows) {
+  var t = el("table", "cal num");
+  t.appendChild(el("caption", null, title));
+  var head = el("tr");
+  ["Model said", "Players", "Average chance given", "How often it happened"].forEach(function (h) { head.appendChild(el("th", null, h)); });
+  t.appendChild(head);
+  rows.forEach(function (r) {
+    var tr = el("tr");
+    [r.band, String(r.n), r.said + "%", r.hit + "%"].forEach(function (c) { tr.appendChild(el("td", null, c)); });
+    t.appendChild(tr);
+  });
+  return t;
+}
+(function init() {
+  DATA.games.forEach(function (g) { GAMES[g.id] = g; });
+  var open = DATA.games.filter(function (g) { return !played(g); });
+  state.game = (open[0] || DATA.games[0] || {}).id || null;
+  var nDone = DATA.games.length - open.length;
+  var status = "Week " + DATA.week + " of the " + DATA.season + " season. Numbers made " + etText(DATA.made) + ". " +
+    (open.length === 1 ? "1 game" : open.length + " games") + " still to play" + (nDone ? ", " + nDone + " already kicked off" : "") + ".";
+  status += DATA.live ? " Who is out: ESPN's injury report, checked " + etText(DATA.built) + "." : " Who is out: the teams' reports as of the model run (the live check did not run).";
+  status += " The page is rebuilt after each model run: late Tuesday night, then Thursday, Saturday, Sunday morning and Monday. On game days it is also rebuilt after teams name their inactive players, about 90 minutes before each kickoff.";
+  document.getElementById("status").textContent = status;
+  var t = DATA.thr;
+  document.getElementById("defs").textContent = "Running backs, wide receivers and tight ends are scored in PPR (a point per catch); quarterbacks get 4 points per passing touchdown. A startable week is " +
+    t.QB[0] + " points or more for a quarterback, " + t.RB[0] + " for a running back, " + t.WR[0] + " for a wide receiver and " + t.TE[0] +
+    " for a tight end. A boom week is " + t.QB[1] + ", " + t.RB[1] + ", " + t.WR[1] + " and " + t.TE[1] + ". By position, the list shows players at " +
+    DATA.cut + "% or better to start unless you ask for everyone.";
+  var cal = document.getElementById("cal"), c = DATA.cal;
+  if (c && c.start.length) {
+    document.getElementById("calnote").textContent = "Every player the model rated in weeks " + c.weeks[0] + " to " + c.weeks[1] + " who then played (" +
+      c.n + " player-weeks), grouped by the chance the model gave. If the chances are honest, the last two columns match. Where they differ, trust the last one. Groups with fewer than " + c.min_n + " players are left out.";
+    cal.appendChild(calTable("Startable week", c.start));
+    cal.appendChild(calTable("Boom week", c.boom));
+  } else document.getElementById("calnote").textContent = "No graded weeks yet this season.";
+  var h = (location.hash || "").slice(1);
+  if (h === "game") state.view = "game";
+  else if (posDef(h)) state.pos = h;
+  render();
+})();
+</script>
+</body>
+</html>
