@@ -5,16 +5,17 @@
   Game-day refresh of the public /nfl page (scripts/site_refresh.sh): rebuild
   the page with a fresh read of who is out and publish it. No model run.
 
-  Times are the Mini's local time (Eastern), a few minutes after each
-  inactives deadline (90 minutes before kickoff), with a second pass for late
-  updates:
-    Sunday    11:37, 11:50, 12:20   1:00 pm games (inactives 11:30)
-              14:42, 15:02, 15:20   4:05 and 4:25 pm games (2:35, 2:55)
-              18:57, 19:15          Sunday night (6:50)
-    Monday    18:52, 19:10          Monday night (6:45)
-    Thursday  18:52, 19:10          Thursday night (6:45)
-    Saturday  11:37, 15:02, 18:57   late-season Saturday games; a no-op
-                                    otherwise (unchanged page = no commit)
+  Times are the Mini's local time (Eastern). On Sunday the rescore agent
+  (com.boxscoreprophet.cadence.rescore) re-scores and republishes at 11:40,
+  14:45 and 18:55, ten minutes after each inactives deadline; this job
+  follows up between and after those runs, so a late status change still
+  reaches the page. It never overlaps a rescore (each takes about 7 minutes).
+    Sunday    11:55, 12:20, 12:45   1:00 pm games
+              15:05, 15:25          4:05 and 4:25 pm games
+              19:15, 19:40          Sunday night
+    Monday    18:52, 19:10          Monday night (inactives 6:45)
+    Thursday  18:52, 19:10          Thursday night (inactives 6:45)
+    Saturday  11:37, 15:02, 18:57   late-season Saturday games
   Not covered: morning games abroad (9:30 am kickoff, inactives 8:00).
 
   Install on the Mini, from the repo root:
@@ -55,12 +56,7 @@
     <dict>
       <key>Weekday</key><integer>0</integer>
       <key>Hour</key><integer>11</integer>
-      <key>Minute</key><integer>37</integer>
-    </dict>
-    <dict>
-      <key>Weekday</key><integer>0</integer>
-      <key>Hour</key><integer>11</integer>
-      <key>Minute</key><integer>50</integer>
+      <key>Minute</key><integer>55</integer>
     </dict>
     <dict>
       <key>Weekday</key><integer>0</integer>
@@ -69,28 +65,28 @@
     </dict>
     <dict>
       <key>Weekday</key><integer>0</integer>
-      <key>Hour</key><integer>14</integer>
-      <key>Minute</key><integer>42</integer>
+      <key>Hour</key><integer>12</integer>
+      <key>Minute</key><integer>45</integer>
     </dict>
     <dict>
       <key>Weekday</key><integer>0</integer>
       <key>Hour</key><integer>15</integer>
-      <key>Minute</key><integer>2</integer>
+      <key>Minute</key><integer>5</integer>
     </dict>
     <dict>
       <key>Weekday</key><integer>0</integer>
       <key>Hour</key><integer>15</integer>
-      <key>Minute</key><integer>20</integer>
-    </dict>
-    <dict>
-      <key>Weekday</key><integer>0</integer>
-      <key>Hour</key><integer>18</integer>
-      <key>Minute</key><integer>57</integer>
+      <key>Minute</key><integer>25</integer>
     </dict>
     <dict>
       <key>Weekday</key><integer>0</integer>
       <key>Hour</key><integer>19</integer>
       <key>Minute</key><integer>15</integer>
+    </dict>
+    <dict>
+      <key>Weekday</key><integer>0</integer>
+      <key>Hour</key><integer>19</integer>
+      <key>Minute</key><integer>40</integer>
     </dict>
     <dict>
       <key>Weekday</key><integer>1</integer>

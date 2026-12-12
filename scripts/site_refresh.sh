@@ -10,7 +10,7 @@
 # Runs from launchd (deploy/launchd/com.merritt.boxscore-prophet.site-refresh.plist)
 # shortly after each inactives deadline. Does nothing unless the machine is
 # armed with a .site_publish_armed file in the repo root (same flag as the
-# hook in earnest_cron.sh). Touches no tracked file and makes no commit in
+# hook in earnest_run.sh). Touches no tracked file and makes no commit in
 # this repo, so it cannot dirty the tree the production runs need clean.
 #
 # Usage: scripts/site_refresh.sh [--no-push]

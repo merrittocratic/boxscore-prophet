@@ -39,9 +39,12 @@ pff_experimentation/
 # output, so the raw candidate file adds nothing kept and never needs to
 # sync between machines.
 data/news_overrides_*.csv
+# Live status file: same-run intermediate written by 10b0, read by the 10b
+# slate builders; its effect is in report_status in the tracked ledger.
+data/live_status_*.csv
 
 # Public /nfl page: the template is tracked (exception to *.html above), the
-# built page and the arming flag for the cron hook are not.
+# built page and the arming flag for the page hook in earnest_run.sh are not.
 !site/*.template.html
 site_build/
 .site_publish_armed

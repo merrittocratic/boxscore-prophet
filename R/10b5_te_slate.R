@@ -499,7 +499,7 @@ slate <- roster |>
             by = c("game_id", "posteam"))
 
 inj <- tryCatch(
-  load_season_or_empty(nflreadr::load_injuries, TARGET_SEASON) |>
+  load_injuries_live(TARGET_SEASON, TARGET_WEEK, live = !hindcast) |>
     filter(week == TARGET_WEEK) |>
     select(player_id = gsis_id, report_status, practice_status) |>
     distinct(player_id, .keep_all = TRUE),

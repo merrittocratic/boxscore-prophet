@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Weekly production runner for Earnest (MacMini cron). Laptop = stage: the
+# Weekly production runner for Earnest (MacMini launchd). Laptop = stage: the
 # same script must run identically in both places.
 #
 # Usage: scripts/weekly_run.sh full|rescore [season] [week]
@@ -70,6 +70,11 @@ if [ "$MODE" = "full" ]; then
 fi
 
 run R/10b_weekly_slate.R   "$SEASON" "$WEEK"   # game slate + kickoff weather
+# Live player status (2026-12-12): ESPN's injury feed, so a player ruled out
+# or named inactive after the Friday report is Out before the slates build.
+# Never blocks: on failure it removes its file and the slates use the plain
+# injury report.
+run R/10b0_live_status.R   "$SEASON" "$WEEK" || true
 run R/10b2_player_slate.R  "$SEASON" "$WEEK"
 run R/10b3_wr_slate.R      "$SEASON" "$WEEK"
 run R/10b5_te_slate.R      "$SEASON" "$WEEK"

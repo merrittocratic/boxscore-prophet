@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# scripts/earnest_setup.sh -- MacMini production preflight + crontab arming.
+# scripts/earnest_setup.sh -- MacMini production preflight + launchd arming.
 # Run ON THE MACMINI from the repo root (or any path; it cds itself).
 #
 #   bash scripts/earnest_setup.sh          # preflight only (default, safe)
-#   bash scripts/earnest_setup.sh --arm    # preflight, then install crontab
+#   bash scripts/earnest_setup.sh --arm    # preflight, then install the launchd agents
 #
 # Preflight checks everything the cadence needs; --arm refuses unless all
-# checks pass. Arming is idempotent: the crontab block is marked and
-# replaced wholesale on re-run. Per README, arm during the early-September
+# checks pass. Arming is idempotent: the launchd agents are regenerated
+# and reloaded wholesale on re-run. Per README, arm during the early-September
 # pass -- an August arm would publish W1 boards built on NA Vegas lines
 # and incomplete rookie ids.
 
@@ -77,8 +77,8 @@ fi
 
 # --- environment --------------------------------------------------------
 TZN=$(date +%Z)
-case "$TZN" in EST|EDT) ok "system timezone: $TZN (crontab times are ET)";;
-  *) bad "system timezone is $TZN -- crontab lines assume ET; adjust times or TZ";;
+case "$TZN" in EST|EDT) ok "system timezone: $TZN (schedule times are ET)";;
+  *) bad "system timezone is $TZN -- the launchd schedule assumes ET; adjust times or TZ";;
 esac
 AVAIL_GB=$(df -g . | awk 'NR==2 {print $4}')
 [ "$AVAIL_GB" -ge 5 ] && ok "disk: ${AVAIL_GB}GB free" || warn "disk: only ${AVAIL_GB}GB free"
@@ -94,8 +94,12 @@ echo "== preflight clean =="
 # launchd, not cron (2026-09-06): the MacMini is launchd-only -- Earnest
 # confirmed com.vix.cron is not registered, and every other periodic job
 # on the machine (including the news-capture agent) is a launchd plist.
-# Same times as the old crontab block: full Tue 23:30, rescore Thu/Sat/
-# Mon 15:00 + Sun 08:00 (all local ET, checked in preflight). RunAtLoad
+# Times (all local ET, checked in preflight): full Tue 23:30; rescore
+# Thu/Sat/Mon 15:00 and Sun 08:00, plus (2026-12-12) Sun 11:40, 14:45 and
+# 18:55 -- ten minutes after each Sunday inactives deadline (11:30 for the
+# 1:00 games, 2:35 for 4:05, 6:50 for the night game), so the board is
+# re-scored with game-day inactives applied (R/10b0_live_status.R). A
+# rescore takes about 7 minutes and only re-scores games not yet kicked off. RunAtLoad
 # is deliberately absent -- arming must never fire a production run.
 # Idempotent: plists are regenerated and reloaded wholesale on re-run.
 # Any stale crontab block from the pre-launchd version is removed.
@@ -113,7 +117,7 @@ write_cadence_plist() {  # $1 label-suffix  $2 mode  $3 calendar-xml
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>$REPO/scripts/earnest_cron.sh</string>
+    <string>$REPO/scripts/earnest_run.sh</string>
     <string>$2</string>
   </array>
   <key>StartCalendarInterval</key>
@@ -138,6 +142,9 @@ if [ "${1:-}" = "--arm" ]; then
     <dict><key>Weekday</key><integer>4</integer><key>Hour</key><integer>15</integer><key>Minute</key><integer>0</integer></dict>
     <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>15</integer><key>Minute</key><integer>0</integer></dict>
     <dict><key>Weekday</key><integer>0</integer><key>Hour</key><integer>8</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Weekday</key><integer>0</integer><key>Hour</key><integer>11</integer><key>Minute</key><integer>40</integer></dict>
+    <dict><key>Weekday</key><integer>0</integer><key>Hour</key><integer>14</integer><key>Minute</key><integer>45</integer></dict>
+    <dict><key>Weekday</key><integer>0</integer><key>Hour</key><integer>18</integer><key>Minute</key><integer>55</integer></dict>
     <dict><key>Weekday</key><integer>1</integer><key>Hour</key><integer>15</integer><key>Minute</key><integer>0</integer></dict>
   </array>'
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # scripts/draft_content.sh -- fire a content-drafting skill headlessly via
-# Claude Code (NOT OpenClaw/Earnest), separate from earnest_cron.sh so a
+# Claude Code (NOT OpenClaw/Earnest), separate from earnest_run.sh so a
 # failure here can never block or corrupt the real scoring pipeline.
 #
 # Design constraints from the 2026-08-24 automation test (see HANDOFF.md
@@ -8,7 +8,7 @@
 # memory) -- every one of these exists because of something that actually
 # went wrong or was flagged as a real risk during that test, not by default
 # caution:
-#   - Never inline in earnest_cron.sh: a stuck/failed draft attempt must not
+#   - Never inline in earnest_run.sh: a stuck/failed draft attempt must not
 #     touch the scoring/commit/push pipeline at all.
 #   - Hard timeout on the headless call: no TTY exists to rescue a hang.
 #   - Zero writes inside this repo: a stray file here would trip Earnest's
@@ -16,7 +16,7 @@
 #     logs OUTSIDE the repo entirely (~/logs/draft-content/) for that reason,
 #     and verifies the tree is still clean after the skill runs.
 #   - Fire on evidence Earnest's run actually completed (a fresh commit),
-#     not a guessed time offset after its known cron slot.
+#     not a guessed time offset after its known scheduled slot.
 #   - Every outcome gets a Telegram notification, including a correct
 #     decline -- the whole point of building this was that a decline
 #     silently reaching nobody is indistinguishable from a forgotten week.
@@ -33,7 +33,7 @@ set -uo pipefail
 # shell's -- found the hard way when `claude` resolved fine by hand but
 # exited 127 (command not found) under this script. Prepending here means
 # it doesn't matter what shell or context invokes this (manual test, or
-# eventually cron, which has an even sparser PATH than this).
+# eventually launchd, which has an even sparser PATH than this).
 export PATH="/opt/homebrew/bin:$PATH"
 cd "$(dirname "$0")/.."
 
@@ -132,7 +132,7 @@ if [ "$COMMIT_AGE" -gt "$MAX_COMMIT_AGE_SECS" ]; then
 fi
 
 # ---------------------------------------------------------------------------
-# 2. Clean-tree guard, same spirit as earnest_cron.sh's own pre-guard --
+# 2. Clean-tree guard, same spirit as earnest_run.sh's own pre-guard --
 #    if something's already dirty, don't add a headless Claude session on
 #    top of unknown state.
 # ---------------------------------------------------------------------------

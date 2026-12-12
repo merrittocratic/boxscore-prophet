@@ -290,6 +290,61 @@ load_season_or_empty <- function(loader, season) {
   primary
 }
 
+# Injury report for the slate builders, with the live status file applied
+# (added 2026-12-12). R/10b0_live_status.R writes
+# data/live_status_<season>_w<week>.csv at the start of every run from ESPN's
+# feed; here it can only ESCALATE a player's status for the target week
+# (-> Doubtful or Out), never clear one. That is what gets a game-day
+# inactive, or a player ruled out on Saturday, off the slate and into the
+# "player above him is out" features without waiting for nflverse.
+# live = FALSE (hindcast) or no file: the plain report, unchanged.
+LIVE_STATUS_MAX_AGE_MIN <- 60   # an older file belongs to an earlier run
+INJ_SEVERITY <- c(Questionable = 1L, Doubtful = 2L, Out = 3L)
+
+load_injuries_live <- function(season, week, live = TRUE) {
+  inj <- load_season_or_empty(nflreadr::load_injuries, season)
+  path <- sprintf("data/live_status_%d_w%02d.csv", season, week)
+  if (!live || !file.exists(path)) return(inj)
+  age_min <- as.numeric(difftime(Sys.time(), file.mtime(path), units = "mins"))
+  if (age_min > LIVE_STATUS_MAX_AGE_MIN) {
+    cli::cli_alert_warning("Live status file is {round(age_min)} min old; ignored")
+    return(inj)
+  }
+  out <- tryCatch({
+    ls <- readr::read_csv(path, col_types = readr::cols(.default = readr::col_character())) |>
+      dplyr::filter(report_status %in% c("Doubtful", "Out")) |>
+      dplyr::distinct(player_id, .keep_all = TRUE)
+    sev <- function(x) dplyr::coalesce(unname(INJ_SEVERITY[x]), 0L)
+    live_status <- setNames(ls$report_status, ls$player_id)
+    hit <- !is.na(inj$gsis_id) & inj$week == week & inj$gsis_id %in% ls$player_id
+    new_status <- unname(live_status[inj$gsis_id[hit]])
+    raise <- sev(new_status) > sev(inj$report_status[hit])
+    inj$report_status[which(hit)[raise]] <- new_status[raise]
+    add <- ls |> dplyr::filter(!player_id %in% inj$gsis_id[inj$week == week])
+    if (nrow(add)) {
+      rows <- inj[rep(NA_integer_, nrow(add)), , drop = FALSE]
+      rows$season <- season
+      rows$week <- week
+      rows$game_type <- "REG"
+      rows$gsis_id <- add$player_id
+      rows$report_status <- add$report_status
+      if ("team" %in% names(rows)) rows$team <- add$team
+      if ("position" %in% names(rows)) rows$position <- add$position
+      if ("full_name" %in% names(rows)) rows$full_name <- add$player_name
+      if ("date_modified" %in% names(rows) && inherits(rows$date_modified, "POSIXct")) {
+        rows$date_modified <- Sys.time()
+      }
+      inj <- dplyr::bind_rows(inj, rows)
+    }
+    cli::cli_alert_info("Live status applied: {sum(raise)} report row(s) escalated, {nrow(add)} player(s) added as Out/Doubtful")
+    inj
+  }, error = function(e) {
+    cli::cli_alert_warning("Live status file unreadable ({conditionMessage(e)}); ignored")
+    NULL
+  })
+  if (is.null(out)) inj else out
+}
+
 # Robust PBP fetch with a longer timeout + retry (2026-09-09). DIFFERENT
 # root cause from load_season_or_empty above: play_by_play files are
 # large, and the base R default download timeout (options("timeout"),

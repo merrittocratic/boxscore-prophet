@@ -4,7 +4,7 @@
 # (columns: player_name, position, ecr_rank [, ecr_best, ecr_worst, team]).
 #
 # KEY (parallel pathways, Steve 2026-07-26; never in the repo or env files):
-#   MacMini (Earnest, headless cron): macOS keychain --
+#   MacMini (Earnest, headless launchd job): macOS keychain --
 #     security add-generic-password -a fantasypros -s fantasypros-api-key -w '<key>'
 #   Laptop (Manfred, interactive): 1Password item "Fantasy Pros API Key",
 #     credential field, via `op` CLI (desktop-app integration unlocks it).

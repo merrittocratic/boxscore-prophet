@@ -1188,7 +1188,7 @@ rather than an emergency rebuild.
                           in the CSVs. Hindcast demo: 2025-W15.
 ```
 
-Laptop = stage, MacMini (Earnest) = production; same scripts, cron on the
+Laptop = stage, MacMini (Earnest) = production; same scripts, launchd on the
 MacMini via scripts/weekly_run.sh (modes: full | rescore; season/week
 auto-detect = week of the earliest future REG kickoff).
 
@@ -1205,7 +1205,8 @@ ANNUAL OFFSEASON CHORES (Manfred, before Week 1):
      never depend on this; slates pull lines from nflverse schedules.
   3. Early-September pass: re-run R/10e0_rookie_crosswalk.R (rookie
      gsis ids firm up late August), check the ECR name-alias report on
-     the first real W1 slate, then arm the crontab.
+     the first real W1 slate, then arm the launchd agents
+     (bash scripts/earnest_setup.sh --arm).
 
 IN-SEASON CADENCE (decided 2026-07-18, kickoff-aware). 10c only scores
 games whose kickoff is still in the future (AS_OF env overrides the clock
@@ -1213,19 +1214,21 @@ for tests/replays; a fully-past week auto-runs as hindcast) and appends
 every run to output/10c_ledger_<wtag>.csv. A played game is NEVER
 re-scored: receipts grade the LATEST pre-kickoff ledger row per player.
 
-    # Earnest crontab (times ET; MacMini local tz). Installed/managed by
-    # scripts/earnest_setup.sh --arm; entrypoint is earnest_cron.sh, which
+    # Earnest schedule (times ET; MacMini local tz). launchd agents
+    # com.boxscoreprophet.cadence.full and .rescore, generated and loaded
+    # by scripts/earnest_setup.sh --arm (never cron: the Mini is
+    # launchd-only). Entrypoint is scripts/earnest_run.sh, which
     # wraps weekly_run.sh with the git cadence (clean-tree guard -> ff-only
     # pull -> run -> commit outputs -> push), then refreshes output/latest/
     # and sends a Telegram summary + 5-image media group via OpenClaw when
     # scripts/earnest_delivery.env is configured. Preflight first:
     # earnest_setup.sh with no args checks git/R/deps/keychain/artifacts and
     # refuses to arm dirty.
-    30 23 * * 2  earnest_cron.sh full      # Tue: retrain + W+1 slate; models freeze
-    0  15 * * 4  earnest_cron.sh rescore   # Thu: TNF lock (Wed injury desigs + weather)
-    0  15 * * 6  earnest_cron.sh rescore   # Sat: late-season Sat slates (no-op refresh otherwise)
-    0  8  * * 0  earnest_cron.sh rescore   # Sun: main lock, before 9:30am ET internationals
-    0  15 * * 1  earnest_cron.sh rescore   # Mon: MNF lock + Monday receipts
+    Tue 23:30  earnest_run.sh full      # Tue: retrain + W+1 slate; models freeze
+    Thu 15:00  earnest_run.sh rescore   # Thu: TNF lock (Wed injury desigs + weather)
+    Sat 15:00  earnest_run.sh rescore   # Sat: late-season Sat slates (no-op refresh otherwise)
+    Sun 08:00  earnest_run.sh rescore   # Sun: main lock, before 9:30am ET internationals
+    Mon 15:00  earnest_run.sh rescore   # Mon: MNF lock + Monday receipts
 
 RECEIPTS TIMING (Steve 2026-07-18): Monday-with-pending -- the Monday run
 publishes receipts with MNF statements listed as "still on the board";

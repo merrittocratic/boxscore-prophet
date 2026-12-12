@@ -256,7 +256,7 @@ Split of responsibilities:
 
 2026-08-24: `scripts/draft_content.sh` fires `/movers-column` or
 `/on-the-record` off Earnest's own cadence via headless Claude Code,
-entirely separate from `earnest_cron.sh`. Verified end-to-end for real on
+entirely separate from `earnest_run.sh`. Verified end-to-end for real on
 the Mac Mini (`DRAFT_CONTENT_MAX_COMMIT_AGE_SECS=999999 bash
 scripts/draft_content.sh movers-column`): preflight, evidence gate,
 clean-tree guard, the headless fire itself, the post-run tripwire, and a
@@ -284,9 +284,9 @@ in the `earnest-content-automation` memory; original design notes below:
   Saturday of Week 3 (~2026-09-26, needs 2 prior graded weeks);
   `/on-the-record` first draftable Week 2's Tuesday (needs only 1).
 
-**Before this touches Earnest's real cron**, it must (Steve's own
+**Before this touches Earnest's real schedule**, it must (Steve's own
 non-negotiables, not suggestions): live in a SEPARATE script, never
-inline in `earnest_cron.sh`; carry a hard timeout on every headless call;
+inline in `earnest_run.sh`; carry a hard timeout on every headless call;
 make zero writes inside `boxscore-prophet/` (a stray file there would
 trip Earnest's clean-tree guard and silently block the next real run);
 fire off evidence the data is fresh, not a guessed time offset; and
@@ -307,7 +307,7 @@ the real Week 1 board from being committed too -- reverted (`4b295ae`)
 before it shipped; a separate scratch path is the agreed fix for
 test-run cleanup instead.
 
-Not wired to cron yet -- that's the next real step, once you're
+Not wired to a launchd job yet -- that's the next real step, once you're
 comfortable arming something whose success path is still unverified.
 
 ## FOR EARNEST: team-code fix landed 2026-08-09 (read before arming)
@@ -379,9 +379,9 @@ it downstream.
 - Movers pipeline (10g) built, wired into the runner, and pushed;
   smoke-tested on 2025 W13-15 (deltas center ~0, median |move| 3pp).
   NOT yet exercised on a live multi-week ledger.
-- Earnest's cron is BUILT but NOT ARMED. September pass before
+- Earnest's launchd cadence is BUILT but NOT ARMED. September pass before
   Week 1: re-run rookie crosswalk (~12 pending GSIS IDs), confirm
-  ECR aliases, remove any legacy direct `weekly_run.sh` cron lines,
+  ECR aliases, remove any legacy direct `weekly_run.sh` crontab lines,
   run `earnest_setup.sh --arm`, babysit the first Tuesday (confirm
   the movers digest renders on a real manifest).
 - Season teaser committed at `content/2026_season_teaser.md` with
@@ -395,13 +395,13 @@ it downstream.
 
 Run these steps ON THE MAC MINI itself, or from an SSH shell into the
 Mac Mini. Do not run them on Manfred/laptop; they validate and modify
-production-local cron, keychain, repo state, and OpenClaw delivery.
+production-local launchd agents, keychain, repo state, and OpenClaw delivery.
 
 Recommended sequence:
 
 1. SSH to the Mac Mini, then `cd ~/.openclaw/workspace/boxscore-prophet`
-2. `git status` should be clean; `git pull --ff-only` before touching cron
-3. Remove any old cron entries that call `scripts/weekly_run.sh`
+2. `git status` should be clean; `git pull --ff-only` before touching the schedule
+3. Remove any old crontab entries that call `scripts/weekly_run.sh`
    directly, they bypass the production wrapper
 4. Run `bash scripts/earnest_setup.sh` and confirm preflight passes
 5. Re-check rookie crosswalk / pending GSIS IDs and ECR alias sanity
@@ -410,21 +410,29 @@ Recommended sequence:
    position and no team-code warning in the log
 6. When ready to arm for the live season, run
    `bash scripts/earnest_setup.sh --arm`
-7. Babysit the first Tuesday full run: confirm `earnest_cron.sh`
+7. Babysit the first Tuesday full run: confirm `earnest_run.sh`
    commits/pushes outputs, refreshes `output/latest/`, and sends the
    Telegram summary/media cleanly
 
-Managed cron block that `earnest_setup.sh --arm` installs:
+Schedule that `earnest_setup.sh --arm` installs. These are launchd
+agents, not cron: the Mini is launchd-only, and arming also removes any
+crontab block left from before 2026-09-06.
 
-```cron
-# BEGIN boxscore-prophet cadence (managed by earnest_setup.sh)
-30 23 * * 2  bash /Users/merrittocracyclaw/.openclaw/workspace/boxscore-prophet/scripts/earnest_cron.sh full    >> /Users/merrittocracyclaw/.openclaw/workspace/boxscore-prophet/logs/cron.log 2>&1
-0  15 * * 4  bash /Users/merrittocracyclaw/.openclaw/workspace/boxscore-prophet/scripts/earnest_cron.sh rescore >> /Users/merrittocracyclaw/.openclaw/workspace/boxscore-prophet/logs/cron.log 2>&1
-0  15 * * 6  bash /Users/merrittocracyclaw/.openclaw/workspace/boxscore-prophet/scripts/earnest_cron.sh rescore >> /Users/merrittocracyclaw/.openclaw/workspace/boxscore-prophet/logs/cron.log 2>&1
-0  8  * * 0  bash /Users/merrittocracyclaw/.openclaw/workspace/boxscore-prophet/scripts/earnest_cron.sh rescore >> /Users/merrittocracyclaw/.openclaw/workspace/boxscore-prophet/logs/cron.log 2>&1
-0  15 * * 1  bash /Users/merrittocracyclaw/.openclaw/workspace/boxscore-prophet/scripts/earnest_cron.sh rescore >> /Users/merrittocracyclaw/.openclaw/workspace/boxscore-prophet/logs/cron.log 2>&1
-# END boxscore-prophet cadence
-```
+| Agent label | Runs | When (Eastern, Mini local time) |
+|---|---|---|
+| `com.boxscoreprophet.cadence.full` | `scripts/earnest_run.sh full` | Tue 23:30 |
+| `com.boxscoreprophet.cadence.rescore` | `scripts/earnest_run.sh rescore` | Thu 15:00, Sat 15:00, Sun 08:00, Mon 15:00 |
+| `com.merritt.boxscore-prophet.site-refresh` | `scripts/site_refresh.sh` | game days, after each inactives deadline (see the plist) |
+
+The two cadence plists are generated into `~/Library/LaunchAgents` by
+`earnest_setup.sh --arm` (stdout and stderr go to `logs/cron.log`, a
+file name kept from the old setup). The site-refresh plist is committed
+at `deploy/launchd/` and installed by hand; its header has the commands.
+Check any of them with `launchctl print gui/$(id -u)/<label>`.
+
+`scripts/earnest_cron.sh` is a one-line shim that hands over to
+`earnest_run.sh`, kept so agents installed before the 2026-12-12 rename
+keep working. Delete it after the next `--arm` on the Mini.
 
 10g movers automation status:
 
@@ -436,7 +444,7 @@ Managed cron block that `earnest_setup.sh --arm` installs:
   summary
 - The written MOVERS column draft is still a separate content step via
   the `/movers-column` skill to
-  `~/content/draft/w<NN>_movers_column.md`; cron does not auto-draft
+  `~/content/draft/w<NN>_movers_column.md`; the scheduled run does not auto-draft
   the Substack post
 
 ## Where to read deeper

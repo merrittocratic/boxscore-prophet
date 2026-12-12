@@ -43,6 +43,7 @@ suppressPackageStartupMessages({
   library(tidyverse)
   library(jsonlite)
 })
+source("R/10b0_live_status_fns.R")
 
 args <- commandArgs(trailingOnly = TRUE)
 LIVE_STATUS <- !"--no-live" %in% args
@@ -72,10 +73,6 @@ BAND_LABELS <- c("under 10%", "10 to 25%", "25 to 40%", "40 to 55%", "55% or mor
 PRACTICE_CODE <- c("Did Not Participate In Practice" = "dnp",
                    "Limited Participation in Practice" = "lim",
                    "Full Participation in Practice" = "full")
-
-ESPN_INJURIES <- "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries"
-ESPN_TEAM     <- c(LAR = "LA", WSH = "WAS")     # ESPN code -> schedule code
-ESPN_PLAYING  <- c("Active", "Questionable", "Probable", "Day-To-Day")
 
 cap_pct <- function(p) as.integer(round(100 * pmin(pmax(p, DISPLAY_FLOOR), DISPLAY_CEIL)))
 need <- function(path) {
@@ -190,48 +187,17 @@ players <- bind_rows(open_players, locked_players) |>
 if (anyDuplicated(players$id)) stop("a player appears in both an open and a started game")
 
 # -- live status overlay (ESPN), for games still to play ----------------------
-name_key <- function(x) {
-  x <- tolower(iconv(x, to = "ASCII//TRANSLIT", sub = ""))
-  x <- gsub("[^a-z ]", "", x)
-  x <- gsub(" (jr|sr|ii|iii|iv|v)$", "", x)
-  gsub(" +", " ", trimws(x))
-}
-fetch_espn <- function() {
-  resp <- httr2::request(ESPN_INJURIES) |>
-    httr2::req_user_agent("Mozilla/5.0") |>
-    httr2::req_timeout(30) |>
-    httr2::req_retry(max_tries = 3) |>
-    httr2::req_perform()
-  teams <- httr2::resp_body_json(resp)$injuries
-  map_dfr(teams, function(tm) {
-    map_dfr(tm$injuries, function(x) {
-      tibble(name = x$athlete$displayName %||% NA_character_,
-             p = x$athlete$position$abbreviation %||% NA_character_,
-             espn_team = x$athlete$team$abbreviation %||% NA_character_,
-             espn_status = x$status %||% NA_character_,
-             espn_date = x$date %||% NA_character_)
-    })
-  })
-}
 live <- NULL
 if (LIVE_STATUS) {
-  live <- tryCatch(fetch_espn(), error = function(e) {
+  live <- tryCatch(as_tibble(fetch_espn_status()), error = function(e) {
     message("[10j] WARN: live status not read (", conditionMessage(e), ")")
     NULL
   })
-  if (!is.null(live) && nrow(live) < 50) {
-    message("[10j] WARN: live status feed looks empty (", nrow(live), " rows); ignored")
-    live <- NULL
-  }
 }
 live_moved <- 0L
 if (!is.null(live)) {
   live <- live |>
-    filter(!is.na(name), !is.na(espn_status), p %in% c("QB", "RB", "WR", "TE")) |>
-    mutate(key = name_key(name),
-           espn_team = coalesce(unname(ESPN_TEAM[espn_team]), espn_team)) |>
-    arrange(desc(espn_date)) |>
-    distinct(key, p, espn_team, .keep_all = TRUE) |>
+    filter(p %in% c("QB", "RB", "WR", "TE")) |>
     add_count(key, p, name = "n_same")
   open_game <- games$game_id[!games$locked]
   hit <- players |>

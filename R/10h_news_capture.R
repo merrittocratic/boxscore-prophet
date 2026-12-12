@@ -20,7 +20,7 @@
 #   - heartbeat line per run in <dir>/logs/capture.log
 #   - 3 consecutive failed runs -> <dir>/ALERT_news_capture flag file
 #     (surfaced in the Tuesday cadence check); cleared on next success
-#   - always exits 0 (cron-safe)
+#   - always exits 0 (safe under launchd)
 #
 # Usage: Rscript R/10h_news_capture.R
 #   env NEWS_CAPTURE_DIR overrides the archive location.

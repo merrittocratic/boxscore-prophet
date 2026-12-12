@@ -511,7 +511,7 @@ slate <- roster |>
 # Injury context (report + practice status; the DNP-progression FEATURE
 # family is ablation ladder rung 1, built separately)
 inj <- tryCatch(
-  load_season_or_empty(nflreadr::load_injuries, TARGET_SEASON) |>
+  load_injuries_live(TARGET_SEASON, TARGET_WEEK, live = !hindcast) |>
     filter(week == TARGET_WEEK) |>
     select(player_id = gsis_id, report_status, practice_status) |>
     distinct(player_id, .keep_all = TRUE),
@@ -531,7 +531,7 @@ cli_alert_success("Slate: {nrow(slate)} rows | injuries matched: {sum(!is.na(sla
 source("R/11b_injury_state_fns.R")
 
 inj_slim_states <- clean_injury_reports(
-  load_season_or_empty(nflreadr::load_injuries, TARGET_SEASON),
+  load_injuries_live(TARGET_SEASON, TARGET_WEEK, live = !hindcast),
   lock_table = if (hindcast) build_lock_table(TARGET_SEASON) else NULL,
   mask = hindcast
 )
