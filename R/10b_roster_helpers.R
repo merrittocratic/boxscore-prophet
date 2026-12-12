@@ -53,6 +53,10 @@ normalize_team_codes <- function(x, valid_codes) {
   x
 }
 
+# Weekly-roster statuses that keep a player on the slate (see the
+# availability filter in build_exante_roster).
+ROSTER_AVAILABLE <- c("ACT", "INA")
+
 # known_ids: player_ids that belong to this position under the FROZEN
 # layer's definition ("ever rostered at pos, any season") -- catches
 # position converts (e.g. a WR-table player currently listed TE) whose
@@ -79,6 +83,9 @@ build_exante_roster <- function(pos, target_season, target_week,
   # scored by two position models with different probabilities (2026 W4:
   # Waller/J.Johnson on both WR and TE slates; 10 cross-slate dupes total).
   pos_now <- tibble::tibble(player_id = character(), roster_pos = character())
+  # Current roster status per player (any position). NULL = weekly rosters
+  # unavailable, in which case the availability filter below is skipped.
+  status_now <- NULL
   if (!is.null(wk_rosters) && nrow(wk_rosters)) {
     wks <- sort(unique(wk_rosters$week))
     use_wk <- if (any(wks <= target_week)) max(wks[wks <= target_week]) else min(wks)
@@ -86,6 +93,10 @@ build_exante_roster <- function(pos, target_season, target_week,
       filter(week == use_wk, !is.na(gsis_id)) |>
       distinct(gsis_id, .keep_all = TRUE) |>
       select(player_id = gsis_id, roster_pos = position)
+    status_now <- wk_rosters |>
+      filter(week == use_wk, !is.na(gsis_id)) |>
+      distinct(gsis_id, .keep_all = TRUE) |>
+      select(player_id = gsis_id, status_now = status, team_now = team)
     roster_now <- wk_rosters |>
       filter(week == use_wk, position == pos | gsis_id %in% known_ids,
              !is.na(gsis_id), status %in% c("ACT", "A01")) |>
@@ -126,6 +137,36 @@ build_exante_roster <- function(pos, target_season, target_week,
       )
     ) |>
     select(player_id, posteam, source)
+
+  # Availability filter (added 2026-12-12). Branch (a) above used to keep
+  # every player with a played game this season no matter what the roster
+  # said, so players on injured reserve, on a practice squad, released or
+  # retired stayed on the slate at full workload all season (2026 W14:
+  # De'Von Achane and Alec Pierce on IR, Daniel Jones on Atlanta's practice
+  # squad still listed as a Colt). They never reach the injury report, so
+  # the Out/Doubtful rule in 10d did not catch them either.
+  # Rule: when the weekly roster is available, a player is on the slate only
+  # if his row for the roster week is ACT, or INA (a game-day inactive from
+  # a completed week, still on the 53). No row that week means no team.
+  # His team is the roster's team, which also handles trades and signings.
+  if (!is.null(status_now)) {
+    combined <- combined |>
+      select(player_id, source) |>
+      left_join(played, by = "player_id") |>
+      left_join(roster_now, by = "player_id") |>
+      left_join(status_now, by = "player_id") |>
+      mutate(available = !is.na(status_now) & status_now %in% ROSTER_AVAILABLE)
+    gone <- combined |> filter(!available)
+    if (nrow(gone)) {
+      why <- gone |> count(status = coalesce(status_now, "no roster row"), sort = TRUE)
+      cli::cli_alert_info("{nrow(gone)} {pos} row(s) dropped as not on an active roster: {paste0(why$status, ' (', why$n, ')', collapse = ', ')}")
+    }
+    combined <- combined |>
+      filter(available) |>
+      mutate(posteam = normalize_team_codes(coalesce(posteam_now, team_now, posteam_hist),
+                                            valid_codes)) |>
+      select(player_id, posteam, source)
+  }
 
   # One slate per player: if this week's roster lists a player at a
   # DIFFERENT modeled position, that position's slate owns him. Roster
