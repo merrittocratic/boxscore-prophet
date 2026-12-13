@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NFL chances | The Merrittocracy</title>
-<meta name="description" content="A toy NFL fantasy model's chance of a startable week and a boom week for every player on this week's slate, with the game's spread and implied team totals beside them. Not betting advice, no picks.">
+<meta name="description" content="An NFL fantasy model's chance of a startable week and a boom week for every player on this week's slate, with the game's spread and implied team totals beside them. Not betting advice, no picks.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
@@ -38,7 +38,7 @@
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body { background: var(--paper); color: var(--ink); font: 400 15px/1.45 var(--body); }
-.wrap { max-width: 980px; margin: 0 auto; padding: 20px 16px 48px; display: flex; flex-direction: column; gap: 18px; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 24px 16px 56px; display: flex; flex-direction: column; gap: 30px; }
 h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; letter-spacing: .01em; }
 h1 { font-size: 34px; font-weight: 700; line-height: 1.05; }
 h2 { font-size: 24px; font-weight: 600; }
@@ -47,26 +47,31 @@ p { margin: 0; }
 .muted { color: var(--muted); }
 .small { font-size: 13px; }
 .num { font-variant-numeric: tabular-nums; }
-header.top { display: flex; flex-direction: column; gap: 8px; }
+header.top { display: flex; flex-direction: column; gap: 12px; }
 .brand { text-decoration: none; font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--range); font-size: 15px; }
 .toy { max-width: 66ch; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
 button { font: inherit; color: inherit; cursor: pointer; }
-button:focus-visible { outline: 2px solid var(--range); outline-offset: 2px; }
+button:focus-visible, summary:focus-visible { outline: 2px solid var(--range); outline-offset: 2px; }
 .chip { background: var(--card); border: 1px solid var(--rule); border-radius: 999px; padding: 5px 12px; font-size: 14px; }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .chip.played { color: var(--muted); }
 .chip.played[aria-pressed="true"] { color: var(--paper); }
-.controls { display: flex; flex-direction: column; gap: 10px; }
-.controls .label { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.controls { display: flex; flex-direction: column; gap: 18px; }
+.controls .label { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 7px; }
+.controls .explain { display: flex; flex-direction: column; gap: 10px; border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 4px; }
+.howto summary { font-size: 13.5px; font-weight: 500; color: var(--range); cursor: pointer; width: fit-content; padding: 2px 0; }
+.howto p { margin-top: 10px; max-width: 80ch; }
 .key { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; font-size: 13px; color: var(--muted); }
 .key .demo { position: relative; width: 120px; height: 14px; }
-.game { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: 14px 14px 10px; display: flex; flex-direction: column; gap: 10px; }
+.game { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: 16px 14px 12px; display: flex; flex-direction: column; gap: 14px; }
 .game-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; align-items: baseline; }
-.teams { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-.team, .list { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.teams { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 18px; }
+.team, .list { display: flex; flex-direction: column; gap: 2px; min-width: 0; container-type: inline-size; }
 .team-note { font-size: 12.5px; color: var(--flag); background: var(--flag-soft); border-radius: 4px; padding: 3px 8px; margin: 2px 0 4px; }
-.axis, .row { display: grid; grid-template-columns: 2.2em minmax(0, 1fr) minmax(80px, 1.1fr) 5.6em; gap: 8px; align-items: center; }
+.axis, .row { display: grid; grid-template-columns: 33px minmax(0, 1fr) minmax(80px, 1.1fr) 84px; gap: 8px; align-items: center; }
+/* The fixed columns are in px, not em: the axis and the rows have different font sizes, and em
+   widths put the scale to one side of the bars under it and made it wider. */
 .axis { font-size: 11px; color: var(--muted); height: 16px; }
 .axis .ticks { position: relative; height: 100%; }
 .axis .ticks span { position: absolute; transform: translateX(-50%); }
@@ -87,18 +92,33 @@ button:focus-visible { outline: 2px solid var(--range); outline-offset: 2px; }
 .lines-note { font-size: 12.5px; color: var(--muted); }
 .more { align-self: flex-start; background: none; border: 0; padding: 4px 0; color: var(--range); font-size: 13.5px; text-decoration: underline; }
 .scroll { overflow-x: auto; }
-table.cal { border-collapse: collapse; width: 100%; max-width: 560px; }
+.cals { display: flex; flex-wrap: wrap; gap: 14px 28px; }
+.cals .scroll { flex: 0 1 560px; min-width: 0; }
+table.cal { border-collapse: collapse; width: 100%; }
 table.cal caption { text-align: left; font-weight: 600; color: var(--ink); padding-bottom: 2px; }
-table.cal th, table.cal td { text-align: right; padding: 2px 6px; border-bottom: 1px solid var(--rule); }
+table.cal th, table.cal td { text-align: right; white-space: nowrap; padding: 2px 6px; border-bottom: 1px solid var(--rule); }
 table.cal th:first-child, table.cal td:first-child { text-align: left; padding-left: 0; }
 table.cal th { font-weight: 500; font-size: 12px; }
-footer { border-top: 1px solid var(--rule); padding-top: 14px; display: flex; flex-direction: column; gap: 10px; }
+footer { border-top: 1px solid var(--rule); padding-top: 18px; display: flex; flex-direction: column; gap: 12px; }
 footer p { max-width: 70ch; }
 [hidden] { display: none !important; }
 @media (max-width: 640px) {
   .teams { grid-template-columns: minmax(0, 1fr); }
   h1 { font-size: 28px; }
-  .axis, .row { grid-template-columns: 1.8em minmax(0, 1fr) minmax(64px, .8fr) 5.2em; gap: 6px; }
+  .axis, .row { grid-template-columns: 27px minmax(0, 1fr) minmax(64px, .8fr) 78px; gap: 6px; }
+}
+/* A narrow list column (a phone, or two teams side by side in a small window): the rank and
+   name, then the bar across the full width, then the numbers on one line. The scale spans the
+   same width as the bars. Kept after the phone rule above so it wins where both apply. */
+@container (max-width: 430px) {
+  .axis { grid-template-columns: minmax(0, 1fr); }
+  .axis > span:not(.ticks) { display: none; }
+  .row { grid-template-columns: 27px minmax(0, 1fr); gap: 6px; padding: 10px 0; }
+  .row .rank, .row .name { align-self: baseline; }
+  .row .rank:empty { display: none; }
+  .row .rank:empty + .name, .row .track, .row .vals { grid-column: 1 / -1; }
+  .row .vals { text-align: left; white-space: normal; }
+  .row .vals small { display: inline; margin-left: 12px; }
 }
 </style>
 </head>
@@ -111,24 +131,30 @@ footer p { max-width: 70ch; }
     <p class="small muted" id="status"></p>
   </header>
 
-  <section style="display:flex;flex-direction:column;gap:16px">
+  <section style="display:flex;flex-direction:column;gap:22px">
     <div class="controls">
       <div><div class="label">View</div><div class="chips" id="views"></div></div>
       <div id="pos-wrap"><div class="label">Position</div><div class="chips" id="poss"></div></div>
       <div id="game-wrap"><div class="label">Game (one at a time, kickoff times Eastern)</div><div class="chips" id="gamesel"></div></div>
+      <div class="explain">
       <div class="key" aria-hidden="true">
         <span class="demo track"><span class="start" style="width:68%"></span><span class="boom" style="width:41%"></span></span>
         <span>Whole bar: the chance of a startable week. Bold part on the left: the chance of a boom week. The scale runs from 0 to 100%.</span>
       </div>
+      <details class="howto" id="howto">
+      <summary>How to read this page</summary>
       <p class="small muted" id="defs"></p>
       <p class="small muted">The chances are made before the game and assume the player plays. A player listed as out, doubtful or on injured reserve is not ranked; he is named under his team in the game view. Taking a player off the list does not change his teammates' numbers until the next model run. "Questionable" and practice notes come from the team's own report. Once a game kicks off, its numbers stop changing and the game is shown as played.</p>
+      </details>
+      </div>
     </div>
-    <div id="main" style="display:flex;flex-direction:column;gap:14px"></div>
+    <div id="main" style="display:flex;flex-direction:column;gap:18px"></div>
   </section>
 
   <footer class="small muted">
     <p><strong>How these chances have held up this season.</strong> <span id="calnote"></span></p>
-    <div class="scroll" id="cal" style="display:flex;flex-wrap:wrap;gap:14px 28px"></div>
+    <p id="calswipe" hidden>Swipe a table sideways to see every column.</p>
+    <div class="cals" id="cal"></div>
     <p><strong>What this is.</strong> A model from The Merrittocracy, trained on past seasons of NFL play-by-play. The spread and implied team totals beside each game are the sportsbooks' numbers, shown as context for the game. Other rankings exist and this page does not claim to be better than them. Nothing here is advice to bet on anything.</p>
   </footer>
 </div>
@@ -326,10 +352,18 @@ function calTable(title, rows) {
     [r.band, String(r.n), r.said + "%", r.hit + "%"].forEach(function (c) { tr.appendChild(el("td", null, c)); });
     t.appendChild(tr);
   });
-  return t;
+  var box = el("div", "scroll");
+  box.appendChild(t);
+  return box;
+}
+function calSwipe() {
+  var wide = false;
+  [].forEach.call(document.querySelectorAll("#cal .scroll"), function (b) { if (b.scrollWidth > b.clientWidth + 1) wide = true; });
+  document.getElementById("calswipe").hidden = !wide;
 }
 (function init() {
   DATA.games.forEach(function (g) { GAMES[g.id] = g; });
+  if (typeof matchMedia === "function" && matchMedia("(min-width: 641px)").matches) document.getElementById("howto").open = true;
   var open = DATA.games.filter(function (g) { return !played(g); });
   state.game = (open[0] || DATA.games[0] || {}).id || null;
   var nDone = DATA.games.length - open.length;
@@ -354,6 +388,8 @@ function calTable(title, rows) {
   if (h === "game") state.view = "game";
   else if (posDef(h)) state.pos = h;
   render();
+  calSwipe();
+  window.addEventListener("resize", calSwipe);
 })();
 </script>
 </body>
