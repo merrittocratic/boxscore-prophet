@@ -1,6 +1,6 @@
 position,player_id,player_name,posteam,defteam,model_rank,ecr_rank,rank_gap,view,start_pct,boom_pct,fp_actual,thresh_start,hit_start,hit_boom
 QB,00-0029604,Kirk Cousins,MIN,NE,18,13,-5,model_lower,21,9,4.540000000000001,20,FALSE,FALSE
 RB,00-0037525,Jordan Mason,MIN,NE,29,31,2,agree,29,16,11,15,FALSE,FALSE
-RB,00-0033293,Aaron Jones,MIN,NE,42,24,-18,model_lower,19,8,9.7,15,FALSE,FALSE
-TE,00-0033090,Hunter Henry,NE,MIN,26,14,-12,model_lower,14,5,7.3,12,FALSE,FALSE
-WR,00-0038994,Jordan Addison,MIN,NE,37,38,1,agree,22,8,10,15,FALSE,FALSE
+RB,00-0033293,Aaron Jones,MIN,NE,43,24,-19,model_lower,19,8,9.7,15,FALSE,FALSE
+TE,00-0033090,Hunter Henry,NE,MIN,27,14,-13,model_lower,14,5,7.3,12,FALSE,FALSE
+WR,00-0038994,Jordan Addison,MIN,NE,38,38,0,agree,22,8,10,15,FALSE,FALSE

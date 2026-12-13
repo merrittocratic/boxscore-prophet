@@ -38,8 +38,8 @@ Players FantasyPros ECR ranked in the flex tier (RB/WR 20-39, QB/TE 10-19), plus
 
 | Pos | Player | Team | Model # | ECR # | Stated | Actual | Result |
 |---|---|---|---|---|---|---|---|
-| RB | Aaron Jones | MIN | 42 | 24 | 19% | 9.7 FP | miss |
-| TE | Hunter Henry | NE | 26 | 14 | 14% | 7.3 FP | miss |
+| RB | Aaron Jones | MIN | 43 | 24 | 19% | 9.7 FP | miss |
+| TE | Hunter Henry | NE | 27 | 14 | 14% | 7.3 FP | miss |
 | QB | Kirk Cousins | MIN | 18 | 13 | 21% | 4.5 FP | miss |
 
 ### Flex misses the model backed (highest stated chances that missed)
@@ -47,10 +47,10 @@ Players FantasyPros ECR ranked in the flex tier (RB/WR 20-39, QB/TE 10-19), plus
 | Pos | Player | Team | Model # | ECR # | Stated | Actual | Result |
 |---|---|---|---|---|---|---|---|
 | RB | Jordan Mason | MIN | 29 | 31 | 29% | 11.0 FP | miss |
-| WR | Jordan Addison | MIN | 37 | 38 | 22% | 10.0 FP | miss |
+| WR | Jordan Addison | MIN | 38 | 38 | 22% | 10.0 FP | miss |
 | QB | Kirk Cousins | MIN | 18 | 13 | 21% | 4.5 FP | miss |
-| RB | Aaron Jones | MIN | 42 | 24 | 19% | 9.7 FP | miss |
-| TE | Hunter Henry | NE | 26 | 14 | 14% | 7.3 FP | miss |
+| RB | Aaron Jones | MIN | 43 | 24 | 19% | 9.7 FP | miss |
+| TE | Hunter Henry | NE | 27 | 14 | 14% | 7.3 FP | miss |
 
 ### Flex hits the model doubted (lowest stated chances that hit)
 
@@ -67,8 +67,8 @@ These statements are locked and will be graded as-is.
 | RB | Bucky Irving | TB | BAL | 66% | 38% |
 | RB | Chuba Hubbard | CAR | NO | 64% | 37% |
 | RB | James Cook | BUF | GB | 64% | 37% |
+| RB | Kenneth Walker III | KC | CIN | 59% | 32% |
 | RB | Christian McCaffrey | SF | LA | 58% | 33% |
-| RB | Kenneth Walker III | KC | CIN | 58% | 32% |
 | WR | Amon-Ra St. Brown | DET | TEN | 56% | 33% |
 | RB | Derrick Henry | BAL | TB | 55% | 28% |
 | RB | Tony Pollard | TEN | DET | 55% | 29% |
@@ -79,34 +79,35 @@ These statements are locked and will be graded as-is.
 | TE | Brock Bowers | LV | LAC | 52% | 27% |
 | WR | Ja'Marr Chase | CIN | KC | 50% | 29% |
 | WR | Jaxon Smith-Njigba | SEA | NYG | 50% | 28% |
+| QB | Josh Allen | BUF | GB | 49% | 17% |
 | TE | George Kittle | SF | LA | 48% | 22% |
-| QB | Josh Allen | BUF | GB | 47% | 17% |
 | RB | Jonah Coleman | DEN | NYJ | 46% | 19% |
 | RB | De'Von Achane | MIA | CHI | 45% | 20% |
 | TE | Harold Fannin Jr. | CLE | ATL | 45% | 21% |
 | WR | Tetairoa McMillan | CAR | NO | 43% | 22% |
 | TE | Sam LaPorta | DET | TEN | 42% | 19% |
 | WR | Puka Nacua | LA | SF | 42% | 22% |
+| RB | Chase Brown | CIN | KC | 41% | 19% |
 | TE | Tyler Warren | IND | PHI | 41% | 18% |
 | WR | Jakobi Meyers | JAX | PIT | 40% | 23% |
-| WR | DeVonta Smith | PHI | IND | 40% | 18% |
 | RB | Jaylen Warren | PIT | JAX | 40% | 20% |
-| RB | Chase Brown | CIN | KC | 40% | 18% |
+| WR | Drake London | ATL | CLE | 40% | 22% |
 | WR | Zay Flowers | BAL | TB | 40% | 22% |
+| QB | Patrick Mahomes | KC | CIN | 39% | 16% |
 | WR | Garrett Wilson | NYJ | DEN | 39% | 22% |
 | WR | Rome Odunze | CHI | MIA | 39% | 22% |
-| WR | Drake London | ATL | CLE | 38% | 19% |
-| QB | Patrick Mahomes | KC | CIN | 37% | 15% |
 | RB | Josh Jacobs | GB | BUF | 37% | 15% |
 | QB | Brock Purdy | SF | LA | 37% | 13% |
 | QB | Caleb Williams | CHI | MIA | 37% | 15% |
+| RB | Dylan Sampson | CLE | ATL | 37% | 22% |
+| TE | Travis Kelce | KC | CIN | 36% | 14% |
 | WR | Nico Collins | HOU | WAS | 36% | 18% |
+| WR | DeVonta Smith | PHI | IND | 36% | 18% |
 | WR | Parker Washington | JAX | PIT | 36% | 23% |
 | RB | Blake Corum | LA | SF | 36% | 20% |
-| RB | Dylan Sampson | CLE | ATL | 36% | 21% |
 | RB | Woody Marks | HOU | WAS | 36% | 21% |
-| TE | Travis Kelce | KC | CIN | 35% | 14% |
 | QB | C.J. Stroud | HOU | WAS | 35% | 17% |
+| QB | Jordan Love | GB | BUF | 33% | 10% |
 | RB | Travis Etienne | NO | CAR | 33% | 13% |
 | RB | Ashton Jeanty | LV | LAC | 33% | 12% |
 | QB | Cam Ward | TEN | DET | 33% | 10% |
@@ -116,14 +117,14 @@ These statements are locked and will be graded as-is.
 | RB | Zach Charbonnet | SEA | NYG | 32% | 12% |
 | RB | Jacory Croskey-Merritt | WAS | HOU | 32% | 18% |
 | RB | Omarion Hampton | LAC | LV | 32% | 16% |
-| QB | Jordan Love | GB | BUF | 31% | 9% |
+| QB | Joe Burrow | CIN | KC | 31% | 12% |
+| RB | Kyle Monangai | CHI | MIA | 31% | 18% |
 | RB | Emmett Johnson | KC | CIN | 31% | 7% |
 | TE | Colston Loveland | CHI | MIA | 30% | 12% |
 | WR | Matthew Golden | GB | BUF | 30% | 14% |
-| QB | Joe Burrow | CIN | KC | 29% | 11% |
 | TE | Kyle Pitts | ATL | CLE | 29% | 11% |
 | WR | Rashee Rice | KC | CIN | 29% | 14% |
-| RB | Kyle Monangai | CHI | MIA | 29% | 16% |
+| WR | Pat Bryant | DEN | NYJ | 29% | 15% |
 | WR | Ja'Kobi Lane | BAL | TB | 29% | 15% |
 | WR | Carnell Tate | TEN | DET | 29% | 14% |
 | WR | Mike Evans | SF | LA | 28% | 14% |
@@ -140,11 +141,11 @@ These statements are locked and will be graded as-is.
 | QB | Jacoby Brissett | BAL | TB | 26% | 9% |
 | RB | Breece Hall | NYJ | DEN | 26% | 9% |
 | RB | Audric Estime | NO | CAR | 26% | 15% |
-| QB | Joe Milton III | PHI | IND | 26% | 8% |
 | TE | AJ Barner | SEA | NYG | 26% | 9% |
 | QB | Sam Darnold | SEA | NYG | 25% | 10% |
 | QB | Justin Herbert | LAC | LV | 25% | 9% |
 | TE | Cade Otton | TB | BAL | 25% | 9% |
+| TE | Tucker Kraft | GB | BUF | 25% | 9% |
 | TE | Michael Mayer | LV | LAC | 25% | 14% |
 | WR | Jalen Coker | CAR | NO | 25% | 8% |
 | WR | Keon Coleman | BUF | GB | 25% | 14% |
@@ -152,32 +153,32 @@ These statements are locked and will be graded as-is.
 | WR | DK Metcalf | PIT | JAX | 24% | 9% |
 | WR | Tee Higgins | CIN | KC | 24% | 10% |
 | RB | Dameon Pierce | PHI | IND | 24% | 10% |
-| TE | Tucker Kraft | GB | BUF | 24% | 8% |
-| WR | Makai Lemon | PHI | IND | 24% | 9% |
+| QB | Joe Milton III | PHI | IND | 24% | 7% |
 | TE | Darren Waller | CAR | NO | 23% | 8% |
 | WR | Kalif Raymond | CHI | MIA | 23% | 9% |
 | QB | Trevor Lawrence | JAX | PIT | 23% | 11% |
-| TE | Greg Dulcich | MIA | CHI | 23% | 12% |
+| TE | Greg Dulcich | MIA | CHI | 23% | 13% |
+| WR | Christian Watson | GB | BUF | 23% | 9% |
 | RB | Emanuel Wilson | SEA | NYG | 23% | 10% |
 | TE | Dalton Kincaid | BUF | GB | 23% | 7% |
 | RB | Sione Vaki | DET | TEN | 23% | 15% |
 | WR | Marvin Harrison Jr. | HOU | WAS | 23% | 12% |
-| RB | Kaleb Johnson | GB | BUF | 23% | 13% |
+| RB | Quinshon Judkins | CLE | ATL | 23% | 10% |
 | WR | Josh Cameron | JAX | PIT | 23% | 14% |
+| RB | Salvon Ahmed | CHI | MIA | 22% | 14% |
 | WR | Jaylen Waddle | DEN | NYJ | 22% | 8% |
 | WR | Wan'Dale Robinson | TEN | DET | 22% | 8% |
-| WR | Christian Watson | GB | BUF | 22% | 8% |
 | RB | Braelon Allen | NYJ | DEN | 22% | 13% |
-| RB | Quinshon Judkins | CLE | ATL | 22% | 10% |
+| WR | Makai Lemon | PHI | IND | 22% | 9% |
 | WR | Keenan Allen | SF | LA | 21% | 8% |
 | WR | Xavier Hutchinson | HOU | WAS | 21% | 8% |
 | RB | Emari Demercado | HOU | WAS | 21% | 9% |
-| WR | Darius Cooper | PHI | IND | 21% | 7% |
-| WR | Pat Bryant | DEN | NYJ | 21% | 7% |
 | WR | Tre Harris | LAC | LV | 21% | 7% |
 | WR | Luther Burden III | CHI | MIA | 21% | 7% |
 | QB | Baker Mayfield | TB | BAL | 20% | 6% |
 | RB | Chris Rodriguez Jr. | JAX | PIT | 20% | 12% |
+| TE | Brenton Strange | JAX | PIT | 20% | 7% |
+| RB | Roschon Johnson | CHI | MIA | 20% | 13% |
 | WR | Devaughn Vele | NO | CAR | 20% | 7% |
 | RB | Ollie Gordon II | MIA | CHI | 20% | 8% |
 | WR | Denzel Boston | CLE | ATL | 20% | 8% |
@@ -187,6 +188,7 @@ These statements are locked and will be graded as-is.
 | RB | Ameer Abdullah | JAX | PIT | 19% | 11% |
 | RB | Jaylen Wright | MIA | CHI | 19% | 8% |
 | QB | Jayden Daniels | WAS | HOU | 19% | 2% |
+| WR | Darius Cooper | PHI | IND | 19% | 7% |
 | WR | Elic Ayomanor | TEN | DET | 19% | 12% |
 | TE | Tyler Higbee | LA | SF | 18% | 7% |
 | TE | Evan Engram | DEN | NYJ | 18% | 6% |
@@ -194,19 +196,20 @@ These statements are locked and will be graded as-is.
 | WR | Jalen Nailor | LV | LAC | 18% | 7% |
 | WR | Tank Dell | HOU | WAS | 18% | 7% |
 | WR | Xavier Worthy | KC | CIN | 18% | 6% |
+| QB | Andy Dalton | ATL | CLE | 17% | 11% |
 | WR | Chris Godwin Jr. | TB | BAL | 17% | 6% |
 | TE | Mark Andrews | BAL | TB | 17% | 6% |
-| TE | Mike Gesicki | CIN | KC | 17% | 9% |
+| TE | Mike Gesicki | CIN | KC | 17% | 10% |
 | WR | Deebo Samuel Sr. | SF | LA | 17% | 6% |
 | RB | J.K. Dobbins | JAX | PIT | 17% | 11% |
 | WR | Rashod Bateman | BAL | TB | 17% | 5% |
 | WR | Dontayvion Wicks | PHI | IND | 17% | 5% |
-| QB | Anthony Richardson | IND | PHI | 17% | 2% |
+| WR | Tre Tucker | LV | LAC | 17% | 6% |
 | TE | Gunnar Helm | TEN | DET | 17% | 6% |
-| QB | Andy Dalton | ATL | CLE | 16% | 11% |
+| RB | Alvin Kamara | NO | CAR | 16% | 11% |
 | WR | Khalil Shakir | BUF | GB | 16% | 5% |
 | RB | Keaton Mitchell | LAC | LV | 16% | 11% |
-| WR | Xavier Restrepo | TEN | DET | 16% | 10% |
+| RB | Kaleb Johnson | GB | BUF | 16% | 6% |
 | WR | Konata Mumpfield | LA | SF | 16% | 6% |
 | WR | Isaac TeSlaa | DET | TEN | 16% | 5% |
 | WR | Chimere Dike | TEN | DET | 16% | 6% |
@@ -218,17 +221,19 @@ These statements are locked and will be graded as-is.
 | TE | Zach Ertz | PHI | IND | 15% | 6% |
 | QB | Geno Smith | NYJ | DEN | 15% | 4% |
 | TE | David Njoku | LAC | LV | 15% | 5% |
-| RB | Alvin Kamara | NO | CAR | 15% | 10% |
 | TE | Tommy Tremble | CAR | NO | 15% | 5% |
 | WR | Tyquan Thornton | KC | CIN | 15% | 5% |
 | WR | Andrei Iosivas | CIN | KC | 15% | 5% |
 | RB | Jaleel McLaughlin | LAC | LV | 15% | 10% |
+| QB | Anthony Richardson | IND | PHI | 15% | 2% |
+| WR | Xavier Restrepo | TEN | DET | 15% | 9% |
 | WR | Malachi Fields | NYG | SEA | 15% | 4% |
 | WR | Ted Hurst III | TB | BAL | 15% | 5% |
 | WR | Demarcus Robinson | SF | LA | 14% | 5% |
 | WR | Terry McLaurin | WAS | HOU | 14% | 4% |
 | TE | Colby Parkinson | LA | SF | 14% | 4% |
 | TE | Pat Freiermuth | PIT | JAX | 14% | 5% |
+| WR | Jahan Dotson | ATL | CLE | 14% | 5% |
 | WR | Quentin Johnston | LAC | LV | 14% | 5% |
 | WR | Josh Downs | KC | CIN | 14% | 4% |
 | WR | Adonai Mitchell | NYJ | DEN | 14% | 4% |
@@ -246,21 +251,17 @@ These statements are locked and will be graded as-is.
 | WR | Savion Williams | GB | BUF | 13% | 5% |
 | QB | Shedeur Sanders | CLE | ATL | 13% | 2% |
 | RB | RJ Harvey | DEN | NYJ | 13% | 3% |
-| WR | Laquon Treadwell | IND | PHI | 12% | 3% |
 | RB | Justice Hill | BAL | TB | 12% | 4% |
 | TE | Stephen Carlson | CHI | MIA | 12% | 8% |
-| RB | Salvon Ahmed | CHI | MIA | 12% | 4% |
-| WR | Jahan Dotson | ATL | CLE | 12% | 3% |
 | WR | Kayshon Boutte | HOU | WAS | 12% | 4% |
-| TE | Brenton Strange | JAX | PIT | 12% | 2% |
 | WR | Jordan Watkins | SF | LA | 12% | 3% |
 | WR | Jack Bech | LV | LAC | 12% | 4% |
+| WR | Laquon Treadwell | IND | PHI | 11% | 3% |
 | RB | Austin Ekeler | WAS | HOU | 11% | 3% |
 | WR | Courtland Sutton | DEN | NYJ | 11% | 2% |
 | RB | Devin Singletary | NYG | SEA | 11% | 4% |
-| RB | Roschon Johnson | CHI | MIA | 11% | 4% |
 | RB | MarShawn Lloyd | GB | BUF | 11% | 4% |
-| RB | Raheim Sanders | CLE | ATL | 11% | 3% |
+| RB | Raheim Sanders | CLE | ATL | 11% | 4% |
 | WR | Dont'e Thornton Jr. | LV | LAC | 11% | 3% |
 | RB | Kaytron Allen | MIA | CHI | 11% | 4% |
 | WR | Brandin Cooks | SF | LA | 10% | 3% |
@@ -274,12 +275,11 @@ These statements are locked and will be graded as-is.
 | WR | Alec Pierce | IND | PHI | 10% | 3% |
 | RB | Pierre Strong | GB | BUF | 10% | 3% |
 | RB | Tank Bigsby | PHI | IND | 10% | 3% |
-| WR | Tre Tucker | LV | LAC | 10% | 2% |
 | RB | Scott Matlock | LAC | LV | 10% | 3% |
 | WR | Tyrell Shavers | BUF | GB | 10% | 3% |
 | RB | Jacob Saylors | DET | TEN | 10% | 3% |
 | WR | Isaiah Williams | NYJ | DEN | 10% | 3% |
-| WR | Anthony Gould | IND | PHI | 10% | 3% |
+| WR | Troy Franklin | DEN | NYJ | 10% | 3% |
 | QB | J.J. McCarthy | NYG | SEA | 10% | 3% |
 | WR | Jaylin Noel | HOU | WAS | 10% | 3% |
 | WR | Tez Johnson | TB | BAL | 10% | 3% |
@@ -288,12 +288,10 @@ These statements are locked and will be graded as-is.
 | RB | Adam Randall | BAL | TB | 10% | 3% |
 | RB | Kaelon Black | SF | LA | 10% | 4% |
 | RB | Seth McGowan | IND | PHI | 10% | 4% |
-| WR | Deion Burks | IND | PHI | 10% | 3% |
 | RB | DJ Herman | MIA | CHI | 10% | 3% |
 | WR | Stefon Diggs | WAS | HOU | 9% | 2% |
 | WR | David Moore | CAR | NO | 9% | 3% |
 | WR | Calvin Ridley | TEN | DET | 9% | 2% |
-| WR | Ashton Dulin | IND | PHI | 9% | 2% |
 | WR | Lil'Jordan Humphrey | DEN | NYJ | 9% | 3% |
 | WR | Marquise Brown | PHI | IND | 9% | 2% |
 | WR | Michael Pittman | PIT | JAX | 9% | 2% |
@@ -307,6 +305,7 @@ These statements are locked and will be graded as-is.
 | RB | Jonathon Brooks | CAR | NO | 9% | 2% |
 | WR | Jacob Cowing | SF | LA | 9% | 2% |
 | RB | Jawhar Jordan | HOU | WAS | 9% | 3% |
+| WR | Anthony Gould | IND | PHI | 9% | 3% |
 | WR | Brian Thomas Jr. | JAX | PIT | 9% | 3% |
 | WR | KeAndre Lambert-Smith | LAC | LV | 9% | 3% |
 | WR | Gage Larvadain | BAL | TB | 9% | 3% |
@@ -316,6 +315,7 @@ These statements are locked and will be graded as-is.
 | TE | Terrance Ferguson | LA | SF | 9% | 2% |
 | WR | Cyrus Allen | KC | CIN | 9% | 3% |
 | WR | Zavion Thomas | CHI | MIA | 9% | 3% |
+| WR | Deion Burks | IND | PHI | 9% | 3% |
 | WR | Skyler Bell | BUF | GB | 9% | 3% |
 | WR | Brenen Thompson | LAC | LV | 9% | 2% |
 | WR | DeAndre Carter | DET | TEN | 8% | 2% |
@@ -324,6 +324,7 @@ These statements are locked and will be graded as-is.
 | WR | Tim Patrick | NYJ | DEN | 8% | 2% |
 | WR | Justin Watson | KC | CIN | 8% | 2% |
 | WR | KhaDarel Hodge | SF | LA | 8% | 2% |
+| WR | Ashton Dulin | IND | PHI | 8% | 2% |
 | RB | Rico Dowdle | PIT | JAX | 8% | 2% |
 | WR | Quez Watkins | IND | PHI | 8% | 2% |
 | WR | K.J. Osborn | TEN | DET | 8% | 2% |
@@ -375,6 +376,7 @@ These statements are locked and will be graded as-is.
 | TE | Juwan Johnson | NO | CAR | 7% | 2% |
 | WR | Nick Westbrook-Ikhine | IND | PHI | 7% | 2% |
 | WR | Darnell Mooney | NYG | SEA | 7% | 2% |
+| WR | Chris Blair | ATL | CLE | 7% | 2% |
 | TE | Noah Gray | KC | CIN | 7% | 2% |
 | WR | Tutu Atwell | LA | SF | 7% | 2% |
 | WR | Elijah Moore | PHI | IND | 7% | 2% |
@@ -425,11 +427,11 @@ These statements are locked and will be graded as-is.
 | TE | Noah Fant | NO | CAR | 6% | 2% |
 | RB | AJ Dillon | PHI | IND | 6% | 2% |
 | WR | Jalen Reagor | MIA | CHI | 6% | 2% |
-| WR | Chris Blair | ATL | CLE | 6% | 2% |
 | RB | Adam Prentice | DEN | NYJ | 6% | 2% |
 | WR | Ben Skowronek | PIT | JAX | 6% | 2% |
 | RB | Najee Harris | NYG | SEA | 6% | 2% |
 | RB | Michael Carter | TEN | DET | 6% | 2% |
+| RB | Tyler Badie | DEN | NYJ | 6% | 2% |
 | WR | Brandon Johnson | PIT | JAX | 6% | 2% |
 | RB | Brady Russell | SEA | NYG | 6% | 2% |
 | WR | Charlie Jones | NYG | SEA | 6% | 2% |
@@ -449,6 +451,7 @@ These statements are locked and will be graded as-is.
 | WR | Beaux Collins | ATL | CLE | 6% | 2% |
 | WR | Arian Smith | NYJ | DEN | 6% | 2% |
 | RB | Jaydon Blue | PHI | IND | 6% | 2% |
+| RB | Jam Miller | ATL | CLE | 6% | 2% |
 | RB | Robert Henry Jr. | WAS | HOU | 6% | 2% |
 | QB | Aaron Rodgers | PIT | JAX | 5% | 2% |
 | RB | Kyle Juszczyk | SF | LA | 5% | 2% |
@@ -463,6 +466,7 @@ These statements are locked and will be graded as-is.
 | QB | Tua Tagovailoa | ATL | CLE | 5% | 2% |
 | QB | Jalen Hurts | PHI | IND | 5% | 2% |
 | WR | Brandon Smith | PIT | JAX | 5% | 2% |
+| RB | Khalil Herbert | ATL | CLE | 5% | 2% |
 | QB | Malik Willis | MIA | CHI | 5% | 2% |
 | RB | Lew Nichols III | PIT | JAX | 5% | 2% |
 | WR | Xavier Gipson | NYG | SEA | 5% | 2% |
@@ -471,7 +475,6 @@ These statements are locked and will be graded as-is.
 | QB | Kyle McCord | MIA | CHI | 5% | 2% |
 | QB | Brady Cook | MIA | CHI | 5% | 2% |
 | QB | Jaxson Dart | NYG | SEA | 5% | 2% |
-| RB | Jam Miller | ATL | CLE | 5% | 2% |
 | RB | Davon Booth | IND | PHI | 5% | 2% |
 | RB | Gregory Desrosiers | NYG | SEA | 5% | 2% |
 | WR | Kaden Wetjen | PIT | JAX | 5% | 2% |
@@ -496,7 +499,6 @@ These statements are locked and will be graded as-is.
 | QB | Shane Buechele | IND | PHI | 4% | 2% |
 | QB | Sam Ehlinger | DEN | NYJ | 4% | 2% |
 | QB | Davis Mills | HOU | WAS | 4% | 2% |
-| RB | Khalil Herbert | ATL | CLE | 4% | 2% |
 | QB | Justin Fields | KC | CIN | 4% | 2% |
 | QB | Mac Jones | SF | LA | 4% | 2% |
 | QB | Zach Wilson | NO | CAR | 4% | 2% |
@@ -565,7 +567,6 @@ These statements are locked and will be graded as-is.
 | TE | Jack Stoll | LA | SF | 2% | 2% |
 | TE | Feleipe Franks | CAR | NO | 2% | 2% |
 | TE | Luke Farrell | SF | LA | 2% | 2% |
-| RB | Tyler Badie | DEN | NYJ | 2% | 2% |
 | TE | Grant Calcaterra | PHI | IND | 2% | 2% |
 | TE | Andrew Ogletree | IND | PHI | 2% | 2% |
 | TE | John FitzPatrick | KC | CIN | 2% | 2% |
@@ -587,7 +588,6 @@ These statements are locked and will be graded as-is.
 | TE | David Martin-Robinson | TEN | DET | 2% | 2% |
 | TE | Colson Yankoff | WAS | HOU | 2% | 2% |
 | TE | Qadir Ismail | CHI | MIA | 2% | 2% |
-| WR | Troy Franklin | DEN | NYJ | 2% | 2% |
 | TE | Nick Kallerup | SEA | NYG | 2% | 2% |
 | TE | Jake Briningstool | KC | CIN | 2% | 2% |
 | TE | Jackson Hawes | BUF | GB | 2% | 2% |
