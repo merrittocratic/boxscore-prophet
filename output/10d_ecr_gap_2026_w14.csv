@@ -1,62 +1,33 @@
 position,player_name,posteam,model_rank,ecr_rank,rank_gap,start_pct
-WR,Skyler Bell,BUF,14,152,138,9
-WR,Greg Dortch,BUF,13,143,130,9
-WR,C.J. Williams,JAX,21,148,127,7
-WR,J. Michael Sturdivant,GB,17,135,118,8
-WR,Tyrell Shavers,BUF,11,117,106,10
-RB,Eli Heidenreich,PIT,14,118,104,7
-WR,Bo Melton,GB,18,114,96,8
-RB,Travis Homer,PIT,15,101,86,7
-RB,MarShawn Lloyd,GB,7,86,79,22
-TE,Quintin Morris,JAX,12,89,77,2
-WR,Max Hurleman,PIT,19,96,77,8
-TE,Keleki Latu,BUF,10,84,74,2
-TE,Jackson Hawes,BUF,8,81,73,2
-TE,Robert Tonyan,PIT,13,86,73,2
-WR,Keon Coleman,BUF,5,77,72,25
-WR,Michael Pittman,PIT,12,84,72,10
-RB,Bhayshul Tuten,JAX,4,72,68,35
-RB,Lew Nichols III,PIT,17,84,67,6
-TE,Mark Redman,GB,11,76,65,2
-TE,Tanner Koziol,JAX,9,73,64,2
-WR,Savion Williams,GB,10,74,64,14
-WR,Roman Wilson,PIT,22,86,64,6
-RB,J.K. Dobbins,JAX,6,67,61,30
-WR,Brian Thomas Jr.,JAX,15,76,61,9
-WR,Travis Hunter,JAX,20,81,61,8
-QB,Drew Allar,PIT,5,64,59,6
-TE,Jonnu Smith,GB,14,70,56,2
-RB,Kaleb Johnson,GB,8,63,55,21
-QB,Will Howard,PIT,6,59,53,5
-QB,Quinn Ewers,JAX,8,60,52,5
-RB,LeQuint Allen Jr.,JAX,18,70,52,6
-RB,Ray Davis,BUF,11,62,51,18
-WR,Germie Bernard,PIT,9,57,48,15
-RB,Rico Dowdle,PIT,9,56,47,18
-RB,Chris Brooks,GB,13,58,45,16
-WR,Josh Cameron,JAX,4,47,43,26
-QB,Tyrod Taylor,GB,7,47,40,5
-TE,Nate Boerkircher,JAX,7,47,40,5
-RB,Ty Johnson,BUF,10,48,38,18
-TE,Dawson Knox,BUF,5,43,38,11
-QB,Kyle Allen,BUF,9,42,33,5
-RB,Ameer Abdullah,JAX,5,35,30,33
-RB,Chris Rodriguez Jr.,JAX,12,39,27,18
-TE,Darnell Washington,PIT,6,33,27,6
-WR,DK Metcalf,PIT,6,33,27,25
-QB,Mason Rudolph,PIT,4,28,24,6
-WR,Jakobi Meyers,JAX,1,21,20,37
-WR,DJ Moore,BUF,2,22,20,30
-WR,Khalil Shakir,BUF,8,28,20,16
-TE,Pat Freiermuth,PIT,4,20,16,14
-RB,Jaylen Warren,PIT,2,17,15,55
-RB,Josh Jacobs,GB,3,15,12,52
-TE,Tucker Kraft,GB,1,11,10,24
-TE,Brenton Strange,JAX,3,12,9,21
-QB,Trevor Lawrence,JAX,3,11,8,23
-TE,Dalton Kincaid,BUF,2,9,7,23
-QB,Jordan Love,GB,2,8,6,32
-RB,James Cook,BUF,1,6,5,63
-WR,Matthew Golden,GB,3,7,4,29
-WR,Christian Watson,GB,7,8,1,21
-QB,Josh Allen,BUF,1,1,0,48
+WR,C.J. Williams,JAX,9,148,139,6
+RB,Eli Heidenreich,PIT,11,118,107,7
+RB,Travis Homer,PIT,7,101,94,14
+WR,Max Hurleman,PIT,8,96,88,6
+TE,Quintin Morris,JAX,7,89,82,2
+TE,Robert Tonyan,PIT,6,86,80,2
+WR,Michael Pittman,PIT,5,84,79,9
+RB,Lew Nichols III,PIT,8,84,76,13
+WR,Roman Wilson,PIT,10,86,76,6
+WR,Travis Hunter,JAX,7,81,74,7
+RB,Bhayshul Tuten,JAX,2,72,70,35
+WR,Brian Thomas Jr.,JAX,6,76,70,9
+TE,Tanner Koziol,JAX,5,73,68,3
+RB,J.K. Dobbins,JAX,5,67,62,29
+RB,LeQuint Allen Jr.,JAX,9,70,61,13
+QB,Drew Allar,PIT,4,64,60,6
+QB,Quinn Ewers,JAX,3,60,57,6
+QB,Will Howard,PIT,5,59,54,5
+WR,Germie Bernard,PIT,4,57,53,12
+RB,Rico Dowdle,PIT,6,56,50,20
+WR,Josh Cameron,JAX,2,47,45,26
+TE,Nate Boerkircher,JAX,4,47,43,5
+RB,Chris Rodriguez Jr.,JAX,3,39,36,35
+RB,Ameer Abdullah,JAX,4,35,31,31
+TE,Darnell Washington,PIT,3,33,30,7
+WR,DK Metcalf,PIT,3,33,30,23
+QB,Mason Rudolph,PIT,2,28,26,7
+WR,Jakobi Meyers,JAX,1,21,20,40
+TE,Pat Freiermuth,PIT,2,20,18,12
+RB,Jaylen Warren,PIT,1,17,16,55
+TE,Brenton Strange,JAX,1,12,11,21
+QB,Trevor Lawrence,JAX,1,11,10,22
