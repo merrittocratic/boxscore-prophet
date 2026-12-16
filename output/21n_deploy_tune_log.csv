@@ -1,5 +1,5 @@
 position,component,num_leaves,lr,min_data_in_leaf,rounds,inner_rmse
-RB,point,7,0.05,50,157,6.0512
-RB,vol,15,0.02,20,274,4.4006
-WR,point,15,0.02,100,225,6.9338
-WR,vol,15,0.02,50,237,2.5889
+RB,point,15,0.05,20,121,6.0338
+RB,vol,15,0.05,10,106,4.4118
+WR,point,7,0.05,10,169,6.9489
+WR,vol,15,0.02,100,236,2.5851

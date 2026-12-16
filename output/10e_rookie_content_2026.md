@@ -1,57 +1,57 @@
 # BOXSCORE PROPHET -- 2026 rookie tracker
 
-Latest completed rookie week in the tracker: Week 13.
+Latest completed rookie week in the tracker: Week 14.
 
 ## Top-performing rookies -- season to date
 
 | # | Player | Pos | Team | Verdict | G | FP | FP/G | Opp/G | Snap | Model start |
 |---|---|---|---|---|---|---|---|---|---|---|
-|  1 | Emmett Johnson | RB | KC | Baseline | 12 | 145.8 | 12.2 | 10.2 | 43% | 44% |
-|  2 | Carnell Tate | WR | TEN | Upside | 10 | 143.9 | 14.4 | 7.4 | 81% | 25% |
-|  3 | Jonah Coleman | RB | DEN | Baseline |  8 | 129.3 | 16.2 | 16.8 | 56% | 51% |
-|  4 | KC Concepcion | WR | CLE | Baseline | 12 | 128.8 | 10.7 | 7.2 | 76% | 17% |
-|  5 | Denzel Boston | WR | CLE | Baseline | 11 | 108.2 | 9.8 | 5.7 | 86% | 18% |
-|  6 | Antonio Williams | WR | WAS | Baseline | 11 | 101.0 | 9.2 | 5.1 | 67% | 28% |
-|  7 | Makai Lemon | WR | PHI | Baseline | 12 | 96.2 | 8.0 | 5.7 | 81% | 24% |
-|  8 | Malachi Fields | WR | NYG | Baseline | 12 | 95.9 | 8.0 | 4.9 | 80% | 28% |
-|  9 | Caleb Douglas | WR | MIA | Baseline |  9 | 94.6 | 10.5 | 6.7 | 80% | 22% |
-| 10 | Germie Bernard | WR | PIT | Baseline | 11 | 85.9 | 7.8 | 5.6 | 77% | 19% |
-| 11 | Eli Raridon | TE | NE | Baseline | 11 | 76.1 | 6.9 | 3.0 | 58% | 8% |
-| 12 | Josh Cameron | WR | JAX | Baseline | 12 | 70.7 | 5.9 | 3.0 | 45% | 10% |
+|  1 | Carnell Tate | WR | TEN | Upside | 11 | 167.1 | 15.2 | 7.7 | 83% | 29% |
+|  2 | Emmett Johnson | RB | KC | Baseline | 13 | 146.2 | 11.2 | 9.5 | 42% | 47% |
+|  3 | KC Concepcion | WR | CLE | Baseline | 13 | 145.7 | 11.2 | 7.4 | 76% | 20% |
+|  4 | Jonah Coleman | RB | DEN | Baseline |  9 | 140.2 | 15.6 | 16.6 | 54% | 43% |
+|  5 | Denzel Boston | WR | CLE | Baseline | 12 | 111.4 | 9.3 | 5.4 | 81% | 21% |
+|  6 | Caleb Douglas | WR | MIA | Baseline | 10 | 107.0 | 10.7 | 6.4 | 77% | 16% |
+|  7 | Makai Lemon | WR | PHI | Baseline | 13 | 104.9 | 8.1 | 5.6 | 82% | 23% |
+|  8 | Antonio Williams | WR | WAS | Baseline | 11 | 101.0 | 9.2 | 5.1 | 67% | 28% |
+|  9 | Malachi Fields | WR | NYG | Baseline | 13 | 95.9 | 7.4 | 4.8 | 80% | 17% |
+| 10 | Ted Hurst III | WR | TB | Baseline | 12 | 95.2 | 7.9 | 4.2 | 58% | 16% |
+| 11 | Germie Bernard | WR | PIT | Baseline | 12 | 91.5 | 7.6 | 5.5 | 78% | 13% |
+| 12 | Josh Cameron | WR | JAX | Baseline | 13 | 80.6 | 6.2 | 3.2 | 48% | 18% |
 
 ## Role earners -- latest usage is getting real
 
 | # | Player | Pos | Team | Wk | Latest FP | Latest opps | Latest snap | Avg snap | Model start |
 |---|---|---|---|---|---|---|---|---|---|
-|  1 | Fernando Mendoza | QB | LV | 12 | 12.0 | 23.0 | 100% | 79% | 11% |
-|  2 | Joe Fagnano | QB | BAL | 9 | -0.3 | 21.0 | 100% | 70% | 7% |
-|  3 | Carson Beck | QB | ARI | 10 | 0.4 | 19.0 | 100% | 100% | 6% |
-|  4 | Josh Cameron | WR | JAX | 13 | 3.5 | 6.0 | 94% | 45% | 10% |
-|  5 | Makai Lemon | WR | PHI | 13 | 5.1 | 4.0 | 94% | 81% | 24% |
-|  6 | Carnell Tate | WR | TEN | 13 | 30.7 | 9.0 | 90% | 81% | 25% |
-|  7 | KC Concepcion | WR | CLE | 13 | 17.4 | 3.0 | 88% | 76% | 17% |
-|  8 | Omar Cooper Jr. | WR | NYJ | 9 | 13.8 | 11.0 | 86% | 60% | 28% |
-|  9 | Athan Kaliakmanis | QB | WAS | 4 | 11.0 | 36.0 | 84% | 84% | 11% |
-| 10 | Malachi Fields | WR | NYG | 13 | 4.4 | 7.0 | 83% | 80% | 28% |
-| 11 | Sam Roush | TE | CHI | 13 | 0.0 | 2.0 | 78% | 42% | 3% |
-| 12 | Chris Bell | WR | MIA | 13 | 9.9 | 5.0 | 74% | 64% | 8% |
+|  1 | Joe Fagnano | QB | BAL | 9 | -0.3 | 21.0 | 100% | 70% | 7% |
+|  2 | Carson Beck | QB | ARI | 10 | 0.4 | 19.0 | 100% | 100% | 6% |
+|  3 | Carnell Tate | WR | TEN | 14 | 23.2 | 11.0 | 99% | 83% | 29% |
+|  4 | Sam Roush | TE | CHI | 14 | 3.8 | 1.0 | 93% | 47% | 5% |
+|  5 | Ted Hurst III | WR | TB | 14 | 25.5 | 9.0 | 92% | 58% | 16% |
+|  6 | Josh Cameron | WR | JAX | 14 | 9.9 | 6.0 | 92% | 48% | 18% |
+|  7 | Germie Bernard | WR | PIT | 14 | 5.6 | 4.0 | 89% | 78% | 13% |
+|  8 | Makai Lemon | WR | PHI | 14 | 8.7 | 5.0 | 87% | 82% | 23% |
+|  9 | Chris Bell | WR | MIA | 14 | 6.1 | 9.0 | 85% | 66% | 8% |
+| 10 | Athan Kaliakmanis | QB | WAS | 4 | 11.0 | 36.0 | 84% | 84% | 11% |
+| 11 | Malachi Fields | WR | NYG | 14 | 0.0 | 4.0 | 82% | 80% | 17% |
+| 12 | Fernando Mendoza | QB | LV | 14 | 10.3 | 35.0 | 79% | 79% | 24% |
 
 ## Efficiency flashes -- when they touch it, it matters
 
 | # | Player | Pos | Team | Verdict | G | Opps | FP/opp | Latest opps | Latest snap | Model boom |
 |---|---|---|---|---|---|---|---|---|---|---|
-|  1 | Omar Cooper Jr. | WR | NYJ | Baseline |  4 | 24 | 2.6 | 11.0 | 86% | 10% |
-|  2 | Nate Boerkircher | TE | JAX | Baseline | 10 | 18 | 2.3 | 3.0 | 68% | 0% |
-|  3 | Eli Raridon | TE | NE | Baseline | 11 | 33 | 2.3 | 3.0 | 61% | 1% |
-|  4 | Matthew Hibner | TE | BAL | Baseline |  8 | 13 | 2.2 | 3.0 | 74% | 0% |
-|  5 | Reggie Virgil | WR | ARI | Baseline |  4 | 16 | 2.1 | 5.0 | 66% | 2% |
-|  6 | Jack Endries | TE | CIN | Baseline |  6 | 13 | 2.0 | 1.0 | 39% | 1% |
+|  1 | Josh Cuevas | TE | BAL | Baseline | 10 | 23 | 2.5 | 4.0 | 26% | 0% |
+|  2 | Nate Boerkircher | TE | JAX | Baseline | 11 | 19 | 2.3 | 1.0 | 48% | 1% |
+|  3 | Omar Cooper Jr. | WR | NYJ | Baseline |  5 | 29 | 2.3 | 5.0 | 77% | 5% |
+|  4 | Eli Raridon | TE | NE | Baseline | 11 | 33 | 2.3 | 3.0 | 61% | 1% |
+|  5 | Matthew Hibner | TE | BAL | Baseline |  9 | 16 | 2.2 | 3.0 | 61% | 0% |
+|  6 | Reggie Virgil | WR | ARI | Baseline |  4 | 16 | 2.1 | 5.0 | 66% | 2% |
 |  7 | Zavion Thomas | WR | CHI | Baseline | 11 | 18 | 2.0 | 3.0 | 47% | 2% |
-|  8 | Josh Cuevas | TE | BAL | Baseline |  9 | 19 | 2.0 | 3.0 | 23% | 0% |
-|  9 | Josh Cameron | WR | JAX | Baseline | 12 | 36 | 2.0 | 6.0 | 94% | 3% |
-| 10 | Carnell Tate | WR | TEN | Upside | 10 | 74 | 1.9 | 9.0 | 90% | 9% |
-| 11 | Antonio Williams | WR | WAS | Baseline | 11 | 56 | 1.8 | 4.0 | 70% | 10% |
-| 12 | Denzel Boston | WR | CLE | Baseline | 11 | 63 | 1.7 | 1.0 | 46% | 5% |
+|  8 | Jack Endries | TE | CIN | Baseline |  7 | 15 | 2.0 | 2.0 | 32% | 0% |
+|  9 | Carnell Tate | WR | TEN | Upside | 11 | 85 | 2.0 | 11.0 | 99% | 11% |
+| 10 | Josh Cameron | WR | JAX | Baseline | 13 | 42 | 1.9 | 6.0 | 92% | 4% |
+| 11 | Ted Hurst III | WR | TB | Baseline | 12 | 50 | 1.9 | 9.0 | 92% | 4% |
+| 12 | Cyrus Allen | WR | KC | Baseline | 11 | 26 | 1.8 | 3.0 | 52% | 3% |
 
 ## Still waiting on runway -- not a bust list
 
@@ -61,7 +61,7 @@ These are drafted rookies without a real role yet or with no usable NFL sample y
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Ty Simpson | QB | R1-13 | LA | no_nfl_data_yet |  0 | -- | -- | -- | Baseline |
 | 2 | De'Zhaun Stribling | WR | R2-33 | SF | no_nfl_data_yet |  0 | -- | -- | -- | Baseline |
-| 3 | Eli Stowers | TE | R2-54 | PHI | limited_role |  4 | 13 | 4.0 | 23% | Baseline |
+| 3 | Eli Stowers | TE | R2-54 | PHI | limited_role |  5 | 14 | 2.0 | 37% | Baseline |
 | 4 | Drew Allar | QB | R3-76 | PIT | no_nfl_data_yet |  0 | -- | -- | -- | Baseline |
 | 5 | Chris Brazzell II | WR | R3-83 | CAR | no_nfl_data_yet |  0 | -- | -- | -- | Baseline |
 | 6 | Zavion Thomas | WR | R3-89 | CHI | limited_role | 11 | 13 | 3.0 | 47% | Baseline |
