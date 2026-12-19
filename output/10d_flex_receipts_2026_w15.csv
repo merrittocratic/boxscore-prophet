@@ -1,0 +1,5 @@
+position,player_id,player_name,posteam,defteam,model_rank,ecr_rank,rank_gap,view,start_pct,boom_pct,fp_actual,thresh_start,hit_start,hit_boom
+QB,00-0036355,Justin Herbert,LAC,SF,11,17,6,model_higher,32,10,22.44,20,TRUE,FALSE
+RB,00-0040666,Omarion Hampton,LAC,SF,17,23,6,model_higher,33,16,8.600000000000001,15,FALSE,FALSE
+WR,00-0035719,Deebo Samuel Sr.,SF,LAC,34,32,-2,agree,24,11,9.5,15,FALSE,FALSE
+WR,00-0031408,Mike Evans,SF,LAC,41,21,-20,model_lower,22,9,15.600000000000001,15,TRUE,FALSE

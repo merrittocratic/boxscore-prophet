@@ -1,17 +1,17 @@
 game_id,season,week,gameday,weekday,gametime,away_team,home_team,location,roof,stadium.x,stadium.y,lat,lon,roof_eff,is_indoor,is_neutral,temp_c,wind_kmh,gust_kmh,precip_mm,weather_src,flag_wind,flag_cold,temp_f,wind_mph,gust_mph
-2026_15_SF_LAC,2026,15,2026-12-17,Thursday,20:15,SF,LAC,Home,dome,SoFi Stadium,SoFi Stadium,33.953,-118.339,dome,TRUE,FALSE,17.9,7.1,10.1,0,forecast,FALSE,FALSE,64,4,6
-2026_15_SEA_PHI,2026,15,2026-12-19,Saturday,17:00,SEA,PHI,Home,outdoors,Lincoln Financial Field,Lincoln Financial Field,39.901,-75.168,outdoors,FALSE,FALSE,4.7,9.2,14,0,forecast,FALSE,FALSE,40,6,9
-2026_15_CHI_BUF,2026,15,2026-12-19,Saturday,20:20,CHI,BUF,Home,outdoors,Highmark Stadium,Highmark Stadium,42.774,-78.787,outdoors,FALSE,FALSE,-0.7,19.2,40.7,0,forecast,FALSE,FALSE,31,12,25
-2026_15_CIN_CAR,2026,15,2026-12-20,Sunday,13:00,CIN,CAR,Home,outdoors,Bank of America Stadium,Bank of America Stadium,35.226,-80.853,outdoors,FALSE,FALSE,10.5,9.8,15.8,0,forecast,FALSE,FALSE,51,6,10
-2026_15_MIA_GB,2026,15,2026-12-20,Sunday,13:00,MIA,GB,Home,outdoors,Lambeau Field,Lambeau Field,44.501,-88.062,outdoors,FALSE,FALSE,4.2,13.8,26.3,0,forecast,FALSE,FALSE,40,9,16
-2026_15_JAX_HOU,2026,15,2026-12-20,Sunday,13:00,JAX,HOU,Home,NA,Reliant Stadium,NRG Stadium,29.685,-95.411,retractable,FALSE,FALSE,15.3,12.2,32,0.1,forecast,FALSE,FALSE,60,8,20
-2026_15_CLE_NYG,2026,15,2026-12-20,Sunday,13:00,CLE,NYG,Home,outdoors,MetLife Stadium,MetLife Stadium,40.813,-74.074,outdoors,FALSE,FALSE,7.1,17.3,29.2,0,forecast,FALSE,FALSE,45,11,18
-2026_15_BAL_PIT,2026,15,2026-12-20,Sunday,13:00,BAL,PIT,Home,outdoors,Acrisure Stadium,Acrisure Stadium,40.447,-80.016,outdoors,FALSE,FALSE,5.6,15,28.1,0,forecast,FALSE,FALSE,42,9,17
-2026_15_NO_TB,2026,15,2026-12-20,Sunday,13:00,NO,TB,Home,outdoors,Raymond James Stadium,Raymond James Stadium,27.976,-82.503,outdoors,FALSE,FALSE,16.8,10.4,13,0,forecast,FALSE,FALSE,62,6,8
-2026_15_IND_TEN,2026,15,2026-12-20,Sunday,13:00,IND,TEN,Home,outdoors,Nissan Stadium,Nissan Stadium,36.166,-86.771,outdoors,FALSE,FALSE,11.6,13.9,26.6,0,forecast,FALSE,FALSE,53,9,17
-2026_15_ATL_WAS,2026,15,2026-12-20,Sunday,13:00,ATL,WAS,Home,outdoors,Northwest Stadium,Northwest Stadium,38.908,-76.864,outdoors,FALSE,FALSE,7.7,12.6,24.8,0,forecast,FALSE,FALSE,46,8,15
-2026_15_NYJ_ARI,2026,15,2026-12-20,Sunday,16:05,NYJ,ARI,Home,NA,State Farm Stadium,State Farm Stadium,33.528,-112.263,retractable,FALSE,FALSE,21.5,8.7,9,0,forecast,FALSE,FALSE,71,5,6
-2026_15_DAL_LA,2026,15,2026-12-20,Sunday,16:25,DAL,LA,Home,dome,SoFi Stadium,SoFi Stadium,33.953,-118.339,dome,TRUE,FALSE,20.8,17,16.9,0,forecast,FALSE,FALSE,69,11,11
-2026_15_DEN_LV,2026,15,2026-12-20,Sunday,16:25,DEN,LV,Home,dome,Allegiant Stadium,Allegiant Stadium,36.091,-115.184,dome,TRUE,FALSE,14.3,6.6,9.4,0,forecast,FALSE,FALSE,58,4,6
-2026_15_DET_MIN,2026,15,2026-12-20,Sunday,20:20,DET,MIN,Home,dome,U.S. Bank Stadium,U.S. Bank Stadium,44.974,-93.258,dome,TRUE,FALSE,1,8.4,40.7,0,forecast,FALSE,FALSE,34,5,25
-2026_15_NE_KC,2026,15,2026-12-21,Monday,20:15,NE,KC,Home,outdoors,GEHA Field at Arrowhead Stadium,GEHA Field at Arrowhead,39.049,-94.484,outdoors,FALSE,FALSE,15.4,38.2,68.8,0,forecast,TRUE,FALSE,60,24,43
+2026_15_SF_LAC,2026,15,2026-12-17,Thursday,20:15,SF,LAC,Home,dome,SoFi Stadium,SoFi Stadium,33.953,-118.339,dome,TRUE,FALSE,18.9,7.7,10.1,0,historical_forecast,FALSE,FALSE,66,5,6
+2026_15_SEA_PHI,2026,15,2026-12-19,Saturday,17:00,SEA,PHI,Home,outdoors,Lincoln Financial Field,Lincoln Financial Field,39.901,-75.168,outdoors,FALSE,FALSE,3.3,2.7,11.9,0,forecast,FALSE,FALSE,38,2,7
+2026_15_CHI_BUF,2026,15,2026-12-19,Saturday,20:20,CHI,BUF,Home,outdoors,Highmark Stadium,Highmark Stadium,42.774,-78.787,outdoors,FALSE,FALSE,-0.7,7.6,23,0,forecast,FALSE,FALSE,31,5,14
+2026_15_CIN_CAR,2026,15,2026-12-20,Sunday,13:00,CIN,CAR,Home,outdoors,Bank of America Stadium,Bank of America Stadium,35.226,-80.853,outdoors,FALSE,FALSE,9.3,13.8,22.3,0,forecast,FALSE,FALSE,49,9,14
+2026_15_MIA_GB,2026,15,2026-12-20,Sunday,13:00,MIA,GB,Home,outdoors,Lambeau Field,Lambeau Field,44.501,-88.062,outdoors,FALSE,FALSE,4.7,17.4,41.4,0,forecast,FALSE,FALSE,40,11,26
+2026_15_JAX_HOU,2026,15,2026-12-20,Sunday,13:00,JAX,HOU,Home,NA,Reliant Stadium,NRG Stadium,29.685,-95.411,retractable,FALSE,FALSE,19,10.6,14.8,0,forecast,FALSE,FALSE,66,7,9
+2026_15_CLE_NYG,2026,15,2026-12-20,Sunday,13:00,CLE,NYG,Home,outdoors,MetLife Stadium,MetLife Stadium,40.813,-74.074,outdoors,FALSE,FALSE,5.7,16.9,34.9,0,forecast,FALSE,FALSE,42,11,22
+2026_15_BAL_PIT,2026,15,2026-12-20,Sunday,13:00,BAL,PIT,Home,outdoors,Acrisure Stadium,Acrisure Stadium,40.447,-80.016,outdoors,FALSE,FALSE,5.9,16.9,39.6,0,forecast,FALSE,FALSE,43,11,25
+2026_15_NO_TB,2026,15,2026-12-20,Sunday,13:00,NO,TB,Home,outdoors,Raymond James Stadium,Raymond James Stadium,27.976,-82.503,outdoors,FALSE,FALSE,17,10.5,15.1,0,forecast,FALSE,FALSE,63,7,9
+2026_15_IND_TEN,2026,15,2026-12-20,Sunday,13:00,IND,TEN,Home,outdoors,Nissan Stadium,Nissan Stadium,36.166,-86.771,outdoors,FALSE,FALSE,12.7,15.8,27.4,0,forecast,FALSE,FALSE,55,10,17
+2026_15_ATL_WAS,2026,15,2026-12-20,Sunday,13:00,ATL,WAS,Home,outdoors,Northwest Stadium,Northwest Stadium,38.908,-76.864,outdoors,FALSE,FALSE,6.9,14.6,25.2,0,forecast,FALSE,FALSE,44,9,16
+2026_15_NYJ_ARI,2026,15,2026-12-20,Sunday,16:05,NYJ,ARI,Home,NA,State Farm Stadium,State Farm Stadium,33.528,-112.263,retractable,FALSE,FALSE,24.1,5.4,11.9,0,forecast,FALSE,FALSE,75,3,7
+2026_15_DAL_LA,2026,15,2026-12-20,Sunday,16:25,DAL,LA,Home,dome,SoFi Stadium,SoFi Stadium,33.953,-118.339,dome,TRUE,FALSE,18.9,12.9,16.9,0,forecast,FALSE,FALSE,66,8,11
+2026_15_DEN_LV,2026,15,2026-12-20,Sunday,16:25,DEN,LV,Home,dome,Allegiant Stadium,Allegiant Stadium,36.091,-115.184,dome,TRUE,FALSE,18.1,6.6,10.1,0,forecast,FALSE,FALSE,65,4,6
+2026_15_DET_MIN,2026,15,2026-12-20,Sunday,20:20,DET,MIN,Home,dome,U.S. Bank Stadium,U.S. Bank Stadium,44.974,-93.258,dome,TRUE,FALSE,-0.2,6.1,24.1,0,forecast,FALSE,FALSE,32,4,15
+2026_15_NE_KC,2026,15,2026-12-21,Monday,20:15,NE,KC,Home,outdoors,GEHA Field at Arrowhead Stadium,GEHA Field at Arrowhead,39.049,-94.484,outdoors,FALSE,FALSE,13.2,35.1,72,0,forecast,TRUE,FALSE,56,22,45
