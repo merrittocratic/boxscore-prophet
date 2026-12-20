@@ -2,16 +2,16 @@ game_id,season,week,gameday,weekday,gametime,away_team,home_team,location,roof,s
 2026_15_SF_LAC,2026,15,2026-12-17,Thursday,20:15,SF,LAC,Home,dome,SoFi Stadium,SoFi Stadium,33.953,-118.339,dome,TRUE,FALSE,18.9,7.7,10.1,0,historical_forecast,FALSE,FALSE,66,5,6
 2026_15_SEA_PHI,2026,15,2026-12-19,Saturday,17:00,SEA,PHI,Home,outdoors,Lincoln Financial Field,Lincoln Financial Field,39.901,-75.168,outdoors,FALSE,FALSE,2.8,6.4,17.3,0,historical_forecast,FALSE,FALSE,37,4,11
 2026_15_CHI_BUF,2026,15,2026-12-19,Saturday,20:20,CHI,BUF,Home,outdoors,Highmark Stadium,Highmark Stadium,42.774,-78.787,outdoors,FALSE,FALSE,-0.4,11.5,27.4,0,historical_forecast,FALSE,FALSE,31,7,17
-2026_15_CIN_CAR,2026,15,2026-12-20,Sunday,13:00,CIN,CAR,Home,outdoors,Bank of America Stadium,Bank of America Stadium,35.226,-80.853,outdoors,FALSE,FALSE,7.7,13.2,19.1,0,forecast,FALSE,FALSE,46,8,12
-2026_15_MIA_GB,2026,15,2026-12-20,Sunday,13:00,MIA,GB,Home,outdoors,Lambeau Field,Lambeau Field,44.501,-88.062,outdoors,FALSE,FALSE,4.1,13.7,35.3,0,forecast,FALSE,FALSE,39,9,22
-2026_15_JAX_HOU,2026,15,2026-12-20,Sunday,13:00,JAX,HOU,Home,NA,Reliant Stadium,NRG Stadium,29.685,-95.411,retractable,FALSE,FALSE,17.8,15.2,25.6,0,forecast,FALSE,FALSE,64,9,16
-2026_15_CLE_NYG,2026,15,2026-12-20,Sunday,13:00,CLE,NYG,Home,outdoors,MetLife Stadium,MetLife Stadium,40.813,-74.074,outdoors,FALSE,FALSE,5.5,17.3,32.8,0,forecast,FALSE,FALSE,42,11,20
-2026_15_BAL_PIT,2026,15,2026-12-20,Sunday,13:00,BAL,PIT,Home,outdoors,Acrisure Stadium,Acrisure Stadium,40.447,-80.016,outdoors,FALSE,FALSE,6.5,15.5,28.1,0,forecast,FALSE,FALSE,44,10,17
-2026_15_NO_TB,2026,15,2026-12-20,Sunday,13:00,NO,TB,Home,outdoors,Raymond James Stadium,Raymond James Stadium,27.976,-82.503,outdoors,FALSE,FALSE,17.5,9.9,16.2,0,forecast,FALSE,FALSE,64,6,10
-2026_15_IND_TEN,2026,15,2026-12-20,Sunday,13:00,IND,TEN,Home,outdoors,Nissan Stadium,Nissan Stadium,36.166,-86.771,outdoors,FALSE,FALSE,12.2,12.6,22.7,0,forecast,FALSE,FALSE,54,8,14
-2026_15_ATL_WAS,2026,15,2026-12-20,Sunday,13:00,ATL,WAS,Home,outdoors,Northwest Stadium,Northwest Stadium,38.908,-76.864,outdoors,FALSE,FALSE,6.7,11,22,0,forecast,FALSE,FALSE,44,7,14
-2026_15_NYJ_ARI,2026,15,2026-12-20,Sunday,16:05,NYJ,ARI,Home,NA,State Farm Stadium,State Farm Stadium,33.528,-112.263,retractable,FALSE,FALSE,22,4.6,7.6,0,forecast,FALSE,FALSE,72,3,5
-2026_15_DAL_LA,2026,15,2026-12-20,Sunday,16:25,DAL,LA,Home,dome,SoFi Stadium,SoFi Stadium,33.953,-118.339,dome,TRUE,FALSE,19.9,13.7,20.5,0,forecast,FALSE,FALSE,68,9,13
-2026_15_DEN_LV,2026,15,2026-12-20,Sunday,16:25,DEN,LV,Home,dome,Allegiant Stadium,Allegiant Stadium,36.091,-115.184,dome,TRUE,FALSE,16.2,5.9,6.8,0,forecast,FALSE,FALSE,61,4,4
-2026_15_DET_MIN,2026,15,2026-12-20,Sunday,20:20,DET,MIN,Home,dome,U.S. Bank Stadium,U.S. Bank Stadium,44.974,-93.258,dome,TRUE,FALSE,-0,6.9,23.4,0,forecast,FALSE,FALSE,32,4,15
+2026_15_CIN_CAR,2026,15,2026-12-20,Sunday,13:00,CIN,CAR,Home,outdoors,Bank of America Stadium,Bank of America Stadium,35.226,-80.853,outdoors,FALSE,FALSE,8.1,12.6,17.6,0,forecast,FALSE,FALSE,47,8,11
+2026_15_MIA_GB,2026,15,2026-12-20,Sunday,13:00,MIA,GB,Home,outdoors,Lambeau Field,Lambeau Field,44.501,-88.062,outdoors,FALSE,FALSE,3.7,17.8,42.1,0,forecast,FALSE,FALSE,39,11,26
+2026_15_JAX_HOU,2026,15,2026-12-20,Sunday,13:00,JAX,HOU,Home,NA,Reliant Stadium,NRG Stadium,29.685,-95.411,retractable,FALSE,FALSE,18,13.7,20.2,0,forecast,FALSE,FALSE,64,9,13
+2026_15_CLE_NYG,2026,15,2026-12-20,Sunday,13:00,CLE,NYG,Home,outdoors,MetLife Stadium,MetLife Stadium,40.813,-74.074,outdoors,FALSE,FALSE,6.1,15.3,28.1,0,forecast,FALSE,FALSE,43,10,17
+2026_15_BAL_PIT,2026,15,2026-12-20,Sunday,13:00,BAL,PIT,Home,outdoors,Acrisure Stadium,Acrisure Stadium,40.447,-80.016,outdoors,FALSE,FALSE,6.2,13.5,29.2,0,forecast,FALSE,FALSE,43,8,18
+2026_15_NO_TB,2026,15,2026-12-20,Sunday,13:00,NO,TB,Home,outdoors,Raymond James Stadium,Raymond James Stadium,27.976,-82.503,outdoors,FALSE,FALSE,18.9,10.7,13,0,forecast,FALSE,FALSE,66,7,8
+2026_15_IND_TEN,2026,15,2026-12-20,Sunday,13:00,IND,TEN,Home,outdoors,Nissan Stadium,Nissan Stadium,36.166,-86.771,outdoors,FALSE,FALSE,13.1,13,20.9,0,forecast,FALSE,FALSE,56,8,13
+2026_15_ATL_WAS,2026,15,2026-12-20,Sunday,13:00,ATL,WAS,Home,outdoors,Northwest Stadium,Northwest Stadium,38.908,-76.864,outdoors,FALSE,FALSE,6.9,11.5,22.3,0,forecast,FALSE,FALSE,44,7,14
+2026_15_NYJ_ARI,2026,15,2026-12-20,Sunday,16:05,NYJ,ARI,Home,NA,State Farm Stadium,State Farm Stadium,33.528,-112.263,retractable,FALSE,FALSE,22.4,6.1,9.7,0,forecast,FALSE,FALSE,72,4,6
+2026_15_DAL_LA,2026,15,2026-12-20,Sunday,16:25,DAL,LA,Home,dome,SoFi Stadium,SoFi Stadium,33.953,-118.339,dome,TRUE,FALSE,18.6,8.4,15.5,0,forecast,FALSE,FALSE,65,5,10
+2026_15_DEN_LV,2026,15,2026-12-20,Sunday,16:25,DEN,LV,Home,dome,Allegiant Stadium,Allegiant Stadium,36.091,-115.184,dome,TRUE,FALSE,16.4,5.8,10.1,0,forecast,FALSE,FALSE,62,4,6
+2026_15_DET_MIN,2026,15,2026-12-20,Sunday,20:20,DET,MIN,Home,dome,U.S. Bank Stadium,U.S. Bank Stadium,44.974,-93.258,dome,TRUE,FALSE,0,7.3,23.8,0,forecast,FALSE,FALSE,32,5,15
 2026_15_NE_KC,2026,15,2026-12-21,Monday,20:15,NE,KC,Home,outdoors,GEHA Field at Arrowhead Stadium,GEHA Field at Arrowhead,39.049,-94.484,outdoors,FALSE,FALSE,13.5,33.6,67,0,forecast,TRUE,FALSE,56,21,42
