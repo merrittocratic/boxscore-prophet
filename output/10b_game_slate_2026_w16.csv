@@ -1,17 +1,17 @@
 game_id,season,week,gameday,weekday,gametime,away_team,home_team,location,roof,stadium.x,stadium.y,lat,lon,roof_eff,is_indoor,is_neutral,temp_c,wind_kmh,gust_kmh,precip_mm,weather_src,flag_wind,flag_cold,temp_f,wind_mph,gust_mph
-2026_16_HOU_PHI,2026,16,2026-12-24,Thursday,20:15,HOU,PHI,Home,outdoors,Lincoln Financial Field,Lincoln Financial Field,39.901,-75.168,outdoors,FALSE,FALSE,11.2,24.7,48.6,5.2,forecast,TRUE,FALSE,52,15,30
-2026_16_GB_CHI,2026,16,2026-12-25,Friday,13:00,GB,CHI,Home,outdoors,Soldier Field,Soldier Field,41.862,-87.617,outdoors,FALSE,FALSE,0.8,21.9,49,0,forecast,FALSE,FALSE,33,14,30
-2026_16_BUF_DEN,2026,16,2026-12-25,Friday,16:30,BUF,DEN,Home,outdoors,Empower Field at Mile High,Empower Field at Mile High,39.744,-105.02,outdoors,FALSE,FALSE,8.1,7.1,10.8,0,forecast,FALSE,FALSE,47,4,7
-2026_16_LA_SEA,2026,16,2026-12-25,Friday,20:15,LA,SEA,Home,outdoors,Lumen Field,Lumen Field,47.595,-122.332,outdoors,FALSE,FALSE,5.6,7.3,10.8,0,forecast,FALSE,FALSE,42,5,7
-2026_16_CIN_IND,2026,16,2026-12-26,Saturday,16:30,CIN,IND,Home,NA,Lucas Oil Stadium,Lucas Oil Stadium,39.76,-86.164,retractable,FALSE,FALSE,7.3,18.3,32,0,forecast,FALSE,FALSE,45,11,20
-2026_16_WAS_MIN,2026,16,2026-12-26,Saturday,20:00,WAS,MIN,Home,dome,U.S. Bank Stadium,U.S. Bank Stadium,44.974,-93.258,dome,TRUE,FALSE,-5.7,8,31.3,0,forecast,FALSE,FALSE,22,5,19
-2026_16_TB_ATL,2026,16,2026-12-27,Sunday,13:00,TB,ATL,Home,NA,Mercedes-Benz Stadium,Mercedes-Benz Stadium,33.755,-84.401,retractable,FALSE,FALSE,7.4,9.7,38.5,5.4,forecast,FALSE,FALSE,45,6,24
-2026_16_CLE_BAL,2026,16,2026-12-27,Sunday,13:00,CLE,BAL,Home,outdoors,M&T Bank Stadium,M&T Bank Stadium,39.278,-76.623,outdoors,FALSE,FALSE,8.7,9,11.2,0,forecast,FALSE,FALSE,48,6,7
-2026_16_LAC_MIA,2026,16,2026-12-27,Sunday,13:00,LAC,MIA,Home,outdoors,Hard Rock Stadium,Hard Rock Stadium,25.958,-80.239,outdoors,FALSE,FALSE,27.3,4,4,0,forecast,FALSE,FALSE,81,2,2
-2026_16_ARI_NO,2026,16,2026-12-27,Sunday,13:00,ARI,NO,Home,dome,Caesars Superdome,Caesars Superdome,29.951,-90.081,dome,TRUE,FALSE,18.2,25,34.6,0,forecast,FALSE,FALSE,65,16,22
-2026_16_NE_NYJ,2026,16,2026-12-27,Sunday,13:00,NE,NYJ,Home,outdoors,MetLife Stadium,MetLife Stadium,40.813,-74.074,outdoors,FALSE,FALSE,9.2,1.1,2.2,0,forecast,FALSE,FALSE,49,1,1
-2026_16_CAR_PIT,2026,16,2026-12-27,Sunday,13:00,CAR,PIT,Home,outdoors,Acrisure Stadium,Acrisure Stadium,40.447,-80.016,outdoors,FALSE,FALSE,5.8,10,26.6,0.1,forecast,FALSE,FALSE,42,6,17
-2026_16_TEN_LV,2026,16,2026-12-27,Sunday,16:05,TEN,LV,Home,dome,Allegiant Stadium,Allegiant Stadium,36.091,-115.184,dome,TRUE,FALSE,11.9,5.2,9.7,0,forecast,FALSE,FALSE,53,3,6
-2026_16_SF_KC,2026,16,2026-12-27,Sunday,16:25,SF,KC,Home,outdoors,GEHA Field at Arrowhead Stadium,GEHA Field at Arrowhead,39.049,-94.484,outdoors,FALSE,FALSE,7.2,9.7,12.2,0,forecast,FALSE,FALSE,45,6,8
-2026_16_JAX_DAL,2026,16,2026-12-27,Sunday,20:20,JAX,DAL,Home,NA,AT&T Stadium,AT&T Stadium,32.748,-97.093,retractable,FALSE,FALSE,12.6,5.4,9,0,forecast,FALSE,FALSE,55,3,6
-2026_16_NYG_DET,2026,16,2026-12-28,Monday,20:15,NYG,DET,Home,dome,Ford Field,Ford Field,42.34,-83.046,dome,TRUE,FALSE,-0.4,11,22,0,forecast,FALSE,FALSE,31,7,14
+2026_16_HOU_PHI,2026,16,2026-12-24,Thursday,20:15,HOU,PHI,Home,outdoors,Lincoln Financial Field,Lincoln Financial Field,39.901,-75.168,outdoors,FALSE,FALSE,17.9,13.9,47.5,1.4,forecast,FALSE,FALSE,64,9,30
+2026_16_GB_CHI,2026,16,2026-12-25,Friday,13:00,GB,CHI,Home,outdoors,Soldier Field,Soldier Field,41.862,-87.617,outdoors,FALSE,FALSE,-2.9,23.5,44.6,0,forecast,FALSE,FALSE,27,15,28
+2026_16_BUF_DEN,2026,16,2026-12-25,Friday,16:30,BUF,DEN,Home,outdoors,Empower Field at Mile High,Empower Field at Mile High,39.744,-105.02,outdoors,FALSE,FALSE,13.6,3.7,26.3,0,forecast,FALSE,FALSE,56,2,16
+2026_16_LA_SEA,2026,16,2026-12-25,Friday,20:15,LA,SEA,Home,outdoors,Lumen Field,Lumen Field,47.595,-122.332,outdoors,FALSE,FALSE,5.8,14.2,37.1,0,forecast,FALSE,FALSE,42,9,23
+2026_16_CIN_IND,2026,16,2026-12-26,Saturday,16:30,CIN,IND,Home,NA,Lucas Oil Stadium,Lucas Oil Stadium,39.76,-86.164,retractable,FALSE,FALSE,6.4,16.9,46.4,0,forecast,FALSE,FALSE,44,11,29
+2026_16_WAS_MIN,2026,16,2026-12-26,Saturday,20:00,WAS,MIN,Home,dome,U.S. Bank Stadium,U.S. Bank Stadium,44.974,-93.258,dome,TRUE,FALSE,-8.4,5.2,5,0,forecast,FALSE,FALSE,17,3,3
+2026_16_TB_ATL,2026,16,2026-12-27,Sunday,13:00,TB,ATL,Home,NA,Mercedes-Benz Stadium,Mercedes-Benz Stadium,33.755,-84.401,retractable,FALSE,FALSE,8.6,22.1,32.4,0,forecast,FALSE,FALSE,47,14,20
+2026_16_CLE_BAL,2026,16,2026-12-27,Sunday,13:00,CLE,BAL,Home,outdoors,M&T Bank Stadium,M&T Bank Stadium,39.278,-76.623,outdoors,FALSE,FALSE,5.8,15,37.4,0,forecast,FALSE,FALSE,42,9,23
+2026_16_LAC_MIA,2026,16,2026-12-27,Sunday,13:00,LAC,MIA,Home,outdoors,Hard Rock Stadium,Hard Rock Stadium,25.958,-80.239,outdoors,FALSE,FALSE,24.9,11.9,13,0,forecast,FALSE,FALSE,77,7,8
+2026_16_ARI_NO,2026,16,2026-12-27,Sunday,13:00,ARI,NO,Home,dome,Caesars Superdome,Caesars Superdome,29.951,-90.081,dome,TRUE,FALSE,13,18,25.9,0,forecast,FALSE,FALSE,55,11,16
+2026_16_NE_NYJ,2026,16,2026-12-27,Sunday,13:00,NE,NYJ,Home,outdoors,MetLife Stadium,MetLife Stadium,40.813,-74.074,outdoors,FALSE,FALSE,8.3,13.3,29.5,0,forecast,FALSE,FALSE,47,8,18
+2026_16_CAR_PIT,2026,16,2026-12-27,Sunday,13:00,CAR,PIT,Home,outdoors,Acrisure Stadium,Acrisure Stadium,40.447,-80.016,outdoors,FALSE,FALSE,2.3,5.2,11.9,0.8,forecast,FALSE,FALSE,36,3,7
+2026_16_TEN_LV,2026,16,2026-12-27,Sunday,16:05,TEN,LV,Home,dome,Allegiant Stadium,Allegiant Stadium,36.091,-115.184,dome,TRUE,FALSE,12.6,6.6,13,0,forecast,FALSE,FALSE,55,4,8
+2026_16_SF_KC,2026,16,2026-12-27,Sunday,16:25,SF,KC,Home,outdoors,GEHA Field at Arrowhead Stadium,GEHA Field at Arrowhead,39.049,-94.484,outdoors,FALSE,FALSE,8.8,14.4,27.4,0,forecast,FALSE,FALSE,48,9,17
+2026_16_JAX_DAL,2026,16,2026-12-27,Sunday,20:20,JAX,DAL,Home,NA,AT&T Stadium,AT&T Stadium,32.748,-97.093,retractable,FALSE,FALSE,12.4,13.2,31.7,0,forecast,FALSE,FALSE,54,8,20
+2026_16_NYG_DET,2026,16,2026-12-28,Monday,20:15,NYG,DET,Home,dome,Ford Field,Ford Field,42.34,-83.046,dome,TRUE,FALSE,2,5.1,5.8,0,forecast,FALSE,FALSE,36,3,4
