@@ -5,13 +5,13 @@ game_id,season,week,gameday,weekday,gametime,away_team,home_team,location,roof,s
 2026_16_LA_SEA,2026,16,2026-12-25,Friday,20:15,LA,SEA,Home,outdoors,Lumen Field,Lumen Field,47.595,-122.332,outdoors,FALSE,FALSE,7,4.3,23.8,0,historical_forecast,FALSE,FALSE,45,3,15
 2026_16_CIN_IND,2026,16,2026-12-26,Saturday,16:30,CIN,IND,Home,closed,Lucas Oil Stadium,Lucas Oil Stadium,39.76,-86.164,closed,TRUE,FALSE,8.5,10.1,15.8,0,historical_forecast,FALSE,FALSE,47,6,10
 2026_16_WAS_MIN,2026,16,2026-12-26,Saturday,20:00,WAS,MIN,Home,dome,U.S. Bank Stadium,U.S. Bank Stadium,44.974,-93.258,dome,TRUE,FALSE,-2.1,4.1,15.5,0,historical_forecast,FALSE,FALSE,28,3,10
-2026_16_TB_ATL,2026,16,2026-12-27,Sunday,13:00,TB,ATL,Home,closed,Mercedes-Benz Stadium,Mercedes-Benz Stadium,33.755,-84.401,closed,TRUE,FALSE,4.2,2.7,4,0,forecast,FALSE,FALSE,40,2,2
-2026_16_CLE_BAL,2026,16,2026-12-27,Sunday,13:00,CLE,BAL,Home,outdoors,M&T Bank Stadium,M&T Bank Stadium,39.278,-76.623,outdoors,FALSE,FALSE,6,3.4,5,0,forecast,FALSE,FALSE,43,2,3
-2026_16_LAC_MIA,2026,16,2026-12-27,Sunday,13:00,LAC,MIA,Home,outdoors,Hard Rock Stadium,Hard Rock Stadium,25.958,-80.239,outdoors,FALSE,FALSE,26.1,10.5,11.9,0,forecast,FALSE,FALSE,79,7,7
-2026_16_ARI_NO,2026,16,2026-12-27,Sunday,13:00,ARI,NO,Home,dome,Caesars Superdome,Caesars Superdome,29.951,-90.081,dome,TRUE,FALSE,14,18.2,36,0,forecast,FALSE,FALSE,57,11,22
-2026_16_NE_NYJ,2026,16,2026-12-27,Sunday,13:00,NE,NYJ,Home,outdoors,MetLife Stadium,MetLife Stadium,40.813,-74.074,outdoors,FALSE,FALSE,8.2,2.5,11.9,0,forecast,FALSE,FALSE,47,2,7
-2026_16_CAR_PIT,2026,16,2026-12-27,Sunday,13:00,CAR,PIT,Home,outdoors,Acrisure Stadium,Acrisure Stadium,40.447,-80.016,outdoors,FALSE,FALSE,8,7.9,9.7,0,forecast,FALSE,FALSE,46,5,6
-2026_16_TEN_LV,2026,16,2026-12-27,Sunday,16:05,TEN,LV,Home,dome,Allegiant Stadium,Allegiant Stadium,36.091,-115.184,dome,TRUE,FALSE,14.4,3.3,5.8,0,forecast,FALSE,FALSE,58,2,4
-2026_16_SF_KC,2026,16,2026-12-27,Sunday,16:25,SF,KC,Home,outdoors,GEHA Field at Arrowhead Stadium,GEHA Field at Arrowhead,39.049,-94.484,outdoors,FALSE,FALSE,10.4,3.8,6.5,0,forecast,FALSE,FALSE,51,2,4
-2026_16_JAX_DAL,2026,16,2026-12-27,Sunday,20:20,JAX,DAL,Home,NA,AT&T Stadium,AT&T Stadium,32.748,-97.093,retractable,FALSE,FALSE,9.5,8.8,9,0,forecast,FALSE,FALSE,49,5,6
-2026_16_NYG_DET,2026,16,2026-12-28,Monday,20:15,NYG,DET,Home,dome,Ford Field,Ford Field,42.34,-83.046,dome,TRUE,FALSE,0.1,12.8,24.8,0,forecast,FALSE,FALSE,32,8,15
+2026_16_TB_ATL,2026,16,2026-12-27,Sunday,13:00,TB,ATL,Home,closed,Mercedes-Benz Stadium,Mercedes-Benz Stadium,33.755,-84.401,closed,TRUE,FALSE,4.2,2.7,4,0,historical_forecast,FALSE,FALSE,40,2,2
+2026_16_CLE_BAL,2026,16,2026-12-27,Sunday,13:00,CLE,BAL,Home,outdoors,M&T Bank Stadium,M&T Bank Stadium,39.278,-76.623,outdoors,FALSE,FALSE,6,3.4,5,0,historical_forecast,FALSE,FALSE,43,2,3
+2026_16_LAC_MIA,2026,16,2026-12-27,Sunday,13:00,LAC,MIA,Home,outdoors,Hard Rock Stadium,Hard Rock Stadium,25.958,-80.239,outdoors,FALSE,FALSE,26.1,10.5,11.9,0,historical_forecast,FALSE,FALSE,79,7,7
+2026_16_ARI_NO,2026,16,2026-12-27,Sunday,13:00,ARI,NO,Home,dome,Caesars Superdome,Caesars Superdome,29.951,-90.081,dome,TRUE,FALSE,14,18.2,36,0,historical_forecast,FALSE,FALSE,57,11,22
+2026_16_NE_NYJ,2026,16,2026-12-27,Sunday,13:00,NE,NYJ,Home,outdoors,MetLife Stadium,MetLife Stadium,40.813,-74.074,outdoors,FALSE,FALSE,8.2,2.5,11.9,0,historical_forecast,FALSE,FALSE,47,2,7
+2026_16_CAR_PIT,2026,16,2026-12-27,Sunday,13:00,CAR,PIT,Home,outdoors,Acrisure Stadium,Acrisure Stadium,40.447,-80.016,outdoors,FALSE,FALSE,8,7.9,9.7,0,historical_forecast,FALSE,FALSE,46,5,6
+2026_16_TEN_LV,2026,16,2026-12-27,Sunday,16:05,TEN,LV,Home,dome,Allegiant Stadium,Allegiant Stadium,36.091,-115.184,dome,TRUE,FALSE,14.4,3.3,5.8,0,historical_forecast,FALSE,FALSE,58,2,4
+2026_16_SF_KC,2026,16,2026-12-27,Sunday,16:25,SF,KC,Home,outdoors,GEHA Field at Arrowhead Stadium,GEHA Field at Arrowhead,39.049,-94.484,outdoors,FALSE,FALSE,10.4,3.8,6.5,0,historical_forecast,FALSE,FALSE,51,2,4
+2026_16_JAX_DAL,2026,16,2026-12-27,Sunday,20:20,JAX,DAL,Home,closed,AT&T Stadium,AT&T Stadium,32.748,-97.093,closed,TRUE,FALSE,9.6,4.6,4.7,0,historical_forecast,FALSE,FALSE,49,3,3
+2026_16_NYG_DET,2026,16,2026-12-28,Monday,20:15,NYG,DET,Home,dome,Ford Field,Ford Field,42.34,-83.046,dome,TRUE,FALSE,1.1,14.4,38.5,0,forecast,FALSE,FALSE,34,9,24

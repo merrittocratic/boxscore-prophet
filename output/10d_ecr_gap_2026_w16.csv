@@ -1,57 +1,28 @@
 position,player_name,posteam,model_rank,ecr_rank,rank_gap,start_pct
-WR,C.J. Williams,JAX,19,165,146,7
-WR,Tay Martin,DET,16,155,139,8
-WR,Jonathan Mingo,DAL,15,138,123,8
-WR,Xavier Gipson,NYG,18,121,103,7
-WR,Jalin Hyatt,NYG,17,115,98,7
-WR,KaVontae Turpin,DAL,13,107,94,9
-TE,Quintin Morris,JAX,13,100,87,2
-WR,Travis Hunter,JAX,14,101,87,8
-TE,Chris Manhertz,NYG,12,98,86,2
-RB,Tyler Goodson,DAL,12,93,81,20
-TE,James Mitchell,DAL,10,88,78,2
-RB,Jacob Saylors,DET,13,90,77,10
-TE,Theo Johnson,NYG,6,82,76,4
-WR,Brian Thomas Jr.,JAX,11,85,74,14
-RB,Patrick Ricard,NYG,14,87,73,7
-RB,Ameer Abdullah,JAX,10,80,70,21
-RB,Isiah Pacheco,DET,5,73,68,46
-WR,Isaac TeSlaa,DET,12,77,65,11
-TE,Luke Schoonmaker,DAL,8,72,64,2
-TE,Tanner Koziol,JAX,9,73,64,2
-TE,Thomas Fidone II,NYG,14,75,61,2
-RB,Hunter Luepke,DAL,15,75,60,7
-WR,Josh Cameron,JAX,10,70,60,16
-RB,Chris Rodriguez Jr.,JAX,8,67,59,27
-TE,Tyler Conklin,DET,11,70,59,2
-RB,Devin Singletary,NYG,11,68,57,20
-TE,Brock Wright,DET,7,60,53,3
-RB,Sione Vaki,DET,9,59,50,25
-WR,Ryan Flournoy,DAL,8,52,44,22
-WR,Malachi Fields,NYG,9,53,44,20
-TE,Nate Boerkircher,JAX,5,48,43,4
-QB,Sam Howell,DAL,6,48,42,28
-RB,Tyrone Tracy Jr.,NYG,7,43,36,28
-RB,J.K. Dobbins,JAX,6,41,35,35
-TE,Brevyn Spann-Ford,DAL,4,39,35,10
-QB,Joshua Dobbs,DET,5,38,33,28
-QB,Quinn Ewers,JAX,7,39,32,28
-QB,Jameis Winston,NYG,8,33,25,19
-WR,Jakobi Meyers,JAX,3,25,22,48
-RB,Cam Skattebo,NYG,4,24,20,50
-QB,J.J. McCarthy,NYG,4,21,17,29
+WR,Tay Martin,DET,6,155,149,8
+WR,Xavier Gipson,NYG,8,121,113,7
+WR,Jalin Hyatt,NYG,7,115,108,7
+TE,Chris Manhertz,NYG,6,98,92,2
+RB,Jacob Saylors,DET,7,90,83,17
+RB,Patrick Ricard,NYG,8,87,79,15
+TE,Theo Johnson,NYG,3,82,79,4
+WR,Isaac TeSlaa,DET,5,77,72,13
+RB,Isiah Pacheco,DET,3,73,70,44
+TE,Thomas Fidone II,NYG,5,75,70,2
+TE,Tyler Conklin,DET,7,70,63,2
+RB,Devin Singletary,NYG,6,68,62,21
+TE,Brock Wright,DET,4,60,56,4
+RB,Sione Vaki,DET,5,59,54,22
+WR,Malachi Fields,NYG,4,53,49,20
+RB,Tyrone Tracy Jr.,NYG,4,43,39,25
+QB,Joshua Dobbs,DET,3,38,35,27
+QB,Jameis Winston,NYG,4,33,29,18
+RB,Cam Skattebo,NYG,2,24,22,52
+QB,J.J. McCarthy,NYG,2,21,19,28
 WR,Amon-Ra St. Brown,DET,1,16,15,51
-RB,Javonte Williams,DAL,2,15,13,64
-TE,Brenton Strange,JAX,3,16,13,18
-WR,Jameson Williams,DET,6,18,12,42
+WR,Jameson Williams,DET,3,18,15,41
+WR,Malik Nabers,NYG,2,13,11,43
 TE,Sam LaPorta,DET,1,9,8,47
-WR,George Pickens,DAL,4,12,8,48
-WR,Malik Nabers,NYG,5,13,8,46
-RB,Bhayshul Tuten,JAX,3,8,5,53
-QB,Jared Goff,DET,3,7,4,41
-QB,Trevor Lawrence,JAX,1,3,2,54
-QB,Dak Prescott,DAL,2,4,2,48
-TE,Isaiah Likely,NYG,2,4,2,35
-WR,CeeDee Lamb,DAL,2,3,1,50
+QB,Jared Goff,DET,1,7,6,43
+TE,Isaiah Likely,NYG,2,4,2,37
 RB,Jahmyr Gibbs,DET,1,1,0,70
-WR,Parker Washington,JAX,7,7,0,38
