@@ -5,12 +5,17 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041562,MendFe00,Fernando Mendoza,QB,1,1,LV,Baseline,12,11.96,8,0,15,0,1,0.1075,0.0255,23,0.52
 00-0041562,MendFe00,Fernando Mendoza,QB,1,1,LV,Baseline,14,10.34,2,0,33,0,0.79,0.2435,0.098,35,0.29542857142857143
 00-0041562,MendFe00,Fernando Mendoza,QB,1,1,LV,Baseline,15,27.96,4,0,24,0,1,0.1345,0.0405,28,0.9985714285714286
+00-0041562,MendFe00,Fernando Mendoza,QB,1,1,LV,Baseline,16,11.24,6,0,35,0,1,0.364,0.156,41,0.27414634146341466
 00-0041561,BeckCa01,Carson Beck,QB,3,65,ARI,Baseline,10,0.42000000000000026,1,0,18,0,1,0.0585,0.015,19,0.02210526315789475
 00-0041561,BeckCa01,Carson Beck,QB,3,65,ARI,Baseline,15,12.54,1,0,22,0,0.46,0.083,0.023,23,0.5452173913043478
+00-0041561,BeckCa01,Carson Beck,QB,3,65,ARI,Baseline,16,0.040000000000000036,4,0,32,0,1,0.079,0.018,36,0.0011111111111111122
+00-0041565,AllaDr00,Drew Allar,QB,3,76,PIT,Baseline,16,6.78,1,0,7,0,0.17,0.1015,0.021,8,0.8475
 00-0041056,KlubCa00,Cade Klubnik,QB,4,110,NYJ,Baseline,10,6.08,3,0,20,0,0.52,0.1185,0.031,23,0.2643478260869565
 00-0041056,KlubCa00,Cade Klubnik,QB,4,110,NYJ,Baseline,15,5.68,0,0,2,0,0.06,0.189,0.058,2,2.84
+00-0041056,KlubCa00,Cade Klubnik,QB,4,110,NYJ,Baseline,16,19.099999999999998,1,0,27,0,0.88,0.1435,0.035,28,0.682142857142857
 00-0041117,KaliAt00,Athan Kaliakmanis,QB,7,223,WAS,Baseline,4,11.040000000000001,3,0,33,0,0.84,0.108,0.0375,36,0.3066666666666667
 00-0041123,MortBe00,Behren Morton,QB,7,234,NE,Baseline,12,-0.30000000000000004,3,0,0,0,0.05,0.0985,0.0265,3,-0.10000000000000002
+00-0041123,MortBe00,Behren Morton,QB,7,234,NE,Baseline,16,0,0,0,1,0,0.21,0.0665,0.013,1,0
 00-0041251,DaniJa03,Jalon Daniels,QB,NA,NA,TB,Baseline,3,-1.1,1,0,3,0,0.06,0.1185,0.0365,4,-0.275
 00-0041251,DaniJa03,Jalon Daniels,QB,NA,NA,TB,Baseline,4,11.42,8,0,27,0,1,0.093,0.03,35,0.3262857142857143
 00-0041251,DaniJa03,Jalon Daniels,QB,NA,NA,TB,Baseline,5,13.860000000000001,7,0,25,0,1,0.1985,0.0675,32,0.43312500000000004
@@ -24,6 +29,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041027,LoveJe00,Jeremiyah Love,RB,1,3,ARI,Baseline,4,6.5,14,1,0,1,0.45,0.427,0.212,15,0.43333333333333335
 00-0041027,LoveJe00,Jeremiyah Love,RB,1,3,ARI,Baseline,5,2.2,12,1,0,0,0.49,0.4315,0.195,13,0.16923076923076924
 00-0041027,LoveJe00,Jeremiyah Love,RB,1,3,ARI,Baseline,8,2.3000000000000003,9,0,0,0,0.19,0.351,0.155,9,0.2555555555555556
+00-0041027,LoveJe00,Jeremiyah Love,RB,1,3,ARI,Baseline,16,13.8,13,3,0,3,0.48,0.284,0.1055,16,0.8625
 00-0041512,PricJa02,Jadarian Price,RB,1,32,SEA,Baseline,1,7.800000000000001,10,2,0,2,0.48,0.422,0.2005,12,0.65
 00-0041512,PricJa02,Jadarian Price,RB,1,32,SEA,Baseline,2,5,13,2,0,1,0.34,0.3025,0.132,15,0.3333333333333333
 00-0041512,PricJa02,Jadarian Price,RB,1,32,SEA,Baseline,3,1.2000000000000002,5,3,0,1,0.28,0.3315,0.1405,8,0.15000000000000002
@@ -45,6 +51,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041052,BlacKa00,Kaelon Black,RB,3,90,SF,Baseline,13,4.1,6,1,0,1,0.19,0.185,0.0465,7,0.5857142857142856
 00-0041052,BlacKa00,Kaelon Black,RB,3,90,SF,Baseline,14,13,6,1,0,1,0.24,0.126,0.035,7,1.8571428571428572
 00-0041052,BlacKa00,Kaelon Black,RB,3,90,SF,Baseline,15,9.1,9,1,0,0,0.25,0.18,0.057,10,0.9099999999999999
+00-0041052,BlacKa00,Kaelon Black,RB,3,90,SF,Baseline,16,1,3,0,0,0,0.14,0.1415,0.0385,3,0.3333333333333333
 00-0041496,ColeJo00,Jonah Coleman,RB,4,108,DEN,Baseline,1,0,0,0,0,0,0.06,0.1625,0.05,0,NA
 00-0041496,ColeJo00,Jonah Coleman,RB,4,108,DEN,Baseline,2,14.8,10,3,0,3,0.4,0.084,0.023,13,1.1384615384615384
 00-0041496,ColeJo00,Jonah Coleman,RB,4,108,DEN,Baseline,7,8.9,9,2,0,2,0.49,0.178,0.0395,11,0.8090909090909091
@@ -55,6 +62,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041496,ColeJo00,Jonah Coleman,RB,4,108,DEN,Baseline,13,16.3,18,1,0,1,0.55,0.509,0.2605,19,0.8578947368421053
 00-0041496,ColeJo00,Jonah Coleman,RB,4,108,DEN,Baseline,14,10.9,14,1,0,1,0.46,0.4275,0.1875,15,0.7266666666666667
 00-0041496,ColeJo00,Jonah Coleman,RB,4,108,DEN,Baseline,15,18.200000000000003,10,4,0,4,0.46,0.4575,0.207,14,1.3000000000000003
+00-0041496,ColeJo00,Jonah Coleman,RB,4,108,DEN,Baseline,16,8.2,10,3,0,3,0.41,0.3865,0.159,13,0.6307692307692307
 00-0040878,WashMi00,Mike Washington Jr.,RB,4,122,LV,Baseline,1,4.1000000000000005,7,0,0,0,0.19,0.186,0.059,7,0.5857142857142857
 00-0040878,WashMi00,Mike Washington Jr.,RB,4,122,LV,Baseline,2,0.7000000000000001,3,1,0,0,0.19,0.0975,0.0255,4,0.17500000000000002
 00-0040878,WashMi00,Mike Washington Jr.,RB,4,122,LV,Baseline,3,11.4,5,0,0,0,0.16,0.084,0.018,5,2.2800000000000002
@@ -69,10 +77,12 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0040878,WashMi00,Mike Washington Jr.,RB,4,122,LV,Baseline,12,1.9000000000000001,9,1,0,0,0.33,0.185,0.051,10,0.19
 00-0040878,WashMi00,Mike Washington Jr.,RB,4,122,LV,Baseline,14,5.800000000000001,8,0,0,0,0.21,0.2155,0.0665,8,0.7250000000000001
 00-0040878,WashMi00,Mike Washington Jr.,RB,4,122,LV,Baseline,15,6.4,12,0,0,0,0.32,0.1545,0.0445,12,0.5333333333333333
+00-0040878,WashMi00,Mike Washington Jr.,RB,4,122,LV,Baseline,16,3.7,7,1,0,1,0.25,0.2035,0.0685,8,0.4625
 00-0041081,BredMa00,Max Bredeson,RB,5,159,MIN,Baseline,3,0,0,0,0,0,0.17,0.1205,0.033,0,NA
 00-0041081,BredMa00,Max Bredeson,RB,5,159,MIN,Baseline,7,0,0,1,0,0,0.19,0.108,0.0255,1,0
 00-0041081,BredMa00,Max Bredeson,RB,5,159,MIN,Baseline,10,0,0,1,0,0,0.28,0.063,0.0165,1,0
 00-0041081,BredMa00,Max Bredeson,RB,5,159,MIN,Baseline,12,0,0,0,0,0,0.25,0.0615,0.011,0,NA
+00-0041081,BredMa00,Max Bredeson,RB,5,159,MIN,Baseline,16,0,0,0,0,0,0.26,0.0575,0.015,0,NA
 00-0041013,JohnEm01,Emmett Johnson,RB,5,161,KC,Baseline,1,8.8,8,2,0,2,0.36,0.167,0.056,10,0.8800000000000001
 00-0041013,JohnEm01,Emmett Johnson,RB,5,161,KC,Baseline,2,5.5,2,2,0,2,0.18,0.1865,0.054,4,1.375
 00-0041013,JohnEm01,Emmett Johnson,RB,5,161,KC,Baseline,3,1.7000000000000002,6,0,0,0,0.27,0.122,0.0335,6,0.2833333333333334
@@ -87,6 +97,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041013,JohnEm01,Emmett Johnson,RB,5,161,KC,Baseline,13,6,1,3,0,3,0.42,0.4355,0.186,4,1.5
 00-0041013,JohnEm01,Emmett Johnson,RB,5,161,KC,Baseline,14,0.4,1,0,0,0,0.19,0.4715,0.2135,1,0.4
 00-0041013,JohnEm01,Emmett Johnson,RB,5,161,KC,Baseline,15,1.9000000000000001,4,1,0,0,0.21,0.2075,0.0715,5,0.38
+00-0041013,JohnEm01,Emmett Johnson,RB,5,161,KC,Baseline,16,5.300000000000001,4,2,0,2,0.34,0.139,0.0405,6,0.8833333333333334
 00-0040886,SingNi01,Nicholas Singleton,RB,5,165,TEN,Baseline,2,1,4,0,0,0,0.11,0.082,0.0225,4,0.25
 00-0040886,SingNi01,Nicholas Singleton,RB,5,165,TEN,Baseline,4,0.2,3,0,0,0,0.12,0.0715,0.0165,3,0.06666666666666667
 00-0040886,SingNi01,Nicholas Singleton,RB,5,165,TEN,Baseline,12,0.30000000000000004,1,0,0,0,0.04,0.062,0.011,1,0.30000000000000004
@@ -103,6 +114,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041096,AlleKa01,Kaytron Allen,RB,6,187,WAS,Baseline,13,3.1,4,1,0,1,0.28,0.0515,0.011,5,0.62
 00-0041096,AlleKa01,Kaytron Allen,RB,6,187,WAS,Baseline,14,7.5,15,2,0,1,0.41,0.1305,0.035,17,0.4411764705882353
 00-0041096,AlleKa01,Kaytron Allen,RB,6,187,WAS,Baseline,15,0.7000000000000001,5,0,0,0,0.44,0.1825,0.059,5,0.14
+00-0041096,AlleKa01,Kaytron Allen,RB,6,187,WAS,Baseline,16,8.5,7,0,0,0,0.16,0.102,0.0245,7,1.2142857142857142
 00-0041104,ClaiDe00,Demond Claiborne,RB,6,198,MIN,Baseline,2,1.2,0,1,0,1,0.04,0.1175,0.034,1,1.2
 00-0041104,ClaiDe00,Demond Claiborne,RB,6,198,MIN,Baseline,3,0.1,3,0,0,0,0.05,0.071,0.017,3,0.03333333333333333
 00-0041104,ClaiDe00,Demond Claiborne,RB,6,198,MIN,Baseline,4,1.2000000000000002,3,0,0,0,0.12,0.069,0.022,3,0.4000000000000001
@@ -119,6 +131,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041125,McGoSe01,Seth McGowan,RB,7,237,IND,Baseline,10,13.7,12,0,0,0,0.29,0.121,0.0295,12,1.1416666666666666
 00-0041125,McGoSe01,Seth McGowan,RB,7,237,IND,Baseline,11,1.8,3,1,0,1,0.18,NA,NA,4,0.45
 00-0041125,McGoSe01,Seth McGowan,RB,7,237,IND,Baseline,15,11.5,4,0,0,0,0.16,0.0945,0.0225,4,2.875
+00-0041125,McGoSe01,Seth McGowan,RB,7,237,IND,Baseline,16,4.1,5,1,0,1,0.32,0.092,0.028,6,0.6833333333333332
 00-0041326,DonaCJ00,CJ Donaldson,RB,NA,NA,NO,Baseline,1,1.2,2,2,0,1,0.17,0.1245,0.034,4,0.3
 00-0041490,HeidEl00,Eli Heidenreich,RB,NA,NA,PIT,Baseline,1,0,0,0,0,0,0.04,0.133,0.0385,0,NA
 00-0041326,DonaCJ00,CJ Donaldson,RB,NA,NA,NO,Baseline,2,0.2,1,0,0,0,0.29,0.071,0.0165,1,0.2
@@ -138,6 +151,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0040959,OttxJa01,Jaydn Ott,RB,NA,NA,KC,Baseline,12,0,0,0,0,0,0.04,0.0745,0.025,0,NA
 00-0040959,OttxJa01,Jaydn Ott,RB,NA,NA,KC,Baseline,14,0,0,0,0,0,0,0.085,0.019,0,NA
 00-0040959,OttxJa01,Jaydn Ott,RB,NA,NA,KC,Baseline,15,0,0,0,0,0,0,0.0655,0.009,0,NA
+00-0040959,OttxJa01,Jaydn Ott,RB,NA,NA,KC,Baseline,16,0,0,0,0,0,0,0.0515,0.0105,0,NA
 00-0041032,SadiKe00,Kenyon Sadiq,TE,1,16,NYJ,Baseline,1,11.4,1,3,0,3,0.42,0.186,0.0525,4,2.85
 00-0041032,SadiKe00,Kenyon Sadiq,TE,1,16,NYJ,Baseline,2,3.7,0,3,0,2,0.36,0.19,0.0495,3,1.2333333333333334
 00-0041032,SadiKe00,Kenyon Sadiq,TE,1,16,NYJ,Baseline,3,23.5,0,8,0,7,0.58,0.2195,0.0565,8,2.9375
@@ -152,12 +166,14 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041032,SadiKe00,Kenyon Sadiq,TE,1,16,NYJ,Baseline,12,2.9,0,2,0,2,0.52,0.045,0.0065,2,1.45
 00-0041032,SadiKe00,Kenyon Sadiq,TE,1,16,NYJ,Baseline,14,4.4,0,2,0,2,0.53,0.037,0.0045,2,2.2
 00-0041032,SadiKe00,Kenyon Sadiq,TE,1,16,NYJ,Baseline,15,14.8,0,4,0,4,0.54,0.049,0.009,4,3.7
+00-0041032,SadiKe00,Kenyon Sadiq,TE,1,16,NYJ,Baseline,16,7,0,5,0,4,0.59,0.049,0.0065,5,1.4
 00-0041483,StowEl00,Eli Stowers,TE,2,54,PHI,Baseline,7,0,0,1,0,0,0.18,NA,NA,1,0
 00-0041483,StowEl00,Eli Stowers,TE,2,54,PHI,Baseline,8,8.3,0,3,0,3,0.19,0.0255,0.002,3,2.766666666666667
 00-0041483,StowEl00,Eli Stowers,TE,2,54,PHI,Baseline,9,0,0,1,0,0,0.1,0.033,0.0035,1,0
 00-0041483,StowEl00,Eli Stowers,TE,2,54,PHI,Baseline,13,4.7,0,4,0,3,0.23,0.0255,0.0015,4,1.175
 00-0041483,StowEl00,Eli Stowers,TE,2,54,PHI,Baseline,14,0,0,2,0,0,0.37,0.027,0.003,2,0
 00-0041483,StowEl00,Eli Stowers,TE,2,54,PHI,Baseline,15,7.800000000000001,0,5,0,4,0.82,0.0225,0.003,5,1.56
+00-0041483,StowEl00,Eli Stowers,TE,2,54,PHI,Baseline,16,0,0,1,0,0,0.46,0.043,0.0075,1,0
 00-0041503,BoerNa00,Nate Boerkircher,TE,2,56,JAX,Baseline,1,1.9,0,1,0,1,0.67,0.2265,0.0705,1,1.9
 00-0041503,BoerNa00,Nate Boerkircher,TE,2,56,JAX,Baseline,3,0,0,1,0,0,0.45,0.156,0.035,1,0
 00-0041503,BoerNa00,Nate Boerkircher,TE,2,56,JAX,Baseline,4,2.5,0,2,0,1,0.34,0.13,0.0365,2,1.25
@@ -170,6 +186,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041503,BoerNa00,Nate Boerkircher,TE,2,56,JAX,Baseline,13,3,0,3,0,2,0.68,0.0205,0.004,3,1
 00-0041503,BoerNa00,Nate Boerkircher,TE,2,56,JAX,Baseline,14,2.7,0,1,0,1,0.48,0.043,0.006,1,2.7
 00-0041503,BoerNa00,Nate Boerkircher,TE,2,56,JAX,Baseline,15,0,0,1,0,0,0.52,0.0225,0.002,1,0
+00-0041503,BoerNa00,Nate Boerkircher,TE,2,56,JAX,Baseline,16,2.4000000000000004,0,1,0,1,0.57,0.036,0.0055,1,2.4000000000000004
 00-0041472,KleiMa00,Marlin Klein,TE,2,59,HOU,Baseline,1,2.6,0,1,0,1,0.11,0.221,0.064,1,2.6
 00-0041472,KleiMa00,Marlin Klein,TE,2,59,HOU,Baseline,11,12.4,0,4,0,4,0.24,NA,NA,4,3.1
 00-0041472,KleiMa00,Marlin Klein,TE,2,59,HOU,Baseline,12,3.9000000000000004,0,1,0,1,0.17,0.067,0.015,1,3.9000000000000004
@@ -178,6 +195,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041510,KlarMa00,Max Klare,TE,2,61,LA,Baseline,13,8.6,0,2,0,1,0.55,0.016,0.003,2,4.3
 00-0041510,KlarMa00,Max Klare,TE,2,61,LA,Baseline,14,2.1,0,1,0,1,0.22,0.032,0.0035,1,2.1
 00-0041510,KlarMa00,Max Klare,TE,2,61,LA,Baseline,15,4.5,0,2,0,2,0.67,0.0305,0.002,2,2.25
+00-0041510,KlarMa00,Max Klare,TE,2,61,LA,Baseline,16,0,0,1,0,0,0.29,0.0225,0.0035,1,0
 00-0041558,RousSa00,Sam Roush,TE,3,69,CHI,Baseline,2,1.9,0,3,0,1,0.27,0.201,0.0625,3,0.6333333333333333
 00-0041558,RousSa00,Sam Roush,TE,3,69,CHI,Baseline,3,2.6,0,1,0,1,0.22,0.1965,0.0495,1,2.6
 00-0041558,RousSa00,Sam Roush,TE,3,69,CHI,Baseline,4,1.8,0,1,0,1,0.25,0.182,0.0485,1,1.8
@@ -189,6 +207,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041558,RousSa00,Sam Roush,TE,3,69,CHI,Baseline,13,0,0,2,0,0,0.78,0.029,0.0035,2,0
 00-0041558,RousSa00,Sam Roush,TE,3,69,CHI,Baseline,14,3.8000000000000003,0,1,0,1,0.93,0.0455,0.0055,1,3.8000000000000003
 00-0041558,RousSa00,Sam Roush,TE,3,69,CHI,Baseline,15,5.2,0,3,0,3,0.85,0.0755,0.0095,3,1.7333333333333334
+00-0041558,RousSa00,Sam Roush,TE,3,69,CHI,Baseline,16,3.5,0,3,0,2,0.84,0.0885,0.021,3,1.1666666666666667
 00-0041041,DelpOs01,Oscar Delp,TE,3,73,NO,Baseline,2,1.8,0,1,0,1,0.13,0.1855,0.0505,1,1.8
 00-0041041,DelpOs01,Oscar Delp,TE,3,73,NO,Baseline,4,0,0,0,0,0,0.32,0.162,0.047,0,NA
 00-0041041,DelpOs01,Oscar Delp,TE,3,73,NO,Baseline,5,0,0,0,0,0,0.38,0.023,0.001,0,NA
@@ -199,6 +218,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041041,DelpOs01,Oscar Delp,TE,3,73,NO,Baseline,12,0,0,1,0,0,0.3,0.018,0.002,1,0
 00-0041041,DelpOs01,Oscar Delp,TE,3,73,NO,Baseline,14,2.2,0,1,0,1,0.2,0.023,0.003,1,2.2
 00-0041041,DelpOs01,Oscar Delp,TE,3,73,NO,Baseline,15,2,0,1,0,1,0.25,0.0205,0.0045,1,2
+00-0041041,DelpOs01,Oscar Delp,TE,3,73,NO,Baseline,16,0,0,1,0,0,0.55,0.021,0.001,1,0
 00-0041524,KacmWi00,Will Kacmarek,TE,3,87,MIA,Baseline,1,0,0,1,0,0,0.25,0.1825,0.051,1,0
 00-0041524,KacmWi00,Will Kacmarek,TE,3,87,MIA,Baseline,2,1.4,0,1,0,1,0.47,0.124,0.0305,1,1.4
 00-0041524,KacmWi00,Will Kacmarek,TE,3,87,MIA,Baseline,3,0,0,0,0,0,0.41,0.1215,0.0275,0,NA
@@ -232,6 +252,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0040879,HibnMa00,Matthew Hibner,TE,4,133,BAL,Baseline,12,5.7,0,3,0,2,0.74,0.0235,0.0035,3,1.9000000000000001
 00-0040879,HibnMa00,Matthew Hibner,TE,4,133,BAL,Baseline,14,6.7,0,3,0,2,0.61,0.0355,0.0045,3,2.2333333333333334
 00-0040879,HibnMa00,Matthew Hibner,TE,4,133,BAL,Baseline,15,1.8,0,2,0,1,0.42,0.0315,0.006,2,0.9
+00-0040879,HibnMa00,Matthew Hibner,TE,4,133,BAL,Baseline,16,5.8,0,4,0,4,0.6,0.0345,0.007,4,1.45
 00-0041084,KoziTa00,Tanner Koziol,TE,5,164,JAX,Baseline,8,1.8,0,1,0,1,0.35,0.0295,0.0025,1,1.8
 00-0041084,KoziTa00,Tanner Koziol,TE,5,164,JAX,Baseline,9,3.5,0,2,0,2,0.21,0.0195,0.003,2,1.75
 00-0041084,KoziTa00,Tanner Koziol,TE,5,164,JAX,Baseline,10,1.8,0,1,0,1,0.1,0.032,0.0035,1,1.8
@@ -244,6 +265,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041398,NowaRi00,Riley Nowakowski,TE,5,169,PIT,Baseline,11,0,0,0,0,0,0.04,0.049,0.011,0,NA
 00-0041398,NowaRi00,Riley Nowakowski,TE,5,169,PIT,Baseline,12,0,0,0,0,0,0.19,0.0455,0.0065,0,NA
 00-0041398,NowaRi00,Riley Nowakowski,TE,5,169,PIT,Baseline,14,0,0,0,0,0,0.07,0.0505,0.0115,0,NA
+00-0041398,NowaRi00,Riley Nowakowski,TE,5,169,PIT,Baseline,16,0,0,0,0,0,0.13,0.045,0.0105,0,NA
 00-0040887,CuevJo00,Josh Cuevas,TE,5,173,BAL,Baseline,3,2.4000000000000004,0,1,0,1,0.25,0.2375,0.0625,1,2.4000000000000004
 00-0040887,CuevJo00,Josh Cuevas,TE,5,173,BAL,Baseline,4,0,0,0,0,0,0.28,0.1605,0.0365,0,NA
 00-0040887,CuevJo00,Josh Cuevas,TE,5,173,BAL,Baseline,5,4.6,0,2,0,2,0.25,0.024,0.002,2,2.3
@@ -255,6 +277,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0040887,CuevJo00,Josh Cuevas,TE,5,173,BAL,Baseline,11,1.8,0,3,0,1,0.23,0.027,0.0025,3,0.6
 00-0040887,CuevJo00,Josh Cuevas,TE,5,173,BAL,Baseline,14,18.5,0,4,0,4,0.26,0.034,0.004,4,4.625
 00-0040887,CuevJo00,Josh Cuevas,TE,5,173,BAL,Baseline,15,0,0,0,0,0,0.19,0.03,0.0025,0,NA
+00-0040887,CuevJo00,Josh Cuevas,TE,5,173,BAL,Baseline,16,0,0,0,0,0,0.25,0.034,0.0075,0,NA
 00-0041579,TraoSe00,Seydou Traore,TE,5,180,MIA,Baseline,5,0,0,0,0,0,0.02,0.0235,0.003,0,NA
 00-0041579,TraoSe00,Seydou Traore,TE,5,180,MIA,Baseline,7,0,0,1,0,0,0.17,0.0185,0.003,1,0
 00-0041579,TraoSe00,Seydou Traore,TE,5,180,MIA,Baseline,8,0,0,0,0,0,0.11,0.024,0.0025,0,NA
@@ -273,6 +296,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041094,SharBa00,Bauer Sharp,TE,6,185,TB,Baseline,13,2.5,0,1,0,1,0.3,0.0225,0.0025,1,2.5
 00-0041094,SharBa00,Bauer Sharp,TE,6,185,TB,Baseline,14,4.800000000000001,0,3,0,2,0.12,0.0155,5e-4,3,1.6000000000000003
 00-0041094,SharBa00,Bauer Sharp,TE,6,185,TB,Baseline,15,1.4,0,1,0,1,0.16,0.027,0.0025,1,1.4
+00-0041094,SharBa00,Bauer Sharp,TE,6,185,TB,Baseline,16,1,0,1,0,1,0.35,0.018,0.0025,1,1
 00-0041116,EndrJa00,Jack Endries,TE,7,221,CIN,Baseline,8,7.1,0,1,0,1,0.16,0.022,0.0025,1,7.1
 00-0041116,EndrJa00,Jack Endries,TE,7,221,CIN,Baseline,9,1.4,0,1,0,1,0.3,0.02,0.002,1,1.4
 00-0041116,EndrJa00,Jack Endries,TE,7,221,CIN,Baseline,10,1.4,0,2,0,1,0.2,0.019,0.0035,2,0.7
@@ -281,10 +305,12 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041116,EndrJa00,Jack Endries,TE,7,221,CIN,Baseline,13,1.4,0,1,0,1,0.39,0.038,0.006,1,1.4
 00-0041116,EndrJa00,Jack Endries,TE,7,221,CIN,Baseline,14,3.4000000000000004,0,2,0,2,0.32,0.0205,0.0025,2,1.7000000000000002
 00-0041116,EndrJa00,Jack Endries,TE,7,221,CIN,Baseline,15,0,0,1,0,0,0.24,0.032,0.004,1,0
+00-0041116,EndrJa00,Jack Endries,TE,7,221,CIN,Baseline,16,3.2,0,2,0,2,0.39,0.0365,0.0025,2,1.6
 00-0041131,RyanCa00,Carsen Ryan,TE,7,248,CLE,Baseline,1,0,0,0,0,0,0,0.1435,0.0325,0,NA
 00-0041131,RyanCa00,Carsen Ryan,TE,7,248,CLE,Baseline,3,0,0,0,0,0,0,0.1835,0.0465,0,NA
 00-0041131,RyanCa00,Carsen Ryan,TE,7,248,CLE,Baseline,13,0,0,0,0,0,0.18,0.015,0.0035,0,NA
 00-0041131,RyanCa00,Carsen Ryan,TE,7,248,CLE,Baseline,14,2.8,0,1,0,1,0.26,0.0105,0.0025,1,2.8
+00-0041131,RyanCa00,Carsen Ryan,TE,7,248,CLE,Baseline,16,2.2,0,1,0,1,0.15,0.018,0.0035,1,2.2
 00-0041314,ArkiTa00,Tanner Arkin,TE,NA,NA,NE,Baseline,5,0,0,0,0,0,0.2,0.0235,0.002,0,NA
 00-0041314,ArkiTa00,Tanner Arkin,TE,NA,NA,NE,Baseline,8,0,0,0,0,0,0.27,0.0175,0.001,0,NA
 00-0041438,TateCa00,Carnell Tate,WR,1,4,TEN,Upside,1,7.800000000000001,0,6,0,4,0.88,0.2685,0.099,6,1.3
@@ -306,6 +332,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041029,TysoJo00,Jordyn Tyson,WR,1,8,NO,Baseline,13,5.800000000000001,0,2,0,2,0.58,0.154,0.049,2,2.9000000000000004
 00-0041029,TysoJo00,Jordyn Tyson,WR,1,8,NO,Baseline,14,11.6,0,5,0,3,0.73,0.1475,0.0415,5,2.32
 00-0041029,TysoJo00,Jordyn Tyson,WR,1,8,NO,Baseline,15,7.800000000000001,0,5,0,4,0.69,0.152,0.044,5,1.56
+00-0041029,TysoJo00,Jordyn Tyson,WR,1,8,NO,Baseline,16,14.6,0,10,0,6,0.73,0.1525,0.04,10,1.46
 00-0040867,LemoMa00,Makai Lemon,WR,1,20,PHI,Baseline,1,2.5,0,4,0,3,0.64,0.2915,0.1195,4,0.625
 00-0040867,LemoMa00,Makai Lemon,WR,1,20,PHI,Baseline,2,1.9,1,1,0,1,0.63,0.1895,0.0655,2,0.95
 00-0040867,LemoMa00,Makai Lemon,WR,1,20,PHI,Baseline,3,5.9,0,4,0,3,0.7,0.1855,0.059,4,1.475
@@ -320,6 +347,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0040867,LemoMa00,Makai Lemon,WR,1,20,PHI,Baseline,13,5.1,0,4,0,3,0.94,0.243,0.089,4,1.275
 00-0040867,LemoMa00,Makai Lemon,WR,1,20,PHI,Baseline,14,8.7,0,5,0,4,0.87,0.229,0.078,5,1.7399999999999998
 00-0040867,LemoMa00,Makai Lemon,WR,1,20,PHI,Baseline,15,10.4,0,5,0,4,0.89,0.1385,0.04,5,2.08
+00-0040867,LemoMa00,Makai Lemon,WR,1,20,PHI,Baseline,16,7.4,0,7,0,4,0.93,0.1455,0.042,7,1.0571428571428572
 00-0041547,ConcKC00,KC Concepcion,WR,1,24,CLE,Baseline,1,7.800000000000001,3,5,0,4,0.69,0.1775,0.0565,8,0.9750000000000001
 00-0041547,ConcKC00,KC Concepcion,WR,1,24,CLE,Baseline,2,8.2,1,6,0,6,0.66,0.1945,0.0585,7,1.1714285714285713
 00-0041547,ConcKC00,KC Concepcion,WR,1,24,CLE,Baseline,3,2.9,0,9,0,2,0.86,0.2305,0.0755,9,0.3222222222222222
@@ -334,12 +362,14 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041547,ConcKC00,KC Concepcion,WR,1,24,CLE,Baseline,13,17.4,0,3,0,3,0.88,0.17,0.0435,3,5.8
 00-0041547,ConcKC00,KC Concepcion,WR,1,24,CLE,Baseline,14,16.9,0,10,0,9,0.67,0.204,0.0585,10,1.69
 00-0041547,ConcKC00,KC Concepcion,WR,1,24,CLE,Baseline,15,5.6,0,3,0,2,0.75,0.261,0.098,3,1.8666666666666665
+00-0041547,ConcKC00,KC Concepcion,WR,1,24,CLE,Baseline,16,5.5,0,7,0,3,0.81,0.259,0.088,7,0.7857142857142857
 00-0041511,CoopOm00,Omar Cooper Jr.,WR,1,30,NYJ,Baseline,1,4,0,1,0,1,0.07,0.24,0.0785,1,4
 00-0041511,CoopOm00,Omar Cooper Jr.,WR,1,30,NYJ,Baseline,6,22.3,0,7,0,6,0.82,0.099,0.0205,7,3.185714285714286
 00-0041511,CoopOm00,Omar Cooper Jr.,WR,1,30,NYJ,Baseline,7,22.5,0,5,0,5,0.64,0.2085,0.0625,5,4.5
 00-0041511,CoopOm00,Omar Cooper Jr.,WR,1,30,NYJ,Baseline,9,13.8,0,11,0,8,0.86,0.278,0.1005,11,1.2545454545454546
 00-0041511,CoopOm00,Omar Cooper Jr.,WR,1,30,NYJ,Baseline,14,4.9,0,5,0,3,0.77,0.165,0.0475,5,0.9800000000000001
 00-0041511,CoopOm00,Omar Cooper Jr.,WR,1,30,NYJ,Baseline,15,2.4000000000000004,0,1,0,1,0.52,0.1925,0.063,1,2.4000000000000004
+00-0041511,CoopOm00,Omar Cooper Jr.,WR,1,30,NYJ,Baseline,16,16.2,0,4,0,4,0.48,0.1715,0.05,4,4.05
 00-0041037,BostDe00,Denzel Boston,WR,2,39,CLE,Baseline,1,13.9,0,4,0,2,0.92,0.1565,0.0435,4,3.475
 00-0041037,BostDe00,Denzel Boston,WR,2,39,CLE,Baseline,2,20.5,0,7,0,5,0.93,0.1835,0.07,7,2.9285714285714284
 00-0041037,BostDe00,Denzel Boston,WR,2,39,CLE,Baseline,3,8.100000000000001,0,4,0,2,0.89,0.2785,0.1045,4,2.0250000000000004
@@ -353,6 +383,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041037,BostDe00,Denzel Boston,WR,2,39,CLE,Baseline,13,2.9000000000000004,0,1,0,1,0.46,0.177,0.05,1,2.9000000000000004
 00-0041037,BostDe00,Denzel Boston,WR,2,39,CLE,Baseline,14,3.2,0,2,0,2,0.23,0.2075,0.071,2,1.6
 00-0041037,BostDe00,Denzel Boston,WR,2,39,CLE,Baseline,15,2.6,0,5,0,1,0.85,0.106,0.026,5,0.52
+00-0041037,BostDe00,Denzel Boston,WR,2,39,CLE,Baseline,16,18.9,0,6,0,5,0.88,0.117,0.0315,6,3.15
 00-0041489,BernGe00,Germie Bernard,WR,2,47,PIT,Baseline,2,7.5,0,8,0,4,0.79,0.1005,0.0205,8,0.9375
 00-0041489,BernGe00,Germie Bernard,WR,2,47,PIT,Baseline,3,2.4000000000000004,0,1,0,1,0.27,0.1695,0.047,1,2.4000000000000004
 00-0041489,BernGe00,Germie Bernard,WR,2,47,PIT,Baseline,4,3.1,0,2,0,2,0.4,0.102,0.026,2,1.55
@@ -366,6 +397,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041489,BernGe00,Germie Bernard,WR,2,47,PIT,Baseline,13,1.3,1,2,0,1,0.72,0.192,0.057,3,0.43333333333333335
 00-0041489,BernGe00,Germie Bernard,WR,2,47,PIT,Baseline,14,5.6,0,4,0,3,0.89,0.127,0.0395,4,1.4
 00-0041489,BernGe00,Germie Bernard,WR,2,47,PIT,Baseline,15,10.600000000000001,0,9,0,6,0.84,0.1365,0.0445,9,1.177777777777778
+00-0041489,BernGe00,Germie Bernard,WR,2,47,PIT,Baseline,16,8.3,0,6,0,3,0.9,0.1835,0.054,6,1.3833333333333335
 00-0041040,WillAn04,Antonio Williams,WR,3,71,WAS,Baseline,1,16.4,0,4,0,4,0.37,0.224,0.0755,4,4.1
 00-0041040,WillAn04,Antonio Williams,WR,3,71,WAS,Baseline,2,5.4,0,3,1,3,0.49,0.144,0.044,3,1.8
 00-0041040,WillAn04,Antonio Williams,WR,3,71,WAS,Baseline,3,3.5,0,4,0,2,0.41,0.113,0.0295,4,0.875
@@ -378,6 +410,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041040,WillAn04,Antonio Williams,WR,3,71,WAS,Baseline,11,21.200000000000003,0,11,0,9,0.84,0.245,0.08,11,1.9272727272727275
 00-0041040,WillAn04,Antonio Williams,WR,3,71,WAS,Baseline,12,7.2,0,4,0,4,0.7,0.2845,0.103,4,1.8
 00-0041040,WillAn04,Antonio Williams,WR,3,71,WAS,Baseline,15,14.600000000000001,0,5,0,4,0.44,0.2345,0.0795,5,2.9200000000000004
+00-0041040,WillAn04,Antonio Williams,WR,3,71,WAS,Baseline,16,21.3,0,6,0,5,0.79,0.144,0.038,6,3.5500000000000003
 00-0041042,FielMa00,Malachi Fields,WR,3,74,NYG,Baseline,1,4.5,0,4,0,2,0.72,0.237,0.0825,4,1.125
 00-0041042,FielMa00,Malachi Fields,WR,3,74,NYG,Baseline,2,5,0,6,0,2,0.81,0.304,0.1245,6,0.8333333333333334
 00-0041042,FielMa00,Malachi Fields,WR,3,74,NYG,Baseline,3,3.9000000000000004,0,2,0,2,0.69,0.2395,0.0845,2,1.9500000000000002
@@ -392,6 +425,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041042,FielMa00,Malachi Fields,WR,3,74,NYG,Baseline,13,4.4,0,7,0,2,0.83,0.2765,0.0905,7,0.6285714285714287
 00-0041042,FielMa00,Malachi Fields,WR,3,74,NYG,Baseline,14,0,0,4,0,0,0.82,0.167,0.041,4,0
 00-0041042,FielMa00,Malachi Fields,WR,3,74,NYG,Baseline,15,1.5,0,2,0,1,0.81,0.227,0.0715,2,0.75
+00-0041042,FielMa00,Malachi Fields,WR,3,74,NYG,Baseline,16,1.9,0,4,0,1,0.86,0.2005,0.056,4,0.475
 00-0041523,DougCa00,Caleb Douglas,WR,3,75,MIA,Baseline,1,14.4,0,7,0,5,0.91,0.2215,0.0815,7,2.0571428571428574
 00-0041523,DougCa00,Caleb Douglas,WR,3,75,MIA,Baseline,2,3.9000000000000004,0,3,0,2,0.86,0.208,0.069,3,1.3
 00-0041523,DougCa00,Caleb Douglas,WR,3,75,MIA,Baseline,7,21,0,3,0,2,0.68,0.249,0.0795,3,7
@@ -403,6 +437,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041523,DougCa00,Caleb Douglas,WR,3,75,MIA,Baseline,13,11,0,6,0,4,0.7,0.2165,0.078,6,1.8333333333333333
 00-0041523,DougCa00,Caleb Douglas,WR,3,75,MIA,Baseline,14,12.4,0,4,0,3,0.53,0.164,0.051,4,3.1
 00-0041523,DougCa00,Caleb Douglas,WR,3,75,MIA,Baseline,15,3.6,0,1,0,1,0.78,0.177,0.05,1,3.6
+00-0041523,DougCa00,Caleb Douglas,WR,3,75,MIA,Baseline,16,26,0,13,0,8,0.83,0.174,0.056,13,2
 00-0041044,BranZa00,Zachariah Branch,WR,3,79,ATL,Baseline,1,0,0,0,0,0,0.3,0.1105,0.0335,0,NA
 00-0041044,BranZa00,Zachariah Branch,WR,3,79,ATL,Baseline,2,3.4000000000000004,0,2,0,2,0.2,0.11,0.0285,2,1.7000000000000002
 00-0041044,BranZa00,Zachariah Branch,WR,3,79,ATL,Baseline,3,1.7000000000000002,0,2,0,1,0.18,0.0945,0.024,2,0.8500000000000001
@@ -414,6 +449,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041044,BranZa00,Zachariah Branch,WR,3,79,ATL,Baseline,13,4.2,2,5,0,2,0.55,0.0805,0.018,7,0.6
 00-0041044,BranZa00,Zachariah Branch,WR,3,79,ATL,Baseline,14,5.2,0,5,0,3,0.59,0.0785,0.0175,5,1.04
 00-0041044,BranZa00,Zachariah Branch,WR,3,79,ATL,Baseline,15,17.1,0,4,0,3,0.58,0.087,0.0225,4,4.275
+00-0041044,BranZa00,Zachariah Branch,WR,3,79,ATL,Baseline,16,7.9,0,5,0,4,0.76,0.108,0.0295,5,1.58
 00-0040870,LaneJa01,Ja'Kobi Lane,WR,3,80,BAL,Baseline,1,2.1,0,3,0,1,0.4,0.2705,0.099,3,0.7000000000000001
 00-0040870,LaneJa01,Ja'Kobi Lane,WR,3,80,BAL,Baseline,6,8,0,5,0,4,0.54,0.1465,0.0365,5,1.6
 00-0040870,LaneJa01,Ja'Kobi Lane,WR,3,80,BAL,Baseline,7,5.5,0,5,0,3,0.69,0.1985,0.075,5,1.1
@@ -422,6 +458,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0040870,LaneJa01,Ja'Kobi Lane,WR,3,80,BAL,Baseline,10,9.100000000000001,0,11,0,3,0.64,0.161,0.038,11,0.8272727272727274
 00-0040870,LaneJa01,Ja'Kobi Lane,WR,3,80,BAL,Baseline,14,11,0,4,0,3,0.63,0.2075,0.0655,4,2.75
 00-0040870,LaneJa01,Ja'Kobi Lane,WR,3,80,BAL,Baseline,15,10.3,0,7,0,4,0.88,0.1365,0.034,7,1.4714285714285715
+00-0040870,LaneJa01,Ja'Kobi Lane,WR,3,80,BAL,Baseline,16,12.8,0,7,0,5,0.9,0.1925,0.06,7,1.8285714285714287
 00-0041048,HursTe00,Ted Hurst III,WR,3,84,TB,Baseline,1,6.6,0,3,0,3,0.75,0.1565,0.0455,3,2.1999999999999997
 00-0041048,HursTe00,Ted Hurst III,WR,3,84,TB,Baseline,2,4.7,0,7,0,2,0.74,0.162,0.0495,7,0.6714285714285715
 00-0041048,HursTe00,Ted Hurst III,WR,3,84,TB,Baseline,3,11,0,3,0,1,0.75,0.1805,0.046,3,3.6666666666666665
@@ -435,6 +472,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041048,HursTe00,Ted Hurst III,WR,3,84,TB,Baseline,13,5.7,0,3,0,2,0.57,0.191,0.0575,3,1.9000000000000001
 00-0041048,HursTe00,Ted Hurst III,WR,3,84,TB,Baseline,14,25.5,0,9,0,6,0.92,0.1605,0.045,9,2.8333333333333335
 00-0041048,HursTe00,Ted Hurst III,WR,3,84,TB,Baseline,15,3.9000000000000004,0,6,0,3,0.65,0.2075,0.0575,6,0.65
+00-0041048,HursTe00,Ted Hurst III,WR,3,84,TB,Baseline,16,10.100000000000001,0,8,0,5,0.65,0.2195,0.0695,8,1.2625000000000002
 00-0041051,ThomZa05,Zavion Thomas,WR,3,89,CHI,Baseline,2,0,0,0,0,0,0.03,0.136,0.0385,0,NA
 00-0041051,ThomZa05,Zavion Thomas,WR,3,89,CHI,Baseline,3,1.1,0,1,0,1,0.11,0.094,0.0215,1,1.1
 00-0041051,ThomZa05,Zavion Thomas,WR,3,89,CHI,Baseline,4,0,0,0,0,0,0.1,0.0775,0.015,0,NA
@@ -447,6 +485,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041051,ThomZa05,Zavion Thomas,WR,3,89,CHI,Baseline,12,0,0,0,0,0,0.08,0.098,0.0195,0,NA
 00-0041051,ThomZa05,Zavion Thomas,WR,3,89,CHI,Baseline,13,11.9,0,3,0,2,0.47,0.089,0.0165,3,3.966666666666667
 00-0041051,ThomZa05,Zavion Thomas,WR,3,89,CHI,Baseline,15,1.6,0,1,0,1,0.39,0.0885,0.02,1,1.6
+00-0041051,ThomZa05,Zavion Thomas,WR,3,89,CHI,Baseline,16,0,0,0,0,0,0.34,0.095,0.027,0,NA
 00-0041525,BellCh00,Chris Bell,WR,3,94,MIA,Baseline,1,3.5,0,2,0,1,0.52,0.2155,0.071,2,1.75
 00-0041525,BellCh00,Chris Bell,WR,3,94,MIA,Baseline,2,0,0,1,0,0,0.41,0.085,0.026,1,0
 00-0041525,BellCh00,Chris Bell,WR,3,94,MIA,Baseline,3,10.7,0,7,0,4,0.71,0.1055,0.0255,7,1.5285714285714285
@@ -460,9 +499,11 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041525,BellCh00,Chris Bell,WR,3,94,MIA,Baseline,13,9.9,2,3,0,1,0.74,0.083,0.016,5,1.98
 00-0041525,BellCh00,Chris Bell,WR,3,94,MIA,Baseline,14,6.1,1,8,0,3,0.85,0.075,0.018,9,0.6777777777777777
 00-0041525,BellCh00,Chris Bell,WR,3,94,MIA,Baseline,15,4.9,0,4,0,3,0.83,0.094,0.021,4,1.225
+00-0041525,BellCh00,Chris Bell,WR,3,94,MIA,Baseline,16,10.600000000000001,1,5,0,4,0.9,0.1995,0.0595,6,1.7666666666666668
 00-0041550,ThomBr07,Brenen Thompson,WR,4,105,LAC,Baseline,2,2.3,0,3,0,1,0.18,0.151,0.041,3,0.7666666666666666
 00-0040876,SarrEl00,Elijah Sarratt,WR,4,115,BAL,Baseline,4,2.3,0,2,0,1,0.36,0.171,0.046,2,1.15
 00-0040876,SarrEl00,Elijah Sarratt,WR,4,115,BAL,Baseline,14,0,0,0,0,0,0.21,0.1025,0.0215,0,NA
+00-0040876,SarrEl00,Elijah Sarratt,WR,4,115,BAL,Baseline,16,8.6,0,1,0,1,0.24,0.108,0.023,1,8.6
 00-0041397,WetjKa00,Kaden Wetjen,WR,4,121,PIT,Baseline,1,0,0,0,0,0,0,0.1475,0.046,0,NA
 00-0041397,WetjKa00,Kaden Wetjen,WR,4,121,PIT,Baseline,2,0,0,0,0,0,0,0.09,0.028,0,NA
 00-0041397,WetjKa00,Kaden Wetjen,WR,4,121,PIT,Baseline,3,0,0,0,0,0,0,0.1025,0.027,0,NA
@@ -498,6 +539,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041070,VirgRe00,Reggie Virgil,WR,5,143,ARI,Baseline,9,3.5,0,4,0,1,0.34,0.0665,0.017,4,0.875
 00-0041070,VirgRe00,Reggie Virgil,WR,5,143,ARI,Baseline,13,25.4,0,5,0,2,0.66,0.088,0.024,5,5.08
 00-0041070,VirgRe00,Reggie Virgil,WR,5,143,ARI,Baseline,15,18.9,0,9,0,5,0.74,0.083,0.0155,9,2.0999999999999996
+00-0041070,VirgRe00,Reggie Virgil,WR,5,143,ARI,Baseline,16,4.5,0,7,0,2,0.89,0.141,0.0365,7,0.6428571428571429
 00-0040890,AlleCy00,Cyrus Allen,WR,5,176,KC,Baseline,1,0,0,1,0,0,0.01,0.1455,0.0495,1,0
 00-0040890,AlleCy00,Cyrus Allen,WR,5,176,KC,Baseline,4,0,0,1,0,0,0.08,0.0855,0.024,1,0
 00-0040890,AlleCy00,Cyrus Allen,WR,5,176,KC,Baseline,6,4.7,0,2,0,2,0.15,0.1005,0.0235,2,2.35
@@ -510,6 +552,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0040890,AlleCy00,Cyrus Allen,WR,5,176,KC,Baseline,13,3.5,0,4,0,2,0.32,0.0825,0.017,4,0.875
 00-0040890,AlleCy00,Cyrus Allen,WR,5,176,KC,Baseline,14,10.8,0,3,0,1,0.52,0.098,0.026,3,3.6
 00-0040890,AlleCy00,Cyrus Allen,WR,5,176,KC,Baseline,15,2.5,1,2,0,1,0.42,0.0905,0.0235,3,0.8333333333333334
+00-0040890,AlleCy00,Cyrus Allen,WR,5,176,KC,Baseline,16,3,1,2,0,1,0.46,0.099,0.024,3,1
 00-0041529,ColeKe03,Kevin Coleman Jr.,WR,5,177,MIA,Baseline,1,0,0,2,0,0,0.29,0.1175,0.033,2,0
 00-0041529,ColeKe03,Kevin Coleman Jr.,WR,5,177,MIA,Baseline,3,1.3,0,4,0,1,0.62,0.072,0.0125,4,0.325
 00-0041529,ColeKe03,Kevin Coleman Jr.,WR,5,177,MIA,Baseline,4,1.3,0,4,0,1,0.51,0.083,0.0205,4,0.325
@@ -523,6 +566,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041529,ColeKe03,Kevin Coleman Jr.,WR,5,177,MIA,Baseline,13,3.9000000000000004,0,3,0,2,0.46,0.0595,0.0135,3,1.3
 00-0041529,ColeKe03,Kevin Coleman Jr.,WR,5,177,MIA,Baseline,14,11.1,1,4,0,3,0.49,0.079,0.016,5,2.2199999999999998
 00-0041529,ColeKe03,Kevin Coleman Jr.,WR,5,177,MIA,Baseline,15,12.3,0,2,0,2,0.34,0.066,0.0135,2,6.15
+00-0041529,ColeKe03,Kevin Coleman Jr.,WR,5,177,MIA,Baseline,16,2.6,1,3,0,1,0.57,0.1025,0.03,4,0.65
 00-0041099,BrowBa02,Barion Brown,WR,6,190,NO,Baseline,1,0.30000000000000004,1,0,0,0,0.08,0.2305,0.077,1,0.30000000000000004
 00-0041099,BrowBa02,Barion Brown,WR,6,190,NO,Baseline,2,0,0,0,0,0,0.03,0.1575,0.0505,0,NA
 00-0041099,BrowBa02,Barion Brown,WR,6,190,NO,Baseline,4,-0.5,1,0,0,0,0.04,0.1145,0.0295,1,-0.5
@@ -548,6 +592,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041100,CameJo01,Josh Cameron,WR,6,191,JAX,Baseline,13,3.5,0,6,0,2,0.94,0.1,0.028,6,0.5833333333333334
 00-0041100,CameJo01,Josh Cameron,WR,6,191,JAX,Baseline,14,9.9,0,6,0,5,0.92,0.176,0.0445,6,1.6500000000000001
 00-0041100,CameJo01,Josh Cameron,WR,6,191,JAX,Baseline,15,4.5,0,2,0,2,0.38,0.1765,0.0515,2,2.25
+00-0041100,CameJo01,Josh Cameron,WR,6,191,JAX,Baseline,16,0,0,0,0,0,0.11,0.164,0.048,0,NA
 00-0040894,BensMa00,Malik Benson,WR,6,195,LV,Baseline,1,0.8,1,2,0,1,0.1,0.1545,0.0425,3,0.26666666666666666
 00-0040894,BensMa00,Malik Benson,WR,6,195,LV,Baseline,2,0,0,1,0,0,0.13,0.0855,0.0205,1,0
 00-0040894,BensMa00,Malik Benson,WR,6,195,LV,Baseline,3,0,0,1,0,0,0.06,0.0925,0.0225,1,0
@@ -560,6 +605,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041399,DaniCJ00,CJ Daniels,WR,6,197,LA,Baseline,13,0,0,2,0,0,0.19,0.0995,0.028,2,0
 00-0041399,DaniCJ00,CJ Daniels,WR,6,197,LA,Baseline,14,3,0,3,0,1,0.32,0.0795,0.0145,3,1
 00-0041399,DaniCJ00,CJ Daniels,WR,6,197,LA,Baseline,15,2.2,0,1,0,1,0.33,0.0945,0.0245,1,2.2
+00-0041399,DaniCJ00,CJ Daniels,WR,6,197,LA,Baseline,16,1.3,0,1,0,1,0.5,0.0805,0.0195,1,1.3
 00-0041106,WillCJ00,C.J. Williams,WR,6,203,JAX,Baseline,12,2.1,0,1,0,1,0.05,0.124,0.0275,1,2.1
 00-0041106,WillCJ00,C.J. Williams,WR,6,203,JAX,Baseline,13,0,0,1,0,0,0.06,0.0635,0.0135,1,0
 00-0041467,BondLe00,Lewis Bond,WR,6,204,HOU,Baseline,3,0,0,1,0,0,0.17,0.107,0.025,1,0
@@ -575,6 +621,7 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0041132,BurkDe02,Deion Burks,WR,7,254,IND,Baseline,12,2.7,0,1,0,1,0.64,0.0705,0.012,1,2.7
 00-0041132,BurkDe02,Deion Burks,WR,7,254,IND,Baseline,14,0.30000000000000004,0,1,0,1,0.54,0.0995,0.025,1,0.30000000000000004
 00-0041132,BurkDe02,Deion Burks,WR,7,254,IND,Baseline,15,1.5,0,1,0,1,0.46,0.0975,0.0235,1,1.5
+00-0041132,BurkDe02,Deion Burks,WR,7,254,IND,Baseline,16,2,0,1,0,1,0.5,0.1075,0.031,1,2
 00-0040948,MichJ00,J. Michael Sturdivant,WR,NA,NA,GB,Baseline,2,0,0,0,0,0,0.15,0.136,0.038,0,NA
 00-0040948,MichJ00,J. Michael Sturdivant,WR,NA,NA,GB,Baseline,3,5.2,0,3,0,3,0.32,0.1005,0.024,3,1.7333333333333334
 00-0041267,McClMa00,Malik McClain,WR,NA,NA,NYJ,Baseline,3,0,0,0,0,0,0.27,0.1325,0.0355,0,NA
@@ -599,3 +646,4 @@ gsis_id,pfr_id,nfl_name,pos,draft_round,draft_pick,draft_team,model_verdict,week
 00-0040948,MichJ00,J. Michael Sturdivant,WR,NA,NA,GB,Baseline,13,0,0,0,0,0,0.1,0.066,0.014,0,NA
 00-0040948,MichJ00,J. Michael Sturdivant,WR,NA,NA,GB,Baseline,14,0,0,0,0,0,0.03,0.0785,0.018,0,NA
 00-0041368,WallHa00,Harrison Wallace III,WR,NA,NA,ARI,Baseline,15,19.4,0,10,0,5,0.8,0.1455,0.0375,10,1.94
+00-0041368,WallHa00,Harrison Wallace III,WR,NA,NA,ARI,Baseline,16,9,1,7,0,4,0.92,0.1905,0.0625,8,1.125
